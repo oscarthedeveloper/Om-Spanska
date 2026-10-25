@@ -280,6 +280,20 @@ for (const p of priorityPages) {
   }
 }
 
+// Global kontroll: säkerställ att INGEN mdx-fil i content/ eller content_lattsam/ har 'Om Spanska' i seoTitle
+const allMdx = [...walkMdx(path.join(ROOT, 'content')), ...walkMdx(path.join(ROOT, 'content_lattsam'))];
+let totalSeoTitles = 0;
+for (const file of allMdx) {
+  const fm = parseMdxFrontmatter(file);
+  if (fm.seoTitle) {
+    totalSeoTitles++;
+    if (fm.seoTitle.includes('Om Spanska')) {
+      fail(`Filen ${path.relative(ROOT, file)} har otillåtet 'Om Spanska' i seoTitle: '${fm.seoTitle}'`);
+    }
+  }
+}
+ok(`Global skanning klar: ${totalSeoTitles} sidor med seoTitle validerade mot dubbel branding.`);
+
 // ── Slutrapport ───────────────────────────────────────────────────────
 
 console.log('\n────────────────────────────────────────────────────────');
