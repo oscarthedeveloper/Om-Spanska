@@ -1,0 +1,11 @@
+query,target_url,clicks,impressions,ctr,position,period,intent_type,action_plan
+perfekt spanska,https://www.omspanska.se/docs/verb/tempus/perfekt,6,800,0.8%,3.8,2026-07-24 - 2026-10-23,Informativ (böjning/regler),Förbättra söktitel och metabeskrivning; lyft haber-tabell och oregelbundna particip tidigt; länka till verbdrillen
+spanska alfabetet,https://www.omspanska.se/docs/grunder/alfabet,7,813,0.9%,7.6,2026-07-24 - 2026-10-23,Informativ (uttal/bokstäver),Tydliggör RAE 27-bokstäversnorm; komplett uttalstabell och vanliga svårigheter (c/z/ñ/rr)
+imperfekt spanska,https://www.omspanska.se/docs/verb/tempus/imperfekt,0,707,0.0%,7.0,2026-07-24 - 2026-10-23,Informativ (dåtid/böjning),Optimera snippet; presentera -ar/-er/-ir-ändelser och de tre oregelbundna verben (ser/ir/ver) direkt
+preteritum spanska,https://www.omspanska.se/docs/verb/tempus/preteritum,2,547,0.4%,9.9,2026-07-24 - 2026-10-23,Informativ (dåtid/böjning),Direkt svar med böjningsmönster och vanliga oregelbundna (fui/tuve/hice); länk till preteritum vs imperfekt
+presens spanska,https://www.omspanska.se/docs/verb/tempus/presens,1,340,0.3%,6.4,2026-07-24 - 2026-10-23,Informativ (nutid/böjning),Kärnämne i grund-/gymnasieskola; tydlig tabell för regelbundna ändelser och diftongerande verb
+personliga pronomen spanska,https://www.omspanska.se/docs/pronomen/personliga,18,4603,0.4%,7.7,2026-07-24 - 2026-10-23,Informativ (översikt/tabell),Samlad tabell över subjekt/ackusativ/dativ; tydliggör placering och le->se-regeln
+ser och estar,https://www.omspanska.se/mer/ser-och-estar,14,3616,0.4%,6.9,2026-07-24 - 2026-10-23,Informativ/komparativ,Skarp skillnad (identitet vs tillstånd); tabell över adjektiv som byter betydelse; väder med hacer
+por och para,https://www.omspanska.se/mer/por-och-para,5,850,0.6%,9.5,2026-07-24 - 2026-10-23,Informativ/komparativ,Stark exponeringstrend (+160%); kontrasttabell (orsak/medel vs mål/mottagare); elevfällor
+por,https://www.omspanska.se/mer/por-och-para,0,2121,0.0%,11.0,2026-07-24 - 2026-10-23,Bred enordsfråga,Sekundär; fångas upp via por och para
+que,https://www.omspanska.se/docs/syntax/que,1,1961,0.1%,6.7,2026-07-24 - 2026-10-23,Bred enordsfråga,Sekundär; behåll fokus på svensk-spansk syntax och relativpronomen

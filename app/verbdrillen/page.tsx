@@ -3,9 +3,9 @@ import {Suspense} from 'react';
 import Verbdrillen from '@/components/drills/Verbdrillen';
 
 export const metadata: Metadata = {
-  title: 'Verbdrillen',
+  title: 'Verbdrillen – träna på att böja spanska verb',
   description:
-    'Öva på att böja spanska verb i alla tidsformer, modus och verbtyper. 265 verb, sparad progress, gratis och utan konto.',
+    'Öva på att böja spanska verb i alla tempus, modus och verbtyper. Träna presens, preteritum, perfekt och oregelbundna verb gratis och utan konto.',
   alternates: {canonical: '/verbdrillen'},
 };
 

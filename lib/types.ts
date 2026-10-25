@@ -4,6 +4,8 @@ export type DocFrontmatter = {
   slug: string;
   sidebar_position: number;
   rigoros?: boolean;
+  seoTitle?: string;
+  seoDescription?: string;
 };
 
 export type DocMeta = DocFrontmatter & {

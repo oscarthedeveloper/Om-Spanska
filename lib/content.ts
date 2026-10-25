@@ -153,6 +153,8 @@ function readDocsDir(dir: string, categoryPath: string[], base: string): DocMeta
       categoryPath,
       titleLattsam,
       descriptionLattsam,
+      seoTitle: data.seoTitle ? String(data.seoTitle) : undefined,
+      seoDescription: data.seoDescription ? String(data.seoDescription) : undefined,
     });
   }
   return out;

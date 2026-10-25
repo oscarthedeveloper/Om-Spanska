@@ -1,0 +1,107 @@
+source_url,target_url,http_status,category,verified_live,notes
+/docs/Grunder%20%26%20uttal/Alfabet,/docs/grunder/alfabet,301,Docusaurus legacy,true,Gammal Docusaurus-URL med versalisering och mellanslag
+/docs/Grunder%20%26%20uttal/Alfabet/,/docs/grunder/alfabet,301,Trailing slash normalization,true,Gammal Docusaurus-URL med avslutande snedstreck
+/docs/grunder%20%26%20uttal/alfabet/,/docs/grunder/alfabet,301,Trailing slash normalization,true,Gammal Docusaurus-URL gemener med snedstreck
+/docs/Grunder%20%26%20uttal/Uttal,/docs/grunder/uttal,301,Docusaurus legacy,true,Gammal Docusaurus-URL
+/docs/Grunder%20%26%20uttal/Uttal/,/docs/grunder/uttal,301,GSC 404 fix,true,GSC 404 åtgärdad med 301
+/docs/grunder%20%26%20uttal/uttal/,/docs/grunder/uttal,301,GSC 404 fix,true,GSC 404 åtgärdad med 301
+/docs/Grunder%20%26%20uttal/Ordf%C3%B6r%C3%A4ndringar,/docs/grunder/ordforandringar,301,Docusaurus legacy,true,Gammal Docusaurus-URL med å/ä/ö
+/docs/Grunder%20%26%20uttal/Ordf%C3%B6r%C3%A4ndringar/,/docs/grunder/ordforandringar,301,GSC 404 fix,true,GSC 404 med snedstreck
+/docs/grunder%20%26%20uttal/ordf%C3%B6r%C3%A4ndringar/,/docs/grunder/ordforandringar,301,GSC 404 fix,true,GSC 404 gemener med snedstreck
+/docs/Substantiv/Genus,/docs/substantiv/genus,301,Docusaurus legacy,true,Gammal Docusaurus-URL
+/docs/Substantiv/Genus/,/docs/substantiv/genus,301,Trailing slash normalization,true,Gammal Docusaurus-URL med snedstreck
+/docs/Substantiv/Artiklar,/docs/substantiv/artiklar,301,Docusaurus legacy,true,Gammal Docusaurus-URL
+/docs/Substantiv/Artiklar/,/docs/substantiv/artiklar,301,Trailing slash normalization,true,Gammal Docusaurus-URL med snedstreck
+/docs/Substantiv/Plural,/docs/substantiv/plural,301,Docusaurus legacy,true,Gammal Docusaurus-URL
+/docs/Substantiv/Plural/,/docs/substantiv/plural,301,Trailing slash normalization,true,Gammal Docusaurus-URL med snedstreck
+/docs/Substantiv/Genitiv,/docs/substantiv/genitiv,301,Docusaurus legacy,true,Gammal Docusaurus-URL
+/docs/Substantiv/Genitiv/,/docs/substantiv/genitiv,301,Trailing slash normalization,true,Gammal Docusaurus-URL med snedstreck
+/docs/substantiv/numerus,/docs/substantiv/plural,301,Legacy content synonym,true,Äldre begrepp omdirigerat till plural
+/docs/Adjektiv/Kongruens,/docs/adjektiv/kongruens,301,Docusaurus legacy,true,Gammal Docusaurus-URL
+/docs/Adjektiv/Kongruens/,/docs/adjektiv/kongruens,301,Trailing slash normalization,true,Gammal Docusaurus-URL med snedstreck
+/docs/adjektiv/b%C3%B6jning,/docs/adjektiv/kongruens,301,Legacy content synonym,true,Äldre begrepp böjning -> kongruens
+/docs/Adjektiv/Komparation,/docs/adjektiv/komparation,301,Docusaurus legacy,true,Gammal Docusaurus-URL
+/docs/Adjektiv/Komparation/,/docs/adjektiv/komparation,301,Trailing slash normalization,true,Gammal Docusaurus-URL med snedstreck
+/docs/Adjektiv/%C3%8Dsimo,/docs/adjektiv/isimo,301,Docusaurus legacy,true,Gammal Docusaurus-URL med accent
+/docs/Adjektiv/%C3%8Dsimo/,/docs/adjektiv/isimo,301,GSC 404 fix,true,GSC 404 med snedstreck
+/docs/adjektiv/%C3%ADsimo/,/docs/adjektiv/isimo,301,GSC 404 fix,true,GSC 404 gemener med snedstreck
+/docs/Pronomen/Personliga%20pronomen,/docs/pronomen/personliga,301,Docusaurus legacy,true,Gammal Docusaurus-URL
+/docs/Pronomen/Personliga%20pronomen/,/docs/pronomen/personliga,301,Trailing slash normalization,true,Gammal Docusaurus-URL med snedstreck
+/docs/pronomina/personliga%20pronomina,/docs/pronomen/personliga,301,Legacy latin plural,true,Pronomina -> pronomen
+/docs/Pronomen/Reflexiva%20pronomen,/docs/pronomen/reflexiva,301,Docusaurus legacy,true,Gammal Docusaurus-URL
+/docs/pronomina/reflexiva%20pronomina,/docs/pronomen/reflexiva,301,Legacy latin plural,true,Pronomina -> pronomen
+/docs/listor/reflexiva%20verb,/docs/pronomen/reflexiva,301,Legacy content synonym,true,Äldre listadress
+/docs/Pronomen/Possessiva%20pronomen,/docs/pronomen/possessiva,301,Docusaurus legacy,true,Gammal Docusaurus-URL
+/docs/pronomina/possessiva%20pronomina,/docs/pronomen/possessiva,301,Legacy latin plural,true,Pronomina -> pronomen
+/docs/Pronomina/Possessiva%20pronomina,/docs/pronomen/possessiva,301,Legacy latin plural,true,Pronomina med versal
+/docs/Pronomen/Demonstrativa%20pronomen,/docs/pronomen/demonstrativa,301,Docusaurus legacy,true,Gammal Docusaurus-URL
+/docs/pronomina/demonstrativa%20pronomina,/docs/pronomen/demonstrativa,301,Legacy latin plural,true,Pronomina -> pronomen
+/docs/Pronomen/Objektspronomen%20tillsammans,/docs/pronomen/objektspronomen-tillsammans,301,GSC 404 fix,true,GSC 404 Docusaurus-URL
+/docs/Pronomen/Objektspronomen%20tillsammans/,/docs/pronomen/objektspronomen-tillsammans,301,GSC 404 fix,true,GSC 404 med snedstreck
+/docs/pronomen/objektspronomen%20tillsammans/,/docs/pronomen/objektspronomen-tillsammans,301,Trailing slash normalization,true,Gemener med snedstreck
+/docs/Prepositioner/Personligt%20a,/docs/prepositioner/personligt-a,301,GSC 404 fix,true,GSC 404 Docusaurus-URL
+/docs/Prepositioner/Personligt%20a/,/docs/prepositioner/personligt-a,301,GSC 404 fix,true,GSC 404 med snedstreck
+/docs/prepositioner/personligt%20a/,/docs/prepositioner/personligt-a,301,Trailing slash normalization,true,Gemener med snedstreck
+/docs/Prepositioner/Tidsuttryck,/docs/adverb/tidsadverb,301,GSC 404 fix,true,GSC 404 äldre prepositioner/tidsuttryck konsoliderat till tidsadverb
+/docs/Prepositioner/Tidsuttryck/,/docs/adverb/tidsadverb,301,GSC 404 fix,true,GSC 404 med snedstreck
+/docs/prepositioner/tidsuttryck/,/docs/adverb/tidsadverb,301,GSC 404 fix,true,GSC 404 gemener med snedstreck
+/docs/prepositioner/tidsuttryck,/docs/adverb/tidsadverb,301,GSC 404 fix,true,GSC 404 gemener
+/docs/Verb/Introduktion,/docs/verb/introduktion,301,Docusaurus legacy,true,Gammal Docusaurus-URL
+/docs/Verb/Introduktion/,/docs/verb/introduktion,301,Trailing slash normalization,true,Gammal Docusaurus-URL med snedstreck
+/docs/Verb/Imperativ,/docs/verb/imperativ,301,Docusaurus legacy,true,Gammal Docusaurus-URL
+/docs/Verb/Imperativ/,/docs/verb/imperativ,301,Trailing slash normalization,true,Gammal Docusaurus-URL med snedstreck
+/docs/Verb/Konjunktiv,/docs/verb/konjunktiv,301,Docusaurus legacy,true,Gammal Docusaurus-URL
+/docs/Verb/Konjunktiv/,/docs/verb/konjunktiv,301,Trailing slash normalization,true,Gammal Docusaurus-URL med snedstreck
+/docs/Verb/Konjunktiv/Presens,/docs/verb/konjunktiv,301,Legacy content synonym,true,Tidigare underkategori
+/docs/Verb/Perifraser,/docs/verb/perifraser,301,Docusaurus legacy,true,Gammal Docusaurus-URL
+/docs/Verb/Perifraser/,/docs/verb/perifraser,301,Trailing slash normalization,true,Gammal Docusaurus-URL med snedstreck
+/docs/Verb/Oregelbundna%20verb,/docs/verb/oregelbundna-verb,301,Docusaurus legacy,true,Gammal Docusaurus-URL
+/docs/Verb/Oregelbundna%20verb/,/docs/verb/oregelbundna-verb,301,Trailing slash normalization,true,Gammal Docusaurus-URL med snedstreck
+/docs/listor/oregelbundna%20verb,/docs/verb/oregelbundna-verb,301,Legacy content synonym,true,Äldre listadress
+/docs/listor/diftongerande%20verb,/docs/verb/tempus/presens,301,Legacy content synonym,true,Diftongerande verb behandlas i presens
+/docs/Verb/Verb%20som%20gustar,/docs/verb/verb-som-gustar,301,GSC 404 fix,true,GSC 404 Docusaurus-URL
+/docs/Verb/Verb%20som%20gustar/,/docs/verb/verb-som-gustar,301,GSC 404 fix,true,GSC 404 med snedstreck
+/docs/verb/verb%20som%20gustar/,/docs/verb/verb-som-gustar,301,GSC 404 fix,true,GSC 404 gemener med snedstreck
+/docs/verb/verb%20som%20gustar,/docs/verb/verb-som-gustar,301,GSC 404 fix,true,GSC 404 gemener
+/docs/Verb/Tempus/Presens,/docs/verb/tempus/presens,301,Docusaurus legacy,true,Gammal Docusaurus-URL
+/docs/Verb/Tempus/Presens/,/docs/verb/tempus/presens,301,Trailing slash normalization,true,Gammal Docusaurus-URL med snedstreck
+/docs/Verb/Tempus/Preteritum,/docs/verb/tempus/preteritum,301,Docusaurus legacy,true,Gammal Docusaurus-URL
+/docs/Verb/Tempus/Preteritum/,/docs/verb/tempus/preteritum,301,Trailing slash normalization,true,Gammal Docusaurus-URL med snedstreck
+/docs/Verb/Tempus/Imperfekt,/docs/verb/tempus/imperfekt,301,Docusaurus legacy,true,Gammal Docusaurus-URL
+/docs/Verb/Tempus/Imperfekt/,/docs/verb/tempus/imperfekt,301,Trailing slash normalization,true,Gammal Docusaurus-URL med snedstreck
+/docs/Verb/Tempus/Perfekt,/docs/verb/tempus/perfekt,301,Docusaurus legacy,true,Gammal Docusaurus-URL
+/docs/Verb/Tempus/Perfekt/,/docs/verb/tempus/perfekt,301,Trailing slash normalization,true,Gammal Docusaurus-URL med snedstreck
+/docs/Verb/Tempus/Futurum,/docs/verb/tempus/futurum,301,Docusaurus legacy,true,Gammal Docusaurus-URL
+/docs/Verb/Tempus/Futurum/,/docs/verb/tempus/futurum,301,Trailing slash normalization,true,Gammal Docusaurus-URL med snedstreck
+/docs/Verb/Tempus/Futurum%20II,/docs/verb/tempus/futurum-ii,301,Docusaurus legacy,true,Gammal Docusaurus-URL
+/docs/Verb/Tempus/Futurum%20II/,/docs/verb/tempus/futurum-ii,301,Trailing slash normalization,true,Gammal Docusaurus-URL med snedstreck
+/docs/Verb/Tempus/Konditionalis,/docs/verb/tempus/konditionalis,301,Docusaurus legacy,true,Gammal Docusaurus-URL
+/docs/Verb/Tempus/Konditionalis/,/docs/verb/tempus/konditionalis,301,Trailing slash normalization,true,Gammal Docusaurus-URL med snedstreck
+/docs/Verb/Tempus/Gerundium,/docs/verb/tempus/gerundium,301,Docusaurus legacy,true,Gammal Docusaurus-URL
+/docs/Verb/Tempus/Gerundium/,/docs/verb/tempus/gerundium,301,Trailing slash normalization,true,Gammal Docusaurus-URL med snedstreck
+/docs/Verb/Tempus/Pluskvamperfekt,/docs/verb/tempus/pluskvamperfekt,301,GSC 404 fix,true,GSC 404 Docusaurus-URL
+/docs/Verb/Tempus/Pluskvamperfekt/,/docs/verb/tempus/pluskvamperfekt,301,GSC 404 fix,true,GSC 404 med snedstreck
+/docs/Verb/Tempus/Preteritum%20eller%20imperfekt,/docs/verb/tempus/preteritum-eller-imperfekt,301,GSC 404 fix,true,GSC 404 Docusaurus-URL
+/docs/Verb/Tempus/Preteritum%20eller%20imperfekt/,/docs/verb/tempus/preteritum-eller-imperfekt,301,GSC 404 fix,true,GSC 404 med snedstreck
+/docs/Adverb/Anv%C3%A4ndning,/docs/adverb/anvandning,301,Docusaurus legacy,true,Gammal Docusaurus-URL
+/docs/adverb/anv%C3%A4ndning%20av%20adverb,/docs/adverb/anvandning,301,Legacy content synonym,true,Äldre fras
+/docs/Adverb/Muy%20%26%20mucho,/docs/adverb/muy-mucho,301,Docusaurus legacy,true,Gammal Docusaurus-URL
+/docs/Adverb/Muy%20%26%20mucho/,/docs/adverb/muy-mucho,301,GSC 404 fix,true,GSC 404 med snedstreck
+/docs/adverb/muy%20%26%20mucho/,/docs/adverb/muy-mucho,301,GSC 404 fix,true,GSC 404 gemener med snedstreck
+/docs/adverb/muy%20%26%20mucho,/docs/adverb/muy-mucho,301,Trailing slash normalization,true,Gemener
+/docs/Adverb/Tan%20%26%20tanto,/docs/adverb/tan-tanto,301,Docusaurus legacy,true,Gammal Docusaurus-URL
+/docs/Adverb/Tan%20%26%20tanto/,/docs/adverb/tan-tanto,301,Trailing slash normalization,true,Gammal Docusaurus-URL med snedstreck
+/docs/Adverb/Aqu%C3%AD%2C%20all%C3%AD%2C%20ah%C3%AD,/docs/adverb/aqui-alli-ahi,301,Docusaurus legacy,true,Gammal Docusaurus-URL med kommatecken
+/docs/Adverb/Aqu%C3%AD%2C%20all%C3%AD%2C%20ah%C3%AD/,/docs/adverb/aqui-alli-ahi,301,GSC 404 fix,true,GSC 404 med snedstreck
+/docs/adverb/aqu%C3%AD%2C%20all%C3%AD%2C%20ah%C3%AD/,/docs/adverb/aqui-alli-ahi,301,GSC 404 fix,true,GSC 404 gemener med snedstreck
+/docs/Syntax/Introduktion,/docs/syntax/introduktion,301,Docusaurus legacy,true,Gammal Docusaurus-URL
+/docs/Syntax/Introduktion/,/docs/syntax/introduktion,301,Trailing slash normalization,true,Gammal Docusaurus-URL med snedstreck
+/docs/Syntax/Ordf%C3%B6ljd%20i%20fr%C3%A5gor,/docs/syntax/ordfoljd-i-fragor,301,Docusaurus legacy,true,Gammal Docusaurus-URL
+/docs/Syntax/Ordf%C3%B6ljd%20i%20fr%C3%A5gor/,/docs/syntax/ordfoljd-i-fragor,301,Trailing slash normalization,true,Gammal Docusaurus-URL med snedstreck
+/docs/Syntax/Que,/docs/syntax/que,301,Docusaurus legacy,true,Gammal Docusaurus-URL
+/docs/Syntax/Que/,/docs/syntax/que,301,Trailing slash normalization,true,Gammal Docusaurus-URL med snedstreck
+/thank-you,/tack,301,Legacy form page,true,Äldre engelsk tacksida omdirigerad till svensk
+/docs/adverb/tidsadverb,/docs/adverb/tidsadverb,200,Corrected false redirect,true,Borttagen felaktig omdirigering; sidan är ett aktivt dokument
+/framsteg,/framsteg,200,Client dashboard,true,Utesluten ur sitemap med noindex/follow
+/repetition,/repetition,200,Client drill,true,Utesluten ur sitemap med noindex/follow
+/tack,/tack,200,Form confirmation,true,noindex/follow och tillåten för genomsökning i robots.txt

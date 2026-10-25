@@ -289,9 +289,233 @@
   status = 301
   force = true
 
+# ── Historiska Search Console 404-adresser & konsolidering ───────────
+
 [[redirects]]
-  from = "/docs/adverb/tidsadverb"
-  to = "/docs/adverb/anvandning"
+  from = "/docs/Verb/Verb%20som%20gustar"
+  to = "/docs/verb/verb-som-gustar"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/Verb/Verb%20som%20gustar/"
+  to = "/docs/verb/verb-som-gustar"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/verb/verb%20som%20gustar"
+  to = "/docs/verb/verb-som-gustar"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/verb/verb%20som%20gustar/"
+  to = "/docs/verb/verb-som-gustar"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/Verb/Tempus/Pluskvamperfekt"
+  to = "/docs/verb/tempus/pluskvamperfekt"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/Verb/Tempus/Pluskvamperfekt/"
+  to = "/docs/verb/tempus/pluskvamperfekt"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/verb/tempus/pluskvamperfekt/"
+  to = "/docs/verb/tempus/pluskvamperfekt"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/Grunder%20%26%20uttal/Ordf%C3%B6r%C3%A4ndringar/"
+  to = "/docs/grunder/ordforandringar"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/grunder%20%26%20uttal/ordf%C3%B6r%C3%A4ndringar/"
+  to = "/docs/grunder/ordforandringar"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/grunder%20%26%20uttal/ordf%C3%B6r%C3%A4ndringar"
+  to = "/docs/grunder/ordforandringar"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/Adjektiv/%C3%8Dsimo/"
+  to = "/docs/adjektiv/isimo"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/adjektiv/%C3%ADsimo/"
+  to = "/docs/adjektiv/isimo"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/adjektiv/%C3%ADsimo"
+  to = "/docs/adjektiv/isimo"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/Prepositioner/Tidsuttryck"
+  to = "/docs/adverb/tidsadverb"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/Prepositioner/Tidsuttryck/"
+  to = "/docs/adverb/tidsadverb"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/prepositioner/tidsuttryck/"
+  to = "/docs/adverb/tidsadverb"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/prepositioner/tidsuttryck"
+  to = "/docs/adverb/tidsadverb"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/Adverb/Aqu%C3%AD%2C%20all%C3%AD%2C%20ah%C3%AD/"
+  to = "/docs/adverb/aqui-alli-ahi"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/adverb/aqu%C3%AD%2C%20all%C3%AD%2C%20ah%C3%AD/"
+  to = "/docs/adverb/aqui-alli-ahi"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/adverb/aqu%C3%AD%2C%20all%C3%AD%2C%20ah%C3%AD"
+  to = "/docs/adverb/aqui-alli-ahi"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/Adverb/Muy%20%26%20mucho/"
+  to = "/docs/adverb/muy-mucho"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/adverb/muy%20%26%20mucho/"
+  to = "/docs/adverb/muy-mucho"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/adverb/muy%20%26%20mucho"
+  to = "/docs/adverb/muy-mucho"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/Grunder%20%26%20uttal/Uttal/"
+  to = "/docs/grunder/uttal"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/grunder%20%26%20uttal/uttal/"
+  to = "/docs/grunder/uttal"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/grunder%20%26%20uttal/uttal"
+  to = "/docs/grunder/uttal"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/Grunder%20%26%20uttal/Alfabet/"
+  to = "/docs/grunder/alfabet"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/grunder%20%26%20uttal/alfabet/"
+  to = "/docs/grunder/alfabet"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/grunder%20%26%20uttal/alfabet"
+  to = "/docs/grunder/alfabet"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/Pronomen/Objektspronomen%20tillsammans"
+  to = "/docs/pronomen/objektspronomen-tillsammans"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/Pronomen/Objektspronomen%20tillsammans/"
+  to = "/docs/pronomen/objektspronomen-tillsammans"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/pronomen/objektspronomen%20tillsammans/"
+  to = "/docs/pronomen/objektspronomen-tillsammans"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/Prepositioner/Personligt%20a"
+  to = "/docs/prepositioner/personligt-a"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/Prepositioner/Personligt%20a/"
+  to = "/docs/prepositioner/personligt-a"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/prepositioner/personligt%20a/"
+  to = "/docs/prepositioner/personligt-a"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/Verb/Tempus/Preteritum%20eller%20imperfekt"
+  to = "/docs/verb/tempus/preteritum-eller-imperfekt"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/Verb/Tempus/Preteritum%20eller%20imperfekt/"
+  to = "/docs/verb/tempus/preteritum-eller-imperfekt"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/verb/tempus/preteritum%20eller%20imperfekt/"
+  to = "/docs/verb/tempus/preteritum-eller-imperfekt"
   status = 301
   force = true
 

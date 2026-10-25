@@ -11,6 +11,7 @@
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
     "audit:verbs": "node scripts/audit-verb-forms.mjs",
+    "verify-seo": "node scripts/verify-seo.mjs",
     "search-index": "node scripts/build-search-index.mjs"
   },
   "dependencies": {

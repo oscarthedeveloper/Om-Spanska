@@ -47,6 +47,16 @@ export const metadata: Metadata = {
   icons: {icon: {url: '/img/ohrn.svg', type: 'image/svg+xml'}},
 };
 
+const websiteSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'Om Spanska',
+  url: SITE_URL,
+  inLanguage: 'sv',
+  description:
+    'En gratis digital spansk grammatika för svenska elever: grammatiska genomgångar, interaktiva exempel, 750 glosor och två drillverktyg.',
+};
+
 export default function RootLayout({children}: {children: React.ReactNode}) {
   return (
     <html
@@ -55,6 +65,10 @@ export default function RootLayout({children}: {children: React.ReactNode}) {
       data-grammar-mode="lattsam"
       suppressHydrationWarning>
       <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{__html: JSON.stringify(websiteSchema)}}
+        />
         <script
           dangerouslySetInnerHTML={{
             __html: `(function(){try{var m=localStorage.getItem('omspanska_grammar_mode');if(m==='rigoros'){document.documentElement.setAttribute('data-grammar-mode','rigoros');}}catch(e){}})();`,

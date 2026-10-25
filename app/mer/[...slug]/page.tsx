@@ -21,13 +21,15 @@ export async function generateMetadata(
   const {slug} = await params;
   const doc = getDocBySegments('mer', slug);
   if (!doc) return {};
+  const title = doc.seoTitle || doc.title;
+  const description = doc.seoDescription || doc.description;
   return {
-    title: doc.title,
-    description: doc.description,
+    title,
+    description,
     alternates: {canonical: doc.href},
     openGraph: {
-      title: `${doc.title} · Om Spanska`,
-      description: doc.description,
+      title: `${title} · Om Spanska`,
+      description,
       url: doc.href,
       type: 'article',
     },
@@ -41,8 +43,42 @@ export default async function MerPage({params}: {params: Promise<Params>}) {
 
   const neighbours = getDocNeighbours('mer', doc.href);
 
+  const breadcrumbsSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: 'Hem',
+        item: 'https://www.omspanska.se',
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: 'Grammatik',
+        item: 'https://www.omspanska.se/grammatik',
+      },
+      ...doc.categoryPath.map((part, index) => ({
+        '@type': 'ListItem',
+        position: 3 + index,
+        name: part,
+      })),
+      {
+        '@type': 'ListItem',
+        position: 3 + doc.categoryPath.length,
+        name: doc.title,
+        item: `https://www.omspanska.se${doc.href}`,
+      },
+    ],
+  };
+
   return (
     <div className={styles.layout}>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{__html: JSON.stringify(breadcrumbsSchema)}}
+      />
       <article className={styles.article}>
         <nav className={styles.breadcrumbs} aria-label="Brödsmulor">
           <Link href="/grammatik">Grammatik</Link>
