@@ -294,6 +294,44 @@ for (const file of allMdx) {
 }
 ok(`Global skanning klar: ${totalSeoTitles} sidor med seoTitle validerade mot dubbel branding.`);
 
+// ── 6. Verifiera interna länkar i samtliga MDX-filer ───────────────────
+
+console.log('\n6. Granskar interna länkar i samtliga MDX-filer...');
+
+let totalLinksChecked = 0;
+for (const file of allMdx) {
+  const raw = fs.readFileSync(file, 'utf8');
+
+  // Markdown-länkar [text](url)
+  const mdLinks = [...raw.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)];
+  for (const m of mdLinks) {
+    const href = m[2].trim();
+    if (href.startsWith('http') || href.startsWith('#') || href.startsWith('mailto:')) continue;
+    const cleanHref = href.split('#')[0].split('?')[0].replace(/\/$/, '');
+    if (cleanHref) {
+      totalLinksChecked++;
+      if (!validRoutes.has(cleanHref)) {
+        fail(`Bruten intern länk i ${path.relative(ROOT, file)}: '${href}' (${cleanHref} finns inte)`);
+      }
+    }
+  }
+
+  // JSX-länkar href="/..." eller href: "/..."
+  const jsxLinks = [...raw.matchAll(/href[:=]\s*["']([^"']+)["']/g)];
+  for (const m of jsxLinks) {
+    const href = m[1].trim();
+    if (href.startsWith('http') || href.startsWith('#') || href.startsWith('mailto:')) continue;
+    const cleanHref = href.split('#')[0].split('?')[0].replace(/\/$/, '');
+    if (cleanHref) {
+      totalLinksChecked++;
+      if (!validRoutes.has(cleanHref)) {
+        fail(`Bruten JSX-länk i ${path.relative(ROOT, file)}: '${href}' (${cleanHref} finns inte)`);
+      }
+    }
+  }
+}
+ok(`Alla ${totalLinksChecked} interna länkar i MDX är giltiga och pekar på existerande sidor.`);
+
 // ── Slutrapport ───────────────────────────────────────────────────────
 
 console.log('\n────────────────────────────────────────────────────────');
