@@ -1,0 +1,83 @@
+---
+id: X044
+title: 'Oackusativa kontra oergativa verb och nakna efterställda subjekt'
+description: 'Burzios unaccusative-hypotes: oackusativa verb (llegar, nacer, faltar) kontra oergativa verb (trabajar, correr) och syntaktiska tester i spanskan.'
+slug: '/fordjupning/syntax/oackusativa-kontra-oergativa-intransitiva-verb'
+category: 'Fördjupning'
+suggestedLevels: ['B2', 'C1', 'C2']
+rigoros: true
+prerequisites: ["G01", "V01", "S01", "X016", "X043"]
+sources: ["RAE NGLE Sintaxis", "Luigi Burzio: Italian Syntax", "Ignacio Bosque & Violeta Demonte"]
+---
+
+<LessonIntro
+  situation="Fördjupad formell syntax i Om-Spanskas rigorösa läge. Här utforskas den fundamentala klyvningen inom spanskans intransitiva verb enligt oackusativitetshypotesen: varför vissa verb tillåter nakna efterställda pluralsubjekt utan artikel, medan andra kategoriskt förbjuder dem."
+  goals={[
+    "Förstå Unaccusative Hypothesis (Burzio): skilja oackusativa verb (inacusativos) från oergativa verb (inergativos)",
+    "Analysera subjektets underliggande roll: intern patient (oackusativ) kontra extern agent (oergativ)",
+    "Tillämpa det formella testet med nakna pluralsubstantiv (Llegaron turistas vs. *Trabajaron turistas)",
+    "Identifiera förmågan att bilda absoluta participkonstruktioner (Llegado el tren vs. *Gritado el niño)"
+  ]}
+  prerequisites={[
+    { href: "/docs/syntax/introduktion", label: "Y01: Spansk ordföljd" },
+    { href: "/docs/fordjupning/nominalfras/definithet-specificitet-och-generisk-referens", label: "X018: Definithet och specificitet" }
+  ]}
+/>
+
+## 1. Klyvningen av de intransitiva verben
+
+Traditionell skolgrammatik delar in verb i transitiva (tar objekt) och intransitiva (tar inte objekt). Modern spansk lingvistik visar dock att de intransitiva verben i själva verket består av två helt skilda klasser:
+
+```
+                            INTRANSITIVA VERB
+        ┌─────────────────────────────┴─────────────────────────────┐
+1. OERGATIVA VERB (Inergativos)              2. OACKUSATIVA VERB (Inacusativos)
+   * Subjektet är en aktiv AGENT             * Subjektet är en underliggande PATIENT
+   * Handlingen utgår från subjektet         * Händelsen drabbar subjektet spontant
+   * Exempel: trabajar, correr, gritar,       * Exempel: llegar, caer, nacer, morir,
+     hablar, reír, bailar                      faltar, sobrar, crecer, florecer
+```
+
+---
+
+## 2. De tre syntaktiska diagnostiska testerna
+
+Hur bevisar man om ett spanskt verb är oackusativt eller oergativt? RAE kodifierar tre diagnostiska test:
+
+### Test 1: Nakna efterställda pluralsubjekt (*Sujetos escuetos*)
+I spansk standardgrammatik kan nakna substantiv i plural (utan artikel) fungera som **direkta objekt** (*Compré manzanas*), men **inte som vanliga subjektsagenter**.
+- **Oackusativa verb:** Tillåter naket efterställt subjekt eftersom subjektet i djupstrukturen är ett objekt:
+  - **Llegaron estudiantes.** (Grammatiskt!).
+  - **Faltan recursos.** (Grammatiskt!).
+  - **Cayeron hojas.** (Grammatiskt!).
+- **Oergativa verb:** Förbjuder absolut nakna subjekt:
+  - *\*Trabajaron estudiantes.* (Omöjligt / Ogrammatiskt).
+  - *\*Gritaron niños.* (Omöjligt; måste heta *Gritaron unos niños* / *Los niños gritaron*).
+
+### Test 2: Absoluta participialkonstruktioner (*Cláusulas absolutas*)
+Endast verb vars argument är en underliggande patient kan bilda absoluta konstruktioner med dåtidsparticip:
+- **Oackusativa:** *Llegado el tren, todos subieron.* / *Muerto el rey, viva el rey.* (Korrekt).
+- **Oergativa:** *\*Trabajado el obrero...* / *\*Bailada la mujer...* (Omöjligt).
+
+### Test 3: Substantiverade adjektiv på *-dor*
+Oergativa verb (agenter) kan bilda agenssubstantiv på *-dor*: *trabajador, corredor, hablador*. Oackusativa verb bildar sällan sådana: det finns ingen \**llegador* eller \**mueredor*.
+
+---
+
+## 3. MiniQuiz
+
+<MiniQuiz
+  questions={[
+    {
+      prompt: "Varför är meningen 'Faltan voluntarios' fullt grammatisk medan '*Trabajan voluntarios' är ogrammatisk i neutral standardspanska?",
+      options: [
+          "Eftersom 'faltar' är ett oackusativt verb vars subjekt syntaktiskt beter sig som ett objekt och kan vara naket, medan 'trabajar' är oergativt och kräver en determinerare",
+          "För att voluntarios är plural",
+          "För att faltar är ett oregelbundet verb",
+          "Det finns ingen skillnad; båda är lika korrekta"
+        ],
+      answer: 0,
+      explanation: "Oackusativa verb (faltar, llegar, caer) tillåter efterställda nakna substantiv i plural (Faltan voluntarios) eftersom subjektet genereras i objektsposition, till skillnad från oergativa verb (trabajar, hablar).",
+    }
+  ]}
+/>

@@ -1,0 +1,3096 @@
+{
+  "summary": {
+    "catalog": 63,
+    "verbEntries": 265,
+    "tables": 189,
+    "verbCells": 3339,
+    "fallbackColumns": 346,
+    "aliasDiffs": [
+      {
+        "inf": "ser",
+        "mode": "indikativ",
+        "tense": "preteritum",
+        "actual": [
+          "sí",
+          "siste",
+          "sió",
+          "simos",
+          "sisteis",
+          "sieron"
+        ],
+        "expected": [
+          "fui",
+          "fuiste",
+          "fue",
+          "fuimos",
+          "fuisteis",
+          "fueron"
+        ]
+      },
+      {
+        "inf": "ser",
+        "mode": "konjunktiv",
+        "tense": "imperfekt",
+        "actual": [
+          "siera",
+          "sieras",
+          "siera",
+          "siéramos",
+          "sierais",
+          "sieran"
+        ],
+        "expected": [
+          "fuera",
+          "fueras",
+          "fuera",
+          "fuéramos",
+          "fuerais",
+          "fueran"
+        ]
+      },
+      {
+        "inf": "ir",
+        "mode": "indikativ",
+        "tense": "preteritum",
+        "actual": [
+          "í",
+          "iste",
+          "ió",
+          "imos",
+          "isteis",
+          "ieron"
+        ],
+        "expected": [
+          "fui",
+          "fuiste",
+          "fue",
+          "fuimos",
+          "fuisteis",
+          "fueron"
+        ]
+      },
+      {
+        "inf": "ir",
+        "mode": "konjunktiv",
+        "tense": "imperfekt",
+        "actual": [
+          "iera",
+          "ieras",
+          "iera",
+          "iéramos",
+          "ierais",
+          "ieran"
+        ],
+        "expected": [
+          "fuera",
+          "fueras",
+          "fuera",
+          "fuéramos",
+          "fuerais",
+          "fueran"
+        ]
+      }
+    ],
+    "syntaxExercises": 30,
+    "unreachableOrders": [
+      {
+        "id": "syn-obj-01",
+        "order": 1,
+        "reachable": false,
+        "canonical": "Hoy no se lo doy."
+      },
+      {
+        "id": "syn-obj-02",
+        "order": 1,
+        "reachable": false,
+        "canonical": "Ahora te lo quiero explicar."
+      },
+      {
+        "id": "syn-obj-04",
+        "order": 1,
+        "reachable": false,
+        "canonical": "A él ya se las hemos enviado."
+      },
+      {
+        "id": "syn-obj-06",
+        "order": 1,
+        "reachable": false,
+        "canonical": "No lo compré ayer."
+      },
+      {
+        "id": "syn-kon-03",
+        "order": 1,
+        "reachable": false,
+        "canonical": "Cuando llegues a la estación llámame."
+      },
+      {
+        "id": "syn-kon-06",
+        "order": 1,
+        "reachable": false,
+        "canonical": "Esta noche me alegro de que hayas venido a la fiesta."
+      },
+      {
+        "id": "syn-kon-08",
+        "order": 1,
+        "reachable": false,
+        "canonical": "Te enviaré el acta por correo en cuanto terminemos la reunión."
+      },
+      {
+        "id": "syn-dis-01",
+        "order": 1,
+        "reachable": false,
+        "canonical": "En la facultad a María no la he visto hoy."
+      },
+      {
+        "id": "syn-dis-02",
+        "order": 1,
+        "reachable": false,
+        "canonical": "Ayer ese problema ya lo resolvimos nosotros."
+      },
+      {
+        "id": "syn-dis-03",
+        "order": 1,
+        "reachable": false,
+        "canonical": "El fin de semana el coche se lo presté a mi hermano."
+      },
+      {
+        "id": "syn-dis-04",
+        "order": 1,
+        "reachable": false,
+        "canonical": "Por la mañana compró el periódico María."
+      },
+      {
+        "id": "syn-rel-01",
+        "order": 1,
+        "reachable": false,
+        "canonical": "Mañana el autor cuyo libro leímos vendrá a visitarnos."
+      },
+      {
+        "id": "syn-rel-03",
+        "order": 1,
+        "reachable": false,
+        "canonical": "Sin problemas aprobaron el examen los alumnos a quienes ayudaste."
+      }
+    ],
+    "puzzles": 17,
+    "puzzleCells": 296,
+    "puzzleIssues": [],
+    "quizQuestions": 66,
+    "quizIssues": [],
+    "deckExports": [
+      "DECKS"
+    ],
+    "constructionExports": [
+      "KONSTRUKTION_RULE_LABELS",
+      "KONSTRUKTION_CATEGORY_DEFINITIONS",
+      "KONSTRUKTION_ITEMS",
+      "KONSTRUKTION_CATEGORIES"
+    ]
+  },
+  "sample": {
+    "ser/indikativ": {
+      "rows": [
+        "yo",
+        "tú",
+        "él / ella / usted",
+        "nosotros/-as",
+        "vosotros/-as",
+        "ellos / ellas / ustedes"
+      ],
+      "columns": [
+        {
+          "id": "presens",
+          "label": "Presens"
+        },
+        {
+          "id": "preteritum",
+          "label": "Preteritum"
+        },
+        {
+          "id": "imperfekt",
+          "label": "Imperfekt"
+        },
+        {
+          "id": "perfekt",
+          "label": "Perfekt"
+        },
+        {
+          "id": "futurum2",
+          "label": "Futurum (enkelt)"
+        },
+        {
+          "id": "konditionalis",
+          "label": "Konditionalis"
+        }
+      ],
+      "answers": [
+        [
+          "soy",
+          "sí",
+          "era",
+          "he sido",
+          "seré",
+          "sería"
+        ],
+        [
+          "eres",
+          "siste",
+          "eras",
+          "has sido",
+          "serás",
+          "serías"
+        ],
+        [
+          "es",
+          "sió",
+          "era",
+          "ha sido",
+          "será",
+          "sería"
+        ],
+        [
+          "somos",
+          "simos",
+          "éramos",
+          "hemos sido",
+          "seremos",
+          "seríamos"
+        ],
+        [
+          "sois",
+          "sisteis",
+          "erais",
+          "habéis sido",
+          "seréis",
+          "seríais"
+        ],
+        [
+          "son",
+          "sieron",
+          "eran",
+          "han sido",
+          "serán",
+          "serían"
+        ]
+      ],
+      "alternatives": [
+        [
+          [
+            "soy"
+          ],
+          [
+            "sí"
+          ],
+          [
+            "era"
+          ],
+          [
+            "he sido"
+          ],
+          [
+            "seré"
+          ],
+          [
+            "sería"
+          ]
+        ],
+        [
+          [
+            "eres"
+          ],
+          [
+            "siste"
+          ],
+          [
+            "eras"
+          ],
+          [
+            "has sido"
+          ],
+          [
+            "serás"
+          ],
+          [
+            "serías"
+          ]
+        ],
+        [
+          [
+            "es"
+          ],
+          [
+            "sió"
+          ],
+          [
+            "era"
+          ],
+          [
+            "ha sido"
+          ],
+          [
+            "será"
+          ],
+          [
+            "sería"
+          ]
+        ],
+        [
+          [
+            "somos"
+          ],
+          [
+            "simos"
+          ],
+          [
+            "éramos"
+          ],
+          [
+            "hemos sido"
+          ],
+          [
+            "seremos"
+          ],
+          [
+            "seríamos"
+          ]
+        ],
+        [
+          [
+            "sois"
+          ],
+          [
+            "sisteis"
+          ],
+          [
+            "erais"
+          ],
+          [
+            "habéis sido"
+          ],
+          [
+            "seréis"
+          ],
+          [
+            "seríais"
+          ]
+        ],
+        [
+          [
+            "son"
+          ],
+          [
+            "sieron"
+          ],
+          [
+            "eran"
+          ],
+          [
+            "han sido"
+          ],
+          [
+            "serán"
+          ],
+          [
+            "serían"
+          ]
+        ]
+      ]
+    },
+    "ser/konjunktiv": {
+      "rows": [
+        "yo",
+        "tú",
+        "él / ella / usted",
+        "nosotros/-as",
+        "vosotros/-as",
+        "ellos / ellas / ustedes"
+      ],
+      "columns": [
+        {
+          "id": "presens",
+          "label": "Presens konjunktiv"
+        },
+        {
+          "id": "imperfekt",
+          "label": "Imperfekt konjunktiv"
+        }
+      ],
+      "answers": [
+        [
+          "sea",
+          "siera"
+        ],
+        [
+          "seas",
+          "sieras"
+        ],
+        [
+          "sea",
+          "siera"
+        ],
+        [
+          "seamos",
+          "siéramos"
+        ],
+        [
+          "seáis",
+          "sierais"
+        ],
+        [
+          "sean",
+          "sieran"
+        ]
+      ],
+      "alternatives": [
+        [
+          [
+            "sea"
+          ],
+          [
+            "siera"
+          ]
+        ],
+        [
+          [
+            "seas"
+          ],
+          [
+            "sieras"
+          ]
+        ],
+        [
+          [
+            "sea"
+          ],
+          [
+            "siera"
+          ]
+        ],
+        [
+          [
+            "seamos"
+          ],
+          [
+            "siéramos"
+          ]
+        ],
+        [
+          [
+            "seáis"
+          ],
+          [
+            "sierais"
+          ]
+        ],
+        [
+          [
+            "sean"
+          ],
+          [
+            "sieran"
+          ]
+        ]
+      ]
+    },
+    "ser/imperativ": {
+      "rows": [
+        "tú (du)",
+        "él / usted (Ni)",
+        "nosotros (låt oss)",
+        "vosotros (ni)",
+        "ellos / ustedes (Ni pl.)"
+      ],
+      "columns": [
+        {
+          "id": "presens",
+          "label": "Positiv imperativ"
+        }
+      ],
+      "answers": [
+        [
+          "sé"
+        ],
+        [
+          "sea"
+        ],
+        [
+          "seamos"
+        ],
+        [
+          "sed"
+        ],
+        [
+          "sean"
+        ]
+      ],
+      "alternatives": [
+        [
+          [
+            "sé"
+          ]
+        ],
+        [
+          [
+            "sea"
+          ]
+        ],
+        [
+          [
+            "seamos"
+          ]
+        ],
+        [
+          [
+            "sed"
+          ]
+        ],
+        [
+          [
+            "sean"
+          ]
+        ]
+      ]
+    },
+    "ir/indikativ": {
+      "rows": [
+        "yo",
+        "tú",
+        "él / ella / usted",
+        "nosotros/-as",
+        "vosotros/-as",
+        "ellos / ellas / ustedes"
+      ],
+      "columns": [
+        {
+          "id": "presens",
+          "label": "Presens"
+        },
+        {
+          "id": "preteritum",
+          "label": "Preteritum"
+        },
+        {
+          "id": "imperfekt",
+          "label": "Imperfekt"
+        },
+        {
+          "id": "perfekt",
+          "label": "Perfekt"
+        },
+        {
+          "id": "futurum2",
+          "label": "Futurum (enkelt)"
+        },
+        {
+          "id": "konditionalis",
+          "label": "Konditionalis"
+        }
+      ],
+      "answers": [
+        [
+          "voy",
+          "í",
+          "iba",
+          "he ido",
+          "iré",
+          "iría"
+        ],
+        [
+          "vas",
+          "iste",
+          "ibas",
+          "has ido",
+          "irás",
+          "irías"
+        ],
+        [
+          "va",
+          "ió",
+          "iba",
+          "ha ido",
+          "irá",
+          "iría"
+        ],
+        [
+          "vamos",
+          "imos",
+          "íbamos",
+          "hemos ido",
+          "iremos",
+          "iríamos"
+        ],
+        [
+          "vais",
+          "isteis",
+          "ibais",
+          "habéis ido",
+          "iréis",
+          "iríais"
+        ],
+        [
+          "van",
+          "ieron",
+          "iban",
+          "han ido",
+          "irán",
+          "irían"
+        ]
+      ],
+      "alternatives": [
+        [
+          [
+            "voy"
+          ],
+          [
+            "í"
+          ],
+          [
+            "iba"
+          ],
+          [
+            "he ido"
+          ],
+          [
+            "iré"
+          ],
+          [
+            "iría"
+          ]
+        ],
+        [
+          [
+            "vas"
+          ],
+          [
+            "iste"
+          ],
+          [
+            "ibas"
+          ],
+          [
+            "has ido"
+          ],
+          [
+            "irás"
+          ],
+          [
+            "irías"
+          ]
+        ],
+        [
+          [
+            "va"
+          ],
+          [
+            "ió"
+          ],
+          [
+            "iba"
+          ],
+          [
+            "ha ido"
+          ],
+          [
+            "irá"
+          ],
+          [
+            "iría"
+          ]
+        ],
+        [
+          [
+            "vamos"
+          ],
+          [
+            "imos"
+          ],
+          [
+            "íbamos"
+          ],
+          [
+            "hemos ido"
+          ],
+          [
+            "iremos"
+          ],
+          [
+            "iríamos"
+          ]
+        ],
+        [
+          [
+            "vais"
+          ],
+          [
+            "isteis"
+          ],
+          [
+            "ibais"
+          ],
+          [
+            "habéis ido"
+          ],
+          [
+            "iréis"
+          ],
+          [
+            "iríais"
+          ]
+        ],
+        [
+          [
+            "van"
+          ],
+          [
+            "ieron"
+          ],
+          [
+            "iban"
+          ],
+          [
+            "han ido"
+          ],
+          [
+            "irán"
+          ],
+          [
+            "irían"
+          ]
+        ]
+      ]
+    },
+    "ir/konjunktiv": {
+      "rows": [
+        "yo",
+        "tú",
+        "él / ella / usted",
+        "nosotros/-as",
+        "vosotros/-as",
+        "ellos / ellas / ustedes"
+      ],
+      "columns": [
+        {
+          "id": "presens",
+          "label": "Presens konjunktiv"
+        },
+        {
+          "id": "imperfekt",
+          "label": "Imperfekt konjunktiv"
+        }
+      ],
+      "answers": [
+        [
+          "vaya",
+          "iera"
+        ],
+        [
+          "vayas",
+          "ieras"
+        ],
+        [
+          "vaya",
+          "iera"
+        ],
+        [
+          "vayamos",
+          "iéramos"
+        ],
+        [
+          "vayáis",
+          "ierais"
+        ],
+        [
+          "vayan",
+          "ieran"
+        ]
+      ],
+      "alternatives": [
+        [
+          [
+            "vaya"
+          ],
+          [
+            "iera"
+          ]
+        ],
+        [
+          [
+            "vayas"
+          ],
+          [
+            "ieras"
+          ]
+        ],
+        [
+          [
+            "vaya"
+          ],
+          [
+            "iera"
+          ]
+        ],
+        [
+          [
+            "vayamos"
+          ],
+          [
+            "iéramos"
+          ]
+        ],
+        [
+          [
+            "vayáis"
+          ],
+          [
+            "ierais"
+          ]
+        ],
+        [
+          [
+            "vayan"
+          ],
+          [
+            "ieran"
+          ]
+        ]
+      ]
+    },
+    "ir/imperativ": {
+      "rows": [
+        "tú (du)",
+        "él / usted (Ni)",
+        "nosotros (låt oss)",
+        "vosotros (ni)",
+        "ellos / ustedes (Ni pl.)"
+      ],
+      "columns": [
+        {
+          "id": "presens",
+          "label": "Positiv imperativ"
+        }
+      ],
+      "answers": [
+        [
+          "ve"
+        ],
+        [
+          "vaya"
+        ],
+        [
+          "vayamos"
+        ],
+        [
+          "id"
+        ],
+        [
+          "vayan"
+        ]
+      ],
+      "alternatives": [
+        [
+          [
+            "ve"
+          ]
+        ],
+        [
+          [
+            "vaya"
+          ]
+        ],
+        [
+          [
+            "vayamos"
+          ]
+        ],
+        [
+          [
+            "id"
+          ]
+        ],
+        [
+          [
+            "vayan"
+          ]
+        ]
+      ]
+    },
+    "conocer/indikativ": {
+      "rows": [
+        "yo",
+        "tú",
+        "él / ella / usted",
+        "nosotros/-as",
+        "vosotros/-as",
+        "ellos / ellas / ustedes"
+      ],
+      "columns": [
+        {
+          "id": "presens",
+          "label": "Presens"
+        },
+        {
+          "id": "preteritum",
+          "label": "Preteritum"
+        },
+        {
+          "id": "imperfekt",
+          "label": "Imperfekt"
+        },
+        {
+          "id": "perfekt",
+          "label": "Perfekt"
+        },
+        {
+          "id": "futurum2",
+          "label": "Futurum (enkelt)"
+        },
+        {
+          "id": "konditionalis",
+          "label": "Konditionalis"
+        }
+      ],
+      "answers": [
+        [
+          "conozco",
+          "conocí",
+          "conocía",
+          "he conocido",
+          "conoceré",
+          "conocería"
+        ],
+        [
+          "conoces",
+          "conociste",
+          "conocías",
+          "has conocido",
+          "conocerás",
+          "conocerías"
+        ],
+        [
+          "conoce",
+          "conoció",
+          "conocía",
+          "ha conocido",
+          "conocerá",
+          "conocería"
+        ],
+        [
+          "conocemos",
+          "conocimos",
+          "conocíamos",
+          "hemos conocido",
+          "conoceremos",
+          "conoceríamos"
+        ],
+        [
+          "conocéis",
+          "conocisteis",
+          "conocíais",
+          "habéis conocido",
+          "conoceréis",
+          "conoceríais"
+        ],
+        [
+          "conocen",
+          "conocieron",
+          "conocían",
+          "han conocido",
+          "conocerán",
+          "conocerían"
+        ]
+      ],
+      "alternatives": [
+        [
+          [
+            "conozco"
+          ],
+          [
+            "conocí"
+          ],
+          [
+            "conocía"
+          ],
+          [
+            "he conocido"
+          ],
+          [
+            "conoceré"
+          ],
+          [
+            "conocería"
+          ]
+        ],
+        [
+          [
+            "conoces"
+          ],
+          [
+            "conociste"
+          ],
+          [
+            "conocías"
+          ],
+          [
+            "has conocido"
+          ],
+          [
+            "conocerás"
+          ],
+          [
+            "conocerías"
+          ]
+        ],
+        [
+          [
+            "conoce"
+          ],
+          [
+            "conoció"
+          ],
+          [
+            "conocía"
+          ],
+          [
+            "ha conocido"
+          ],
+          [
+            "conocerá"
+          ],
+          [
+            "conocería"
+          ]
+        ],
+        [
+          [
+            "conocemos"
+          ],
+          [
+            "conocimos"
+          ],
+          [
+            "conocíamos"
+          ],
+          [
+            "hemos conocido"
+          ],
+          [
+            "conoceremos"
+          ],
+          [
+            "conoceríamos"
+          ]
+        ],
+        [
+          [
+            "conocéis"
+          ],
+          [
+            "conocisteis"
+          ],
+          [
+            "conocíais"
+          ],
+          [
+            "habéis conocido"
+          ],
+          [
+            "conoceréis"
+          ],
+          [
+            "conoceríais"
+          ]
+        ],
+        [
+          [
+            "conocen"
+          ],
+          [
+            "conocieron"
+          ],
+          [
+            "conocían"
+          ],
+          [
+            "han conocido"
+          ],
+          [
+            "conocerán"
+          ],
+          [
+            "conocerían"
+          ]
+        ]
+      ]
+    },
+    "conocer/konjunktiv": {
+      "rows": [
+        "yo",
+        "tú",
+        "él / ella / usted",
+        "nosotros/-as",
+        "vosotros/-as",
+        "ellos / ellas / ustedes"
+      ],
+      "columns": [
+        {
+          "id": "presens",
+          "label": "Presens konjunktiv"
+        },
+        {
+          "id": "imperfekt",
+          "label": "Imperfekt konjunktiv"
+        }
+      ],
+      "answers": [
+        [
+          "conozca",
+          "conociera"
+        ],
+        [
+          "conozcas",
+          "conocieras"
+        ],
+        [
+          "conozca",
+          "conociera"
+        ],
+        [
+          "conozcamos",
+          "conociéramos"
+        ],
+        [
+          "conozcáis",
+          "conocierais"
+        ],
+        [
+          "conozcan",
+          "conocieran"
+        ]
+      ],
+      "alternatives": [
+        [
+          [
+            "conozca"
+          ],
+          [
+            "conociera"
+          ]
+        ],
+        [
+          [
+            "conozcas"
+          ],
+          [
+            "conocieras"
+          ]
+        ],
+        [
+          [
+            "conozca"
+          ],
+          [
+            "conociera"
+          ]
+        ],
+        [
+          [
+            "conozcamos"
+          ],
+          [
+            "conociéramos"
+          ]
+        ],
+        [
+          [
+            "conozcáis"
+          ],
+          [
+            "conocierais"
+          ]
+        ],
+        [
+          [
+            "conozcan"
+          ],
+          [
+            "conocieran"
+          ]
+        ]
+      ]
+    },
+    "conocer/imperativ": {
+      "rows": [
+        "tú (du)",
+        "él / usted (Ni)",
+        "nosotros (låt oss)",
+        "vosotros (ni)",
+        "ellos / ustedes (Ni pl.)"
+      ],
+      "columns": [
+        {
+          "id": "presens",
+          "label": "Positiv imperativ"
+        }
+      ],
+      "answers": [
+        [
+          "conoce"
+        ],
+        [
+          "conozca"
+        ],
+        [
+          "conozcamos"
+        ],
+        [
+          "conoced"
+        ],
+        [
+          "conozcan"
+        ]
+      ],
+      "alternatives": [
+        [
+          [
+            "conoce"
+          ]
+        ],
+        [
+          [
+            "conozca"
+          ]
+        ],
+        [
+          [
+            "conozcamos"
+          ]
+        ],
+        [
+          [
+            "conoced"
+          ]
+        ],
+        [
+          [
+            "conozcan"
+          ]
+        ]
+      ]
+    },
+    "oír/indikativ": {
+      "rows": [
+        "yo",
+        "tú",
+        "él / ella / usted",
+        "nosotros/-as",
+        "vosotros/-as",
+        "ellos / ellas / ustedes"
+      ],
+      "columns": [
+        {
+          "id": "presens",
+          "label": "Presens"
+        },
+        {
+          "id": "preteritum",
+          "label": "Preteritum"
+        },
+        {
+          "id": "imperfekt",
+          "label": "Imperfekt"
+        },
+        {
+          "id": "perfekt",
+          "label": "Perfekt"
+        },
+        {
+          "id": "futurum2",
+          "label": "Futurum (enkelt)"
+        },
+        {
+          "id": "konditionalis",
+          "label": "Konditionalis"
+        }
+      ],
+      "answers": [
+        [
+          "oigo",
+          "oí",
+          "oía",
+          "he oido",
+          "oíré",
+          "oíría"
+        ],
+        [
+          "oyes",
+          "oiste",
+          "oías",
+          "has oido",
+          "oírás",
+          "oírías"
+        ],
+        [
+          "oye",
+          "oió",
+          "oía",
+          "ha oido",
+          "oírá",
+          "oíría"
+        ],
+        [
+          "oímos",
+          "oimos",
+          "oíamos",
+          "hemos oido",
+          "oíremos",
+          "oíríamos"
+        ],
+        [
+          "oís",
+          "oisteis",
+          "oíais",
+          "habéis oido",
+          "oíréis",
+          "oíríais"
+        ],
+        [
+          "oyen",
+          "oieron",
+          "oían",
+          "han oido",
+          "oírán",
+          "oírían"
+        ]
+      ],
+      "alternatives": [
+        [
+          [
+            "oigo"
+          ],
+          [
+            "oí"
+          ],
+          [
+            "oía"
+          ],
+          [
+            "he oido"
+          ],
+          [
+            "oíré"
+          ],
+          [
+            "oíría"
+          ]
+        ],
+        [
+          [
+            "oyes"
+          ],
+          [
+            "oiste"
+          ],
+          [
+            "oías"
+          ],
+          [
+            "has oido"
+          ],
+          [
+            "oírás"
+          ],
+          [
+            "oírías"
+          ]
+        ],
+        [
+          [
+            "oye"
+          ],
+          [
+            "oió"
+          ],
+          [
+            "oía"
+          ],
+          [
+            "ha oido"
+          ],
+          [
+            "oírá"
+          ],
+          [
+            "oíría"
+          ]
+        ],
+        [
+          [
+            "oímos"
+          ],
+          [
+            "oimos"
+          ],
+          [
+            "oíamos"
+          ],
+          [
+            "hemos oido"
+          ],
+          [
+            "oíremos"
+          ],
+          [
+            "oíríamos"
+          ]
+        ],
+        [
+          [
+            "oís"
+          ],
+          [
+            "oisteis"
+          ],
+          [
+            "oíais"
+          ],
+          [
+            "habéis oido"
+          ],
+          [
+            "oíréis"
+          ],
+          [
+            "oíríais"
+          ]
+        ],
+        [
+          [
+            "oyen"
+          ],
+          [
+            "oieron"
+          ],
+          [
+            "oían"
+          ],
+          [
+            "han oido"
+          ],
+          [
+            "oírán"
+          ],
+          [
+            "oírían"
+          ]
+        ]
+      ]
+    },
+    "oír/konjunktiv": {
+      "rows": [
+        "yo",
+        "tú",
+        "él / ella / usted",
+        "nosotros/-as",
+        "vosotros/-as",
+        "ellos / ellas / ustedes"
+      ],
+      "columns": [
+        {
+          "id": "presens",
+          "label": "Presens konjunktiv"
+        },
+        {
+          "id": "imperfekt",
+          "label": "Imperfekt konjunktiv"
+        }
+      ],
+      "answers": [
+        [
+          "oa",
+          "oiera"
+        ],
+        [
+          "oas",
+          "oieras"
+        ],
+        [
+          "oa",
+          "oiera"
+        ],
+        [
+          "oamos",
+          "oiéramos"
+        ],
+        [
+          "oáis",
+          "oierais"
+        ],
+        [
+          "oan",
+          "oieran"
+        ]
+      ],
+      "alternatives": [
+        [
+          [
+            "oa"
+          ],
+          [
+            "oiera"
+          ]
+        ],
+        [
+          [
+            "oas"
+          ],
+          [
+            "oieras"
+          ]
+        ],
+        [
+          [
+            "oa"
+          ],
+          [
+            "oiera"
+          ]
+        ],
+        [
+          [
+            "oamos"
+          ],
+          [
+            "oiéramos"
+          ]
+        ],
+        [
+          [
+            "oáis"
+          ],
+          [
+            "oierais"
+          ]
+        ],
+        [
+          [
+            "oan"
+          ],
+          [
+            "oieran"
+          ]
+        ]
+      ]
+    },
+    "oír/imperativ": {
+      "rows": [
+        "tú (du)",
+        "él / usted (Ni)",
+        "nosotros (låt oss)",
+        "vosotros (ni)",
+        "ellos / ustedes (Ni pl.)"
+      ],
+      "columns": [
+        {
+          "id": "presens",
+          "label": "Positiv imperativ"
+        }
+      ],
+      "answers": [
+        [
+          "oye"
+        ],
+        [
+          "oa"
+        ],
+        [
+          "oamos"
+        ],
+        [
+          "oíd"
+        ],
+        [
+          "oan"
+        ]
+      ],
+      "alternatives": [
+        [
+          [
+            "oye"
+          ]
+        ],
+        [
+          [
+            "oa"
+          ]
+        ],
+        [
+          [
+            "oamos"
+          ]
+        ],
+        [
+          [
+            "oíd"
+          ]
+        ],
+        [
+          [
+            "oan"
+          ]
+        ]
+      ]
+    },
+    "dormir/indikativ": {
+      "rows": [
+        "yo",
+        "tú",
+        "él / ella / usted",
+        "nosotros/-as",
+        "vosotros/-as",
+        "ellos / ellas / ustedes"
+      ],
+      "columns": [
+        {
+          "id": "presens",
+          "label": "Presens"
+        },
+        {
+          "id": "preteritum",
+          "label": "Preteritum"
+        },
+        {
+          "id": "imperfekt",
+          "label": "Imperfekt"
+        },
+        {
+          "id": "perfekt",
+          "label": "Perfekt"
+        },
+        {
+          "id": "futurum2",
+          "label": "Futurum (enkelt)"
+        },
+        {
+          "id": "konditionalis",
+          "label": "Konditionalis"
+        }
+      ],
+      "answers": [
+        [
+          "duermo",
+          "dormí",
+          "dormía",
+          "he dormido",
+          "dormiré",
+          "dormiría"
+        ],
+        [
+          "duermes",
+          "dormiste",
+          "dormías",
+          "has dormido",
+          "dormirás",
+          "dormirías"
+        ],
+        [
+          "duerme",
+          "dormió",
+          "dormía",
+          "ha dormido",
+          "dormirá",
+          "dormiría"
+        ],
+        [
+          "dormimos",
+          "dormimos",
+          "dormíamos",
+          "hemos dormido",
+          "dormiremos",
+          "dormiríamos"
+        ],
+        [
+          "dormís",
+          "dormisteis",
+          "dormíais",
+          "habéis dormido",
+          "dormiréis",
+          "dormiríais"
+        ],
+        [
+          "duermen",
+          "dormieron",
+          "dormían",
+          "han dormido",
+          "dormirán",
+          "dormirían"
+        ]
+      ],
+      "alternatives": [
+        [
+          [
+            "duermo"
+          ],
+          [
+            "dormí"
+          ],
+          [
+            "dormía"
+          ],
+          [
+            "he dormido"
+          ],
+          [
+            "dormiré"
+          ],
+          [
+            "dormiría"
+          ]
+        ],
+        [
+          [
+            "duermes"
+          ],
+          [
+            "dormiste"
+          ],
+          [
+            "dormías"
+          ],
+          [
+            "has dormido"
+          ],
+          [
+            "dormirás"
+          ],
+          [
+            "dormirías"
+          ]
+        ],
+        [
+          [
+            "duerme"
+          ],
+          [
+            "dormió"
+          ],
+          [
+            "dormía"
+          ],
+          [
+            "ha dormido"
+          ],
+          [
+            "dormirá"
+          ],
+          [
+            "dormiría"
+          ]
+        ],
+        [
+          [
+            "dormimos"
+          ],
+          [
+            "dormimos"
+          ],
+          [
+            "dormíamos"
+          ],
+          [
+            "hemos dormido"
+          ],
+          [
+            "dormiremos"
+          ],
+          [
+            "dormiríamos"
+          ]
+        ],
+        [
+          [
+            "dormís"
+          ],
+          [
+            "dormisteis"
+          ],
+          [
+            "dormíais"
+          ],
+          [
+            "habéis dormido"
+          ],
+          [
+            "dormiréis"
+          ],
+          [
+            "dormiríais"
+          ]
+        ],
+        [
+          [
+            "duermen"
+          ],
+          [
+            "dormieron"
+          ],
+          [
+            "dormían"
+          ],
+          [
+            "han dormido"
+          ],
+          [
+            "dormirán"
+          ],
+          [
+            "dormirían"
+          ]
+        ]
+      ]
+    },
+    "dormir/konjunktiv": {
+      "rows": [
+        "yo",
+        "tú",
+        "él / ella / usted",
+        "nosotros/-as",
+        "vosotros/-as",
+        "ellos / ellas / ustedes"
+      ],
+      "columns": [
+        {
+          "id": "presens",
+          "label": "Presens konjunktiv"
+        },
+        {
+          "id": "imperfekt",
+          "label": "Imperfekt konjunktiv"
+        }
+      ],
+      "answers": [
+        [
+          "dorma",
+          "dormiera"
+        ],
+        [
+          "dormas",
+          "dormieras"
+        ],
+        [
+          "dorma",
+          "dormiera"
+        ],
+        [
+          "dormamos",
+          "dormiéramos"
+        ],
+        [
+          "dormáis",
+          "dormierais"
+        ],
+        [
+          "dorman",
+          "dormieran"
+        ]
+      ],
+      "alternatives": [
+        [
+          [
+            "dorma"
+          ],
+          [
+            "dormiera"
+          ]
+        ],
+        [
+          [
+            "dormas"
+          ],
+          [
+            "dormieras"
+          ]
+        ],
+        [
+          [
+            "dorma"
+          ],
+          [
+            "dormiera"
+          ]
+        ],
+        [
+          [
+            "dormamos"
+          ],
+          [
+            "dormiéramos"
+          ]
+        ],
+        [
+          [
+            "dormáis"
+          ],
+          [
+            "dormierais"
+          ]
+        ],
+        [
+          [
+            "dorman"
+          ],
+          [
+            "dormieran"
+          ]
+        ]
+      ]
+    },
+    "dormir/imperativ": {
+      "rows": [
+        "tú (du)",
+        "él / usted (Ni)",
+        "nosotros (låt oss)",
+        "vosotros (ni)",
+        "ellos / ustedes (Ni pl.)"
+      ],
+      "columns": [
+        {
+          "id": "presens",
+          "label": "Positiv imperativ"
+        }
+      ],
+      "answers": [
+        [
+          "duerme"
+        ],
+        [
+          "dorma"
+        ],
+        [
+          "dormamos"
+        ],
+        [
+          "dormid"
+        ],
+        [
+          "dorman"
+        ]
+      ],
+      "alternatives": [
+        [
+          [
+            "duerme"
+          ]
+        ],
+        [
+          [
+            "dorma"
+          ]
+        ],
+        [
+          [
+            "dormamos"
+          ]
+        ],
+        [
+          [
+            "dormid"
+          ]
+        ],
+        [
+          [
+            "dorman"
+          ]
+        ]
+      ]
+    },
+    "conseguir/indikativ": {
+      "rows": [
+        "yo",
+        "tú",
+        "él / ella / usted",
+        "nosotros/-as",
+        "vosotros/-as",
+        "ellos / ellas / ustedes"
+      ],
+      "columns": [
+        {
+          "id": "presens",
+          "label": "Presens"
+        },
+        {
+          "id": "preteritum",
+          "label": "Preteritum"
+        },
+        {
+          "id": "imperfekt",
+          "label": "Imperfekt"
+        },
+        {
+          "id": "perfekt",
+          "label": "Perfekt"
+        },
+        {
+          "id": "futurum2",
+          "label": "Futurum (enkelt)"
+        },
+        {
+          "id": "konditionalis",
+          "label": "Konditionalis"
+        }
+      ],
+      "answers": [
+        [
+          "consigo",
+          "conseguí",
+          "conseguía",
+          "he conseguido",
+          "conseguiré",
+          "conseguiría"
+        ],
+        [
+          "consigues",
+          "conseguiste",
+          "conseguías",
+          "has conseguido",
+          "conseguirás",
+          "conseguirías"
+        ],
+        [
+          "consigue",
+          "conseguió",
+          "conseguía",
+          "ha conseguido",
+          "conseguirá",
+          "conseguiría"
+        ],
+        [
+          "conseguimos",
+          "conseguimos",
+          "conseguíamos",
+          "hemos conseguido",
+          "conseguiremos",
+          "conseguiríamos"
+        ],
+        [
+          "conseguís",
+          "conseguisteis",
+          "conseguíais",
+          "habéis conseguido",
+          "conseguiréis",
+          "conseguiríais"
+        ],
+        [
+          "consiguen",
+          "conseguieron",
+          "conseguían",
+          "han conseguido",
+          "conseguirán",
+          "conseguirían"
+        ]
+      ],
+      "alternatives": [
+        [
+          [
+            "consigo"
+          ],
+          [
+            "conseguí"
+          ],
+          [
+            "conseguía"
+          ],
+          [
+            "he conseguido"
+          ],
+          [
+            "conseguiré"
+          ],
+          [
+            "conseguiría"
+          ]
+        ],
+        [
+          [
+            "consigues"
+          ],
+          [
+            "conseguiste"
+          ],
+          [
+            "conseguías"
+          ],
+          [
+            "has conseguido"
+          ],
+          [
+            "conseguirás"
+          ],
+          [
+            "conseguirías"
+          ]
+        ],
+        [
+          [
+            "consigue"
+          ],
+          [
+            "conseguió"
+          ],
+          [
+            "conseguía"
+          ],
+          [
+            "ha conseguido"
+          ],
+          [
+            "conseguirá"
+          ],
+          [
+            "conseguiría"
+          ]
+        ],
+        [
+          [
+            "conseguimos"
+          ],
+          [
+            "conseguimos"
+          ],
+          [
+            "conseguíamos"
+          ],
+          [
+            "hemos conseguido"
+          ],
+          [
+            "conseguiremos"
+          ],
+          [
+            "conseguiríamos"
+          ]
+        ],
+        [
+          [
+            "conseguís"
+          ],
+          [
+            "conseguisteis"
+          ],
+          [
+            "conseguíais"
+          ],
+          [
+            "habéis conseguido"
+          ],
+          [
+            "conseguiréis"
+          ],
+          [
+            "conseguiríais"
+          ]
+        ],
+        [
+          [
+            "consiguen"
+          ],
+          [
+            "conseguieron"
+          ],
+          [
+            "conseguían"
+          ],
+          [
+            "han conseguido"
+          ],
+          [
+            "conseguirán"
+          ],
+          [
+            "conseguirían"
+          ]
+        ]
+      ]
+    },
+    "conseguir/konjunktiv": {
+      "rows": [
+        "yo",
+        "tú",
+        "él / ella / usted",
+        "nosotros/-as",
+        "vosotros/-as",
+        "ellos / ellas / ustedes"
+      ],
+      "columns": [
+        {
+          "id": "presens",
+          "label": "Presens konjunktiv"
+        },
+        {
+          "id": "imperfekt",
+          "label": "Imperfekt konjunktiv"
+        }
+      ],
+      "answers": [
+        [
+          "consegua",
+          "conseguiera"
+        ],
+        [
+          "conseguas",
+          "conseguieras"
+        ],
+        [
+          "consegua",
+          "conseguiera"
+        ],
+        [
+          "conseguamos",
+          "conseguiéramos"
+        ],
+        [
+          "conseguáis",
+          "conseguierais"
+        ],
+        [
+          "conseguan",
+          "conseguieran"
+        ]
+      ],
+      "alternatives": [
+        [
+          [
+            "consegua"
+          ],
+          [
+            "conseguiera"
+          ]
+        ],
+        [
+          [
+            "conseguas"
+          ],
+          [
+            "conseguieras"
+          ]
+        ],
+        [
+          [
+            "consegua"
+          ],
+          [
+            "conseguiera"
+          ]
+        ],
+        [
+          [
+            "conseguamos"
+          ],
+          [
+            "conseguiéramos"
+          ]
+        ],
+        [
+          [
+            "conseguáis"
+          ],
+          [
+            "conseguierais"
+          ]
+        ],
+        [
+          [
+            "conseguan"
+          ],
+          [
+            "conseguieran"
+          ]
+        ]
+      ]
+    },
+    "conseguir/imperativ": {
+      "rows": [
+        "tú (du)",
+        "él / usted (Ni)",
+        "nosotros (låt oss)",
+        "vosotros (ni)",
+        "ellos / ustedes (Ni pl.)"
+      ],
+      "columns": [
+        {
+          "id": "presens",
+          "label": "Positiv imperativ"
+        }
+      ],
+      "answers": [
+        [
+          "consigue"
+        ],
+        [
+          "consegua"
+        ],
+        [
+          "conseguamos"
+        ],
+        [
+          "conseguid"
+        ],
+        [
+          "conseguan"
+        ]
+      ],
+      "alternatives": [
+        [
+          [
+            "consigue"
+          ]
+        ],
+        [
+          [
+            "consegua"
+          ]
+        ],
+        [
+          [
+            "conseguamos"
+          ]
+        ],
+        [
+          [
+            "conseguid"
+          ]
+        ],
+        [
+          [
+            "conseguan"
+          ]
+        ]
+      ]
+    },
+    "levantarse/indikativ": {
+      "rows": [
+        "yo",
+        "tú",
+        "él / ella / usted",
+        "nosotros/-as",
+        "vosotros/-as",
+        "ellos / ellas / ustedes"
+      ],
+      "columns": [
+        {
+          "id": "presens",
+          "label": "Presens"
+        },
+        {
+          "id": "preteritum",
+          "label": "Preteritum"
+        },
+        {
+          "id": "imperfekt",
+          "label": "Imperfekt"
+        },
+        {
+          "id": "perfekt",
+          "label": "Perfekt"
+        },
+        {
+          "id": "futurum2",
+          "label": "Futurum (enkelt)"
+        },
+        {
+          "id": "konditionalis",
+          "label": "Konditionalis"
+        }
+      ],
+      "answers": [
+        [
+          "me levanto",
+          "me levanté",
+          "me levantaba",
+          "me he levantado",
+          "me levantaré",
+          "me levantaría"
+        ],
+        [
+          "te levantas",
+          "te levantaste",
+          "te levantabas",
+          "te has levantado",
+          "te levantarás",
+          "te levantarías"
+        ],
+        [
+          "se levanta",
+          "se levantó",
+          "se levantaba",
+          "se ha levantado",
+          "se levantará",
+          "se levantaría"
+        ],
+        [
+          "nos levantamos",
+          "nos levantamos",
+          "nos levantábamos",
+          "nos hemos levantado",
+          "nos levantaremos",
+          "nos levantaríamos"
+        ],
+        [
+          "os levantáis",
+          "os levantasteis",
+          "os levantabais",
+          "os habéis levantado",
+          "os levantaréis",
+          "os levantaríais"
+        ],
+        [
+          "se levantan",
+          "se levantaron",
+          "se levantaban",
+          "se han levantado",
+          "se levantarán",
+          "se levantarían"
+        ]
+      ],
+      "alternatives": [
+        [
+          [
+            "me levanto"
+          ],
+          [
+            "me levanté"
+          ],
+          [
+            "me levantaba"
+          ],
+          [
+            "me he levantado"
+          ],
+          [
+            "me levantaré"
+          ],
+          [
+            "me levantaría"
+          ]
+        ],
+        [
+          [
+            "te levantas"
+          ],
+          [
+            "te levantaste"
+          ],
+          [
+            "te levantabas"
+          ],
+          [
+            "te has levantado"
+          ],
+          [
+            "te levantarás"
+          ],
+          [
+            "te levantarías"
+          ]
+        ],
+        [
+          [
+            "se levanta"
+          ],
+          [
+            "se levantó"
+          ],
+          [
+            "se levantaba"
+          ],
+          [
+            "se ha levantado"
+          ],
+          [
+            "se levantará"
+          ],
+          [
+            "se levantaría"
+          ]
+        ],
+        [
+          [
+            "nos levantamos"
+          ],
+          [
+            "nos levantamos"
+          ],
+          [
+            "nos levantábamos"
+          ],
+          [
+            "nos hemos levantado"
+          ],
+          [
+            "nos levantaremos"
+          ],
+          [
+            "nos levantaríamos"
+          ]
+        ],
+        [
+          [
+            "os levantáis"
+          ],
+          [
+            "os levantasteis"
+          ],
+          [
+            "os levantabais"
+          ],
+          [
+            "os habéis levantado"
+          ],
+          [
+            "os levantaréis"
+          ],
+          [
+            "os levantaríais"
+          ]
+        ],
+        [
+          [
+            "se levantan"
+          ],
+          [
+            "se levantaron"
+          ],
+          [
+            "se levantaban"
+          ],
+          [
+            "se han levantado"
+          ],
+          [
+            "se levantarán"
+          ],
+          [
+            "se levantarían"
+          ]
+        ]
+      ]
+    },
+    "levantarse/konjunktiv": {
+      "rows": [
+        "yo",
+        "tú",
+        "él / ella / usted",
+        "nosotros/-as",
+        "vosotros/-as",
+        "ellos / ellas / ustedes"
+      ],
+      "columns": [
+        {
+          "id": "presens",
+          "label": "Presens konjunktiv"
+        },
+        {
+          "id": "imperfekt",
+          "label": "Imperfekt konjunktiv"
+        }
+      ],
+      "answers": [
+        [
+          "me levante",
+          "me levantara"
+        ],
+        [
+          "te levantes",
+          "te levantaras"
+        ],
+        [
+          "se levante",
+          "se levantara"
+        ],
+        [
+          "nos levantemos",
+          "nos levantáramos"
+        ],
+        [
+          "os levantéis",
+          "os levantarais"
+        ],
+        [
+          "se levanten",
+          "se levantaran"
+        ]
+      ],
+      "alternatives": [
+        [
+          [
+            "me levante"
+          ],
+          [
+            "me levantara"
+          ]
+        ],
+        [
+          [
+            "te levantes"
+          ],
+          [
+            "te levantaras"
+          ]
+        ],
+        [
+          [
+            "se levante"
+          ],
+          [
+            "se levantara"
+          ]
+        ],
+        [
+          [
+            "nos levantemos"
+          ],
+          [
+            "nos levantáramos"
+          ]
+        ],
+        [
+          [
+            "os levantéis"
+          ],
+          [
+            "os levantarais"
+          ]
+        ],
+        [
+          [
+            "se levanten"
+          ],
+          [
+            "se levantaran"
+          ]
+        ]
+      ]
+    },
+    "levantarse/imperativ": {
+      "rows": [
+        "tú (du)",
+        "él / usted (Ni)",
+        "nosotros (låt oss)",
+        "vosotros (ni)",
+        "ellos / ustedes (Ni pl.)"
+      ],
+      "columns": [
+        {
+          "id": "presens",
+          "label": "Positiv imperativ"
+        }
+      ],
+      "answers": [
+        [
+          "levanta"
+        ],
+        [
+          "levante"
+        ],
+        [
+          "levantemos"
+        ],
+        [
+          "levantad"
+        ],
+        [
+          "levanten"
+        ]
+      ],
+      "alternatives": [
+        [
+          [
+            "levanta"
+          ]
+        ],
+        [
+          [
+            "levante"
+          ]
+        ],
+        [
+          [
+            "levantemos"
+          ]
+        ],
+        [
+          [
+            "levantad"
+          ]
+        ],
+        [
+          [
+            "levanten"
+          ]
+        ]
+      ]
+    },
+    "ponerse/indikativ": {
+      "rows": [
+        "yo",
+        "tú",
+        "él / ella / usted",
+        "nosotros/-as",
+        "vosotros/-as",
+        "ellos / ellas / ustedes"
+      ],
+      "columns": [
+        {
+          "id": "presens",
+          "label": "Presens"
+        },
+        {
+          "id": "preteritum",
+          "label": "Preteritum"
+        },
+        {
+          "id": "imperfekt",
+          "label": "Imperfekt"
+        },
+        {
+          "id": "perfekt",
+          "label": "Perfekt"
+        },
+        {
+          "id": "futurum2",
+          "label": "Futurum (enkelt)"
+        },
+        {
+          "id": "konditionalis",
+          "label": "Konditionalis"
+        }
+      ],
+      "answers": [
+        [
+          "pono",
+          "me poní",
+          "me ponía",
+          "me he ponido",
+          "me poneré",
+          "me ponería"
+        ],
+        [
+          "ponas",
+          "te poniste",
+          "te ponías",
+          "te has ponido",
+          "te ponerás",
+          "te ponerías"
+        ],
+        [
+          "pona",
+          "se ponió",
+          "se ponía",
+          "se ha ponido",
+          "se ponerá",
+          "se ponería"
+        ],
+        [
+          "ponamos",
+          "nos ponimos",
+          "nos poníamos",
+          "nos hemos ponido",
+          "nos poneremos",
+          "nos poneríamos"
+        ],
+        [
+          "ponáis",
+          "os ponisteis",
+          "os poníais",
+          "os habéis ponido",
+          "os poneréis",
+          "os poneríais"
+        ],
+        [
+          "ponan",
+          "se ponieron",
+          "se ponían",
+          "se han ponido",
+          "se ponerán",
+          "se ponerían"
+        ]
+      ],
+      "alternatives": [
+        [
+          [
+            "pono"
+          ],
+          [
+            "me poní"
+          ],
+          [
+            "me ponía"
+          ],
+          [
+            "me he ponido"
+          ],
+          [
+            "me poneré"
+          ],
+          [
+            "me ponería"
+          ]
+        ],
+        [
+          [
+            "ponas"
+          ],
+          [
+            "te poniste"
+          ],
+          [
+            "te ponías"
+          ],
+          [
+            "te has ponido"
+          ],
+          [
+            "te ponerás"
+          ],
+          [
+            "te ponerías"
+          ]
+        ],
+        [
+          [
+            "pona"
+          ],
+          [
+            "se ponió"
+          ],
+          [
+            "se ponía"
+          ],
+          [
+            "se ha ponido"
+          ],
+          [
+            "se ponerá"
+          ],
+          [
+            "se ponería"
+          ]
+        ],
+        [
+          [
+            "ponamos"
+          ],
+          [
+            "nos ponimos"
+          ],
+          [
+            "nos poníamos"
+          ],
+          [
+            "nos hemos ponido"
+          ],
+          [
+            "nos poneremos"
+          ],
+          [
+            "nos poneríamos"
+          ]
+        ],
+        [
+          [
+            "ponáis"
+          ],
+          [
+            "os ponisteis"
+          ],
+          [
+            "os poníais"
+          ],
+          [
+            "os habéis ponido"
+          ],
+          [
+            "os poneréis"
+          ],
+          [
+            "os poneríais"
+          ]
+        ],
+        [
+          [
+            "ponan"
+          ],
+          [
+            "se ponieron"
+          ],
+          [
+            "se ponían"
+          ],
+          [
+            "se han ponido"
+          ],
+          [
+            "se ponerán"
+          ],
+          [
+            "se ponerían"
+          ]
+        ]
+      ]
+    },
+    "ponerse/konjunktiv": {
+      "rows": [
+        "yo",
+        "tú",
+        "él / ella / usted",
+        "nosotros/-as",
+        "vosotros/-as",
+        "ellos / ellas / ustedes"
+      ],
+      "columns": [
+        {
+          "id": "presens",
+          "label": "Presens konjunktiv"
+        },
+        {
+          "id": "imperfekt",
+          "label": "Imperfekt konjunktiv"
+        }
+      ],
+      "answers": [
+        [
+          "me pona",
+          "me poniera"
+        ],
+        [
+          "te ponas",
+          "te ponieras"
+        ],
+        [
+          "se pona",
+          "se poniera"
+        ],
+        [
+          "nos ponamos",
+          "nos poniéramos"
+        ],
+        [
+          "os ponáis",
+          "os ponierais"
+        ],
+        [
+          "se ponan",
+          "se ponieran"
+        ]
+      ],
+      "alternatives": [
+        [
+          [
+            "me pona"
+          ],
+          [
+            "me poniera"
+          ]
+        ],
+        [
+          [
+            "te ponas"
+          ],
+          [
+            "te ponieras"
+          ]
+        ],
+        [
+          [
+            "se pona"
+          ],
+          [
+            "se poniera"
+          ]
+        ],
+        [
+          [
+            "nos ponamos"
+          ],
+          [
+            "nos poniéramos"
+          ]
+        ],
+        [
+          [
+            "os ponáis"
+          ],
+          [
+            "os ponierais"
+          ]
+        ],
+        [
+          [
+            "se ponan"
+          ],
+          [
+            "se ponieran"
+          ]
+        ]
+      ]
+    },
+    "ponerse/imperativ": {
+      "rows": [
+        "tú (du)",
+        "él / usted (Ni)",
+        "nosotros (låt oss)",
+        "vosotros (ni)",
+        "ellos / ustedes (Ni pl.)"
+      ],
+      "columns": [
+        {
+          "id": "presens",
+          "label": "Positiv imperativ"
+        }
+      ],
+      "answers": [
+        [
+          "pone"
+        ],
+        [
+          "ponga"
+        ],
+        [
+          "pongamos"
+        ],
+        [
+          "poned"
+        ],
+        [
+          "pongan"
+        ]
+      ],
+      "alternatives": [
+        [
+          [
+            "pone"
+          ]
+        ],
+        [
+          [
+            "ponga"
+          ]
+        ],
+        [
+          [
+            "pongamos"
+          ]
+        ],
+        [
+          [
+            "poned"
+          ]
+        ],
+        [
+          [
+            "pongan"
+          ]
+        ]
+      ]
+    }
+  }
+}

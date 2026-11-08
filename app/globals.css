@@ -1,50 +1,82 @@
 /* ═══════════════════════════════════════════════════════════════════
    Om Spanska — designsystem
-   Monokrom ram, pastellfärgade blockssektioner. Endast ljust läge.
+   Ett digitalt referensverk: papper, trycksvärta och marginalanteckningar.
    ═══════════════════════════════════════════════════════════════════ */
 
 /* ─── 1. TOKENS ─────────────────────────────────────────────────── */
 
 :root {
-  --ink:            #000000;
-  --canvas:         #ffffff;
-  --inverse-canvas: #000000;
-  --inverse-ink:    #ffffff;
-  --hairline:       #e6e6e6;
-  --hairline-soft:  #f1f1f1;
-  --surface-soft:   #f7f7f5;
-  --muted:          #666666;
+  --ink:            #2b2d27;
+  --canvas:         #f2f0e4;
+  --inverse-canvas: #2b2d27;
+  --inverse-ink:    #f2f0e4;
+  --hairline:       #9dbba3;
+  --hairline-soft:  #c6d8c9;
+  --surface-soft:   #e9e7d9;
+  --muted:          #5a5d52;
 
-  --block-lime:     #dceeb1;
-  --block-lilac:    #c5b0f4;
-  --block-cream:    #f4ecd6;
-  --block-pink:     #efd4d4;
-  --block-mint:     #c8e6cd;
-  --block-coral:    #f3c9b6;
-  --block-navy:     #1f1d3d;
+  --flavin-blue:    #d3e4eb;
+  --flavin-pink:    #d96c7d;
+  --flavin-yellow:  #eee73e;
+  --grid-green:     rgba(110, 152, 122, 0.36);
 
-  --accent-magenta: #ff3d8b;
-  --success:        #1ea64a;
+  /* Flavin coordinate-paper aliases used across pages and tools */
+  --tube-daylight:      #d3e4eb;
+  --bar-blue:           #d3e4eb;
+  --blue:               #d3e4eb;
+  --tube-pink:          #d96c7d;
+  --tube-pink-core:     #d96c7d;
+  --tube-pink-deep:     #b83d52;
+  --tube-pink-soft:     rgba(217, 108, 125, 0.16);
+  --tube-yellow:        #eee73e;
+  --tube-yellow-soft:   rgba(238, 231, 62, 0.38);
+  --rule-blueprint:     #2b2d27;
+  --line-strong:        #2b2d27;
+  --navy:               #2b2d27;
+  --rule:               rgba(43, 45, 39, 0.28);
+  --line:               rgba(43, 45, 39, 0.28);
+  --grid-celadon-strong: #6e987a;
+  --paper:              rgba(242, 240, 228, 0.52);
+  --paper-elevated:     rgba(247, 245, 234, 0.72);
+  --ink-soft:           #3c3f36;
+  --ink-muted:          #5a5d52;
+  --font-display:       'Courier New', Courier, monospace;
+
+  --block-lime:     #e6ecd8;
+  --block-lilac:    #d3e4eb;
+  --block-cream:    #ebe8d6;
+  --block-pink:     #f2d8dc;
+  --block-mint:     #dce9df;
+  --block-coral:    #f2d8dc;
+  --block-navy:     #2b2d27;
+
+  --accent-magenta: #c44b5e;
+  --success:        #346f4a;
 
   /* Pedagogiska markörer — mörka varianter av blockfärgerna, valda för
      att klara kontrastkravet mot vitt. Bär grammatisk betydelse och är
      medvetet skilda från gränssnittets palett. */
-  --g-subjekt:    #3a2fb5;
-  --g-verb:       #b3005e;
-  --g-objekt:     #0f6b66;
-  --g-bindeord:   #7a3ba8;
-  --g-konjunktiv: #1c6b39;
+  --g-subjekt:    #264b73;
+  --g-verb:       #b03048;
+  --g-objekt:     #1e6650;
+  --g-bindeord:   #6c3a7a;
+  --g-konjunktiv: #2d633b;
 
-  /* Typsnitten laddas självhostade via next/font i app/layout.tsx. */
-  --font-sans: var(--font-inter), -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
-  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, Menlo, monospace;
+  /* Systemtypsnitt: inga externa fontanrop eller layoutskiften vid fontladdning. */
+  --font-sans: 'Courier New', Courier, monospace;
+  --font-serif: Georgia, 'Times New Roman', serif;
+  --accent: #c44b5e;
+  --archive-green: #3c5c47;
+  --grid-line: rgba(110, 152, 122, 0.36);
+  --marker: #eee73e;
+  --font-mono: 'Courier New', Courier, monospace;
 
   --r-xs: 2px;
-  --r-sm: 6px;
-  --r-md: 8px;
-  --r-lg: 24px;
-  --r-xl: 32px;
-  --r-pill: 50px;
+  --r-sm: 2px;
+  --r-md: 2px;
+  --r-lg: 2px;
+  --r-xl: 2px;
+  --r-pill: 2px;
   --r-full: 9999px;
 
   --s-xxs: 4px;
@@ -74,13 +106,17 @@ html {
 
 body {
   margin: 0;
-  background: var(--canvas);
+  background-color: var(--canvas);
+  background-image:
+    linear-gradient(var(--grid-green) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-green) 1px, transparent 1px);
+  background-size: 28px 28px;
   color: var(--ink);
   font-family: var(--font-sans);
-  font-size: 18px;
-  font-weight: 320;
-  line-height: 1.45;
-  letter-spacing: -0.011em;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.65;
+  letter-spacing: -0.005em;
   font-feature-settings: 'kern' 1;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -98,15 +134,17 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 h1 {
+  font-family: var(--font-serif);
   font-size: clamp(2.25rem, 5.2vw, 3.4rem);
-  font-weight: 340;
+  font-weight: 400;
   line-height: 1.04;
   letter-spacing: -0.022em;
 }
 
 h2 {
+  font-family: var(--font-serif);
   font-size: clamp(1.65rem, 3vw, 2.1rem);
-  font-weight: 540;
+  font-weight: 400;
   line-height: 1.15;
   letter-spacing: -0.018em;
 }
@@ -205,10 +243,10 @@ figure { margin: 0; }
   padding: 10px 22px;
   cursor: pointer;
   text-decoration: none;
-  transition: transform 0.12s ease, background-color 0.12s ease;
+  transition: background-color 0.12s ease;
 }
 
-.pillButton:hover { text-decoration: none; transform: scale(0.975); }
+.pillButton:hover { text-decoration: none;  }
 
 .pillButton--primary { background: var(--ink); color: var(--inverse-ink); }
 .pillButton--primary:hover { color: var(--inverse-ink); }
@@ -439,7 +477,7 @@ h4 .mdxHighlight { padding: 0.06em 0.3em; }
   padding: var(--s-md) var(--s-lg);
   margin: var(--s-lg) 0;
   font-size: 1.25rem;
-  font-weight: 540;
+  font-weight: 400;
   letter-spacing: -0.014em;
   text-align: center;
 }
@@ -645,4 +683,151 @@ html:not([data-grammar-mode="rigoros"]) .rigoros-only {
 
 html[data-grammar-mode="rigoros"] .lattsam-only {
   display: none !important;
+}
+
+/* ─── 9. DET GEMENSAMMA KOORDINAT- OCH LYSKÄLLESPRÅKET ──────────── */
+#innehall {
+  position: relative;
+  min-height: calc(100vh - 300px);
+  padding-inline: 68px;
+}
+
+#innehall::before,
+#innehall::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 68px;
+  pointer-events: none;
+  z-index: 10;
+}
+
+#innehall::before {
+  left: 0;
+  background: linear-gradient(
+    90deg,
+    var(--flavin-yellow) 0px,
+    var(--flavin-yellow) 6px,
+    #292b25 6px,
+    #292b25 7.5px,
+    rgba(237, 230, 59, 0.14) 7.5px,
+    rgba(237, 230, 59, 0.14) 34px,
+    #292b25 34px,
+    #292b25 35.5px,
+    transparent 35.5px,
+    transparent 61px,
+    rgba(41, 43, 37, 0.65) 61px,
+    rgba(41, 43, 37, 0.65) 62px,
+    var(--flavin-pink) 62px,
+    var(--flavin-pink) 68px
+  );
+}
+
+#innehall::after {
+  right: 0;
+  background: linear-gradient(
+    270deg,
+    var(--flavin-yellow) 0px,
+    var(--flavin-yellow) 6px,
+    #292b25 6px,
+    #292b25 7.5px,
+    rgba(237, 230, 59, 0.14) 7.5px,
+    rgba(237, 230, 59, 0.14) 34px,
+    #292b25 34px,
+    #292b25 35.5px,
+    transparent 35.5px,
+    transparent 61px,
+    rgba(41, 43, 37, 0.65) 61px,
+    rgba(41, 43, 37, 0.65) 62px,
+    var(--flavin-pink) 62px,
+    var(--flavin-pink) 68px
+  );
+}
+
+@media (max-width: 720px) {
+  #innehall {
+    padding-inline: 16px;
+  }
+  #innehall::before,
+  #innehall::after {
+    width: 16px;
+  }
+  #innehall::before {
+    background: linear-gradient(
+      90deg,
+      var(--flavin-yellow) 0px,
+      var(--flavin-yellow) 5px,
+      #292b25 5px,
+      #292b25 6px,
+      transparent 6px,
+      transparent 11px,
+      var(--flavin-pink) 11px,
+      var(--flavin-pink) 16px
+    );
+  }
+  #innehall::after {
+    background: linear-gradient(
+      270deg,
+      var(--flavin-yellow) 0px,
+      var(--flavin-yellow) 5px,
+      #292b25 5px,
+      #292b25 6px,
+      transparent 6px,
+      transparent 11px,
+      var(--flavin-pink) 11px,
+      var(--flavin-pink) 16px
+    );
+  }
+}
+
+button, input, select, textarea { font: inherit; }
+button, a, input { -webkit-tap-highlight-color: transparent; }
+.pillButton {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  border: 1.5px solid var(--ink);
+  border-radius: 0;
+  letter-spacing: 0;
+  min-height: 38px;
+  padding: 6px 16px;
+}
+.pillButton--primary {
+  background: rgba(237, 230, 59, 0.85);
+  color: var(--ink);
+  border-left: 6px solid var(--flavin-pink);
+  font-weight: 700;
+}
+.pillButton--primary:hover {
+  background: var(--flavin-yellow);
+  color: var(--ink);
+}
+.pillButton--secondary {
+  background: rgba(210, 227, 234, 0.82);
+  color: var(--ink);
+  border-left: 5px solid var(--ink);
+  box-shadow: none;
+}
+.pillButton--secondary:hover {
+  background: var(--flavin-yellow);
+  color: var(--ink);
+}
+.eyebrow { font-size: .72rem; letter-spacing: .06em; }
+.mdxContent { line-height: 1.75; }
+.mdxContent h2 { font-family: var(--font-mono); font-weight: 700; letter-spacing: -0.02em; }
+.mdxContent h3 { font-family: var(--font-mono); font-size: 1.15rem; }
+.tableScroll { border: 1px solid var(--ink); border-left: 5px solid var(--flavin-pink); border-radius: 0; background: rgba(241, 239, 225, 0.65); }
+.mdxContent table { border-block: 0; }
+.mdxContent th { background: rgba(210, 227, 234, 0.68); font-family: var(--font-mono); font-size: .76rem; text-transform: uppercase; border-bottom: 1px solid var(--ink); }
+.mdxContent td { border-bottom: 1px dotted rgba(41, 43, 37, 0.38); }
+.mdxHighlight { background: linear-gradient(transparent 45%, var(--flavin-yellow) 45%, var(--flavin-yellow) 92%, transparent 92%); padding: 0 .1em; border-radius: 0; }
+.regelruta { border: 1.5px solid var(--ink); border-left: 5px solid var(--flavin-pink); text-align: left; background: rgba(211, 228, 235, 0.45); font-family: var(--font-mono); border-radius: 0; }
+.custom-quote { border-left: 4px solid var(--flavin-yellow); border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); background: rgba(242, 240, 228, 0.72); border-radius: 0; }
+.custom-quote [lang="es"] { font-weight: 700; }
+.subject-box { border: 1px solid var(--ink); border-left: 4px solid var(--flavin-blue); background: rgba(210, 227, 234, 0.48); border-radius: 0; }
+@media print {
+  body { background: white; color: black; }
+  header, footer, .skipLink { display: none !important; }
+  a { text-decoration: none; }
+  .mdxContent { font-size: 11pt; }
 }

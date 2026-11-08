@@ -1,0 +1,70 @@
+---
+id: X071
+title: 'Semantiska roller, agentivitet och animacitetshierarkin'
+description: 'Tematiska relationer: agent, patient, tema, recipiens, experimentador, instrument och animacitetshierarkins inflytande på spansk syntax.'
+slug: '/fordjupning/semantik/semantiska-roller-och-animacitetshierarkin'
+category: 'Fördjupning'
+suggestedLevels: ['B2', 'C1', 'C2']
+rigoros: true
+prerequisites: ["G01", "V01", "X025", "X045"]
+sources: ["RAE NGLE Sintaxis", "Fillmore: The Case for Case", "Ignacio Bosque"]
+---
+
+<LessonIntro
+  situation="Fördjupad formell semantik och syntax i Om-Spanskas rigorösa läge. Här kartläggs de semantiska (tematiska) rollerna i spanska satser: hur underliggande roller som Agent, Patient, Upplevare och Instrument tilldelas av predikatet och hur den universella animacitetshierarkin formar språkets grammatiska regler."
+  goals={[
+    "Definiera och identifiera de tematiska rollerna: Agent, Patient, Tema, Recipiens, Upplevare, Benefaktiv och Instrument",
+    "Förstå animacitetshierarkin: Människa > Besjälad > Konkret ting > Abstrakt begrepp",
+    "Koppla animacitet till syntaktiska fenomen: personligt a, dativ dubblering och leísmo",
+    "Analysera avsaknad av agentivitet vid reflexiva och antikausativa konstruktioner"
+  ]}
+  prerequisites={[
+    { href: "/docs/fordjupning/verbochvalens/valensteori-och-konstruktionens-argument", label: "X025: Valensteori" },
+    { href: "/docs/fordjupning/syntax/differentiell-objektsmarkering-personligt-a-i-alla-gransfall", label: "X045: Personligt a" }
+  ]}
+/>
+
+## 1. De tematiska rollerna (*Roles temáticos / $\theta$-roles*)
+
+Medan subjekt och objekt är **syntaktiska funktioner**, är semantiska roller **betydelsebaserade relationer** mellan deltagarna och händelsen:
+
+```
+                            SEMANTISKA ROLLER
+    ROLL                  DEFINITION                      AUTENTISKT EXEMPEL
+    Agent (Agente)        Medveten igångsättare av handling   JUAN abrió la puerta.
+    Patient (Paciente)    Den som förändras / påverkas fysiskt El viento rompió EL CRISTAL.
+    Tema (Tema)           Den entitet som flyttas el omtalas   María tiene UN LIBRO.
+    Upplevare (Exper.)    Kännande varelse som erfar tillstånd A PEDRO le gusta la música.
+    Recipiens (Destin.)   Mottagare av en överföring          Dio el regalo A SU MADRE.
+    Instrument (Instr.)   Verktyg som handlingen utförs med   Abrió la caja CON UN CUCHILLO.
+```
+
+---
+
+## 2. Animacitetshierarkins makt över spansk grammatik
+
+I spanskan är **animacitet (grad av liv/medvetande)** inte bara en semantisk kuriosa — det är en **aktiv syntaktisk motor** som styr:
+1. **Differentiell objektsmarkering (DOM):** Människor kräver *a*, döda ting förbjuder det (*Vi a Juan* vs. *Vi el coche*).
+2. **Klitisk dubblering:** Mänskliga indirekta objekt dubbleras nästan alltid (*Le di el libro a Juan*).
+3. **Leísmo:** Spridningen av *le* för direkt objekt sker uteslutande vid animata manliga referenter (*A Juan le vi*).
+4. **Oavsiktliga händelser (*Se accidental*):** Människan avlastas från agentrollen och görs till dativupplevare: *Se ME cayó el vaso* (inte \*Jag tappade glaset, utan glaset föll från mig).
+
+---
+
+## 3. MiniQuiz
+
+<MiniQuiz
+  questions={[
+    {
+      prompt: "Vilken semantisk roll har 'A María' i meningen 'A María le asustan las tormentas'?",
+      options: [
+          "Upplevare (experimentador / experiencer), eftersom hon erfar en psykologisk och emotionell reaktion",
+          "Agent",
+          "Instrument",
+          "Patient som förändras materiellt"
+        ],
+      answer: 0,
+      explanation: "I psykologiska reaktionssatser är den person som känner känslan eller reaktionen en upplevare (experimentador/experiencer), inte en aktiv agent.",
+    }
+  ]}
+/>

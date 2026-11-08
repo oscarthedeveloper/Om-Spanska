@@ -14,7 +14,9 @@ type SearchRecord = {
   c: string;   // kategori
   k: string;   // sort
   s: string[]; // underrubriker
+  sl?: string[]; // underrubriker lättsam
   b: string;   // brödtext
+  bl?: string; // brödtext lättsam
   r?: boolean; // rigoros
 };
 
@@ -40,9 +42,12 @@ function search(records: SearchRecord[], raw: string, mode: 'lattsam' | 'rigoros
     if (mode === 'lattsam' && r.r) continue;
     const searchTitle = mode === 'lattsam' && r.tl ? r.tl : r.t;
     const title = fold(searchTitle);
-    const desc = fold(mode === 'lattsam' && r.dl ? r.dl : r.d);
-    const subs = fold(r.s.join(' '));
-    const body = fold(r.b);
+    const searchDesc = mode === 'lattsam' && r.dl ? r.dl : r.d;
+    const desc = fold(searchDesc);
+    const searchSubs = mode === 'lattsam' && r.sl ? r.sl : r.s;
+    const subs = fold(searchSubs.join(' '));
+    const searchBody = mode === 'lattsam' && r.bl ? r.bl : r.b;
+    const body = fold(searchBody);
 
     let score = 0;
     let matchedAll = true;
@@ -62,7 +67,7 @@ function search(records: SearchRecord[], raw: string, mode: 'lattsam' | 'rigoros
     if (!matchedAll || score === 0) continue;
     if (r.k === 'grammatik') score += 4;
     if (mode === 'lattsam' && r.r) continue;
-    hits.push({...r, score, excerpt: excerptAround(r.b || r.d, terms[0])});
+    hits.push({...r, score, excerpt: excerptAround(searchBody || searchDesc, terms[0])});
   }
 
   return hits.sort((a, b) => b.score - a.score).slice(0, 12);

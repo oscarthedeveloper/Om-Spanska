@@ -4,9 +4,9 @@ import styles from '../docs/docs.module.css';
 
 export default function MerLayout({children}: {children: React.ReactNode}) {
   return (
-    <div className={styles.shell}>
+    <main className={styles.shell}>
       <Sidebar nodes={getSidebar('mer')} heading="Mer grammatik" />
       {children}
-    </div>
+    </main>
   );
 }

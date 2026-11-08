@@ -1,0 +1,87 @@
+---
+id: X037
+title: 'Tempus i indirekt och inbäddat tal: consecutio temporum och undantag'
+description: 'Tempusföljd (consecutio temporum / concordancia de tiempos): tempusskifte (backshift) vid dåtidsmatris och undantag vid generella sanningar.'
+slug: '/fordjupning/verbochvalens/tempus-i-indirekt-och-inbaddat-tal-consecutio-temporum'
+category: 'Fördjupning'
+suggestedLevels: ['B2', 'C1', 'C2']
+rigoros: true
+prerequisites: ["G01", "V01", "T01", "T12"]
+sources: ["RAE NGLE Sintaxis", "Gili Gaya: Curso superior de sintaxis española", "Manuel Seco"]
+---
+
+<LessonIntro
+  situation="Fördjupad syntaktisk analys i Om-Spanskas rigorösa läge. Här kartläggs spanskans tempusföljd (consecutio temporum) vid indirekt anföring: hur bisatsens verb anpassas när huvudsatsen står i dåtid, samt när talaren kan bryta tempusskiftet för att markera aktuell sanning."
+  goals={[
+    "Behärska spanskans tempusskiften (backshift) från direkt tal till indirekt tal i dåtid",
+    "Koppla indikativa och konjunktiva tempuspar i över- och underordnade satser",
+    "Förstå undantagen från consecutio temporum vid universella sanningar och framtida relevans",
+    "Hantera deiktiska skiften för pronomen, rums- och tidsadverbial vid referat"
+  ]}
+  prerequisites={[
+    { href: "/docs/verb/tempus/tempusfoljd", label: "T12: Tempusföljd" },
+    { href: "/docs/verb/tempus/indirekt-tal", label: "T13: Indirekt tal" }
+  ]}
+/>
+
+## 1. Tempusskiftets grundprincip (*El reajuste temporal*)
+
+När en huvudsats står i **dåtid (preteritum, imperfekt eller pluskvamperfekt)** förskjuts bisatsens tempus bakåt längs tidslinjen:
+
+```
+DIREKT TAL (Presensreferens) ──> INDIREKT TAL EFTER DÅTID (Historisk referens)
+Presens indikativ            ──> Imperfekt indikativ
+Preteritum / Perfekt         ──> Pluskvamperfekt indikativ
+Futurum simplex              ──> Konditionalis simplex
+Futurum perfekt              ──> Konditionalis perfekt
+Presens konjunktiv           ──> Imperfekt konjunktiv (-ra / -se)
+Perfekt konjunktiv           ──> Pluskvamperfekt konjunktiv (-ra / -se)
+```
+
+---
+
+## 2. Den fullständiga matrisen för indirekt anföring
+
+| Direkt yttrande | Matrisverb i dåtid (*Dijo que...*) | Förskjuten form i bisatsen |
+| :--- | :--- | :--- |
+| *«Tengo hambre.»* (Presens ind.) | *Dijo que...* | *...**tenía** hambre.* (Imperfekt ind.) |
+| *«Compré un coche.»* (Preteritum) | *Dijo que...* | *...**había comprado** un coche.* (Pluskvamperfekt) |
+| *«He terminado.»* (Perfekt) | *Dijo que...* | *...**había terminado**.* (Pluskvamperfekt) |
+| *«Iré mañana.»* (Futurum) | *Dijo que...* | *...**iría** al día siguiente.* (Konditionalis) |
+| *«Habré vuelto a las cinco.»* | *Dijo que...* | *...**habría vuelto** a las cinco.* (Konditionalis perf.) |
+| *«Quiero que vengas.»* (Pres. konj.) | *Quería que...* | *...**vinieras/vinieses**.* (Imperfekt konj.) |
+| *«Espero que haya llegado.»* | *Esperaba que...* | *...**hubiera/hubiese llegado**.* (Pluskvamperfekt konj.) |
+
+---
+
+## 3. Undantag: När tempusskiftet bryts
+
+Enligt RAE:s *NGLE* behöver tempusskiftet inte genomföras om bisatsens innehåll **fortfarande är sant, giltigt eller framtida i talarens eget talögonblick**:
+
+### A. Allmängiltiga sanningar och vetenskapliga fakta:
+- *Copérnico demostró que la Tierra **gira** alrededor del Sol.* (Presens *gira* behålls eftersom jorden fortfarande snurrar!).
+
+### B. Framtida relevans bortom talögonblicket:
+- Om Juan i måndags sa: *«Llegaré el viernes»*, och vi refererar yttrandet på onsdag (före fredagen), kan vi säga:
+  - *Juan dijo que **llegará** el viernes.* (Futurum behålls för att fredag ligger i framtiden för oss).
+  - *Juan dijo que **llegaría** el viernes.* (Konditionalis är också fullt korrekt).
+
+---
+
+## 4. MiniQuiz
+
+<MiniQuiz
+  questions={[
+    {
+      prompt: "Hur återges yttrandet '«No creo que Juan tenga razón»' i indirekt anföring efter dåtidsverbet 'Ella dijo que...'?",
+      options: [
+          "Ella dijo que no creía que Juan tuviera razón.",
+          "Ella dijo que no creyó que Juan tenga razón.",
+          "Ella dijo que no cree que Juan tenía razón.",
+          "Ella dijo que no creía que Juan tendría razón."
+        ],
+      answer: 0,
+      explanation: "Enligt reglerna för consecutio temporum förskjuts huvudsatsens presens (no creo) till imperfekt indikativ (no creía), och bisatsens presens konjunktiv (tenga) förskjuts till imperfekt konjunktiv (tuviera/tuviese).",
+    }
+  ]}
+/>

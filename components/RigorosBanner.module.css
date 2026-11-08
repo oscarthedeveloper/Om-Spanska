@@ -1,9 +1,10 @@
 .banner {
   margin: var(--s-md) 0 var(--s-lg);
-  padding: var(--s-md);
-  border-radius: var(--r-md);
-  background: var(--surface-soft);
-  border: 1px solid var(--hairline);
+  padding: 14px 18px;
+  border-radius: 0;
+  background: rgba(210, 227, 234, 0.72);
+  border: 1.5px solid #292b25;
+  border-left: 5px solid #d86b7c;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -19,37 +20,41 @@
 }
 
 .badge {
-  font-size: 0.75rem;
-  font-weight: 600;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
   padding: 3px 8px;
-  background: var(--canvas);
-  border: 1px solid var(--hairline);
-  border-radius: var(--r-full);
-  color: var(--ink);
+  background: #ede63b;
+  border: 1px solid #292b25;
+  border-radius: 0;
+  color: #242620;
   white-space: nowrap;
 }
 
 .text {
   margin: 0;
-  font-size: 0.875rem;
-  color: var(--muted);
-  line-height: 1.4;
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  color: #2f312a;
+  line-height: 1.45;
 }
 
 .button {
-  border: 0;
-  background: var(--ink);
-  color: var(--canvas);
-  font-family: var(--font-sans);
-  font-size: 0.8125rem;
-  font-weight: 500;
+  border: 1px solid #292b25;
+  border-left: 4px solid #ede63b;
+  background: #292b25;
+  color: #f1efe1;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
   padding: 6px 12px;
-  border-radius: var(--r-full);
+  border-radius: 0;
   cursor: pointer;
   white-space: nowrap;
-  transition: opacity 0.15s ease;
+  transition: background-color 0.15s ease, color 0.15s ease;
 }
 
 .button:hover {
-  opacity: 0.85;
+  background: #ede63b;
+  color: #242620;
 }

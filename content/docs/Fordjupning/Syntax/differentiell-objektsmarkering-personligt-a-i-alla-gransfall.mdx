@@ -1,0 +1,87 @@
+---
+id: X045
+title: 'Differentiell objektsmarkering: personligt a i alla gränsfall'
+description: 'Differentiell objektsmarkering (DOM): animacitets- och specificitetshierarkin, personifiering, bortfall vid dativkollision och obestämda pronomen.'
+slug: '/fordjupning/syntax/differentiell-objektsmarkering-personligt-a-i-alla-gransfall'
+category: 'Fördjupning'
+suggestedLevels: ['B2', 'C1', 'C2']
+rigoros: true
+prerequisites: ["G01", "P01", "R02", "X018"]
+sources: ["RAE NGLE Sintaxis", "Leonetti: La marcación diferencial de objeto", "Ignacio Bosque"]
+---
+
+<LessonIntro
+  situation="Fördjupad syntaktisk analys i Om-Spanskas rigorösa läge. Här kartläggs spanskans differentiella objektsmarkering (DOM / personligt a): reglerna och undantagen som styr när det direkta objektet måste föregås av prepositionen a, samt varför animacitet och specificitet samverkar."
+  goals={[
+    "Förstå mekanismen bakom spanskans differentiella objektsmarkering (DOM)",
+    "Analysera animacitetshierarkin: människor > husdjur > vilda djur > konkreta ting > abstrakta begrepp",
+    "Identifiera när personligt a faller bort för att undvika fonetisk och syntaktisk kollision med dativ",
+    "Hantera personligt a vid obestämda pronomen (a nadie, a alguien, a todos, a cualquiera)"
+  ]}
+  prerequisites={[
+    { href: "/docs/prepositioner/introduktion", label: "P01: Prepositionen a" },
+    { href: "/docs/fordjupning/nominalfras/definithet-specificitet-och-generisk-referens", label: "X018: Definithet och specificitet" }
+  ]}
+/>
+
+## 1. Animacitets- och Specificitetshierarkin
+
+I modern typologi kallas spanskans personliga *a* för **differentiell objektsmarkering (DOM)**. Märkningen uppträder inte godtyckligt, utan styrs av två korsande hierarkier:
+
+```
+ANIMACITET:  Människa  >  Husdjur  >  Insekt/Vilddjur  >  Dött föremål
+                  ▲          ▲
+                  │          │
+SPECIFICITET: Bestämd  >  Specifik  >  Icke-specifik (Roll)  >  Generisk
+```
+
+### Huvudregler:
+1. **Bestämd människa:** Kräver alltid *a*:
+   - *Vi **a** María.* / *Conozco **al** profesor.*
+2. **Obestämda specifika pronomen för personer:** Kräver alltid *a*:
+   - *No vi **a** nadie.* / *Busco **a** alguien.* / *Invité **a** todos.*
+3. **Husdjur med personlig relation:** Tar *a*:
+   - *Paseo **a** mi perro.* / *Acarició **a** su gata.*
+
+---
+
+## 2. Svåra gränsfall och avvikelser
+
+### A. Personifiering av abstrakta entiteter eller institutioner
+När abstrakta begrepp, länder eller organisationer behandlas som kännande eller agerande aktörer sätts *a* ut:
+- *Amar **a** la patria.* (Älska fosterlandet).
+- *La muerte llama **a** todos.* (Döden kallar på alla).
+- *El club fichó **al** delantero.* vs. *El país teme **a** la guerra.*
+
+### B. Bortfall vid kollision med dativ (*Evitación del choque preposicional*)
+När ett ditransitivt verb har **både ett direkt och ett indirekt objekt** som båda är personer med prepositionen *a*, stryks ofta *a* före det direkta objektet för att undvika syntaktisk förvirring:
+- *Presenté **mi novio** **a** mis padres.* (Snarare än \**Presenté a mi novio a mis padres*).
+- *Entregaron **el rehén** **a** la policía.*
+
+### C. Verbet *tener*: Det stora undantaget
+Verbet *tener* styr i normalfallet **inte** personligt *a*, trots mänskliga objekt:
+- *Tengo dos hermanos.* (Aldrig \**Tengo a dos hermanos*).
+- *Tengo un buen médico.*
+- **Undantag:** Om *tener* betyder att hålla någon fången, bunden eller i ett tillstånd krävs *a*:
+  - *Tienen **al** sospechoso detenido.*
+  - *Tengo **a** mi madre enferma en el hospital.*
+
+---
+
+## 3. MiniQuiz
+
+<MiniQuiz
+  questions={[
+    {
+      prompt: "I vilken av följande meningar är det KORREKT att INTE använda personligt a?",
+      options: [
+          "Tengo tres hermanas en Madrid. (Eftersom verbet tener vid ren släktskap/ägande inte tar personligt a)",
+          "No vi nadie en la calle.",
+          "El perro mordió Juan.",
+          "Buscamos la doctora García."
+        ],
+      answer: 0,
+      explanation: "Verbet 'tener' i betydelsen besitta eller ha släktingar styr som grundregel inte personligt a: 'Tengo tres hermanas' (medan verben i de andra alternativen obligatoriskt kräver 'a nadie', 'a Juan', 'a la doctora').",
+    }
+  ]}
+/>

@@ -1,0 +1,134 @@
+---
+id: X004
+title: 'Ordaccentens morfofonologi och sekundärbetoning'
+description: 'Prosodisk klassificering (oxítonas, paroxítonas, proparoxítonas), RAE:s accentregler, diakritisk tilde och sekundärbetoning i -mente.'
+slug: '/fordjupning/ljudochprosodi/ordaccentens-morfofonologi-och-sekundarbetoning'
+category: 'Fördjupning'
+suggestedLevels: ['B2', 'C1', 'C2']
+rigoros: true
+prerequisites: ["G01", "G02", "X001", "X002"]
+sources: ["RAE Ortografía de la lengua española 2010", "RAE NGLE Fonética y fonología"]
+---
+
+<LessonIntro
+  situation="Fördjupad prosodisk analys i Om-Spanskas rigorösa läge. Här utforskas spanskans ordaccent (*acento prosódico*), RAE:s strikta ortografiska regler för den grafiska tilden (*acento ortográfico*), diakritisk funktion samt sekundärbetonade morfem."
+  goals={[
+    "Klassificera spanska ord i de fyra prosodiska kategorierna: agudas, llanas, esdrújulas och sobresdrújulas",
+    "Förstå den fonologiska motiveringen bakom RAE:s standardregler för skriven accent",
+    "Tillämpa diakritisk accent (tilde diacrítica) på homofona enstaviga och tvåstaviga ord",
+    "Analysera den unika dubbelbetoningen i adverb bildade med suffixet -mente"
+  ]}
+  prerequisites={[
+    { href: "/docs/grunder/alfabet", label: "G01: Alfabet och ortografi" },
+    { href: "/docs/grunder/uttal", label: "G02: Spanskt uttal i praktiken" }
+  ]}
+/>
+
+## 1. Den prosodiska ordaccentens natur i spanskan
+
+Till skillnad från svenskan (som är ett tonaccentspråk med kontrast mellan akut och grav accent, t.ex. *anden* [anden i flaskan] vs. *anden* [fågeln]) är spanskan ett **tryckaccentspråk (*acento de intensidad*)**. Ordaccenten kännetecknas av:
+1. **Högre grundton (F0-topp)**
+2. **Ökad akustisk duration (längd)**
+3. **Större ljudstyrka (amplitud)**
+
+### Fonematisk funktion och minimala trillingar
+
+Ordaccentens position i spanskan är **fri och distinktiv (betydelseskiljande)**. En flyttning av accenten förändrar ordets grammatiska kategori och semantiska innebörd:
+
+| Aguda (sista stavelsen) | Llana (näst sista) | Esdrújula (tredje från slutet) |
+| :--- | :--- | :--- |
+| *canto* [kan.ˈto] &rarr; **cantó** (*han sjöng*, preteritum) | *canto* [ˈkan.to] &rarr; **canto** (*jag sjunger*, presens) | *canto* &rarr; **cántaro** (*krus*) |
+| *limito* &rarr; **limitó** (*han begränsade*) | *limito* &rarr; **limito** (*jag begränsar*) | *limito* &rarr; **límite** (*gräns*) |
+| *celebro* &rarr; **celebró** (*han firade*) | *celebro* &rarr; **celebro** (*jag firar*) | *celebro* &rarr; **célebre** (*berömd*) |
+
+---
+
+## 2. De fyra prosodiska kategorierna
+
+Klassificeringen sker genom att räkna stavelser från ordets slut:
+
+```
+SOBREESDRÚJULA        ESDRÚJULA              LLANA / GRAVE           AGUDA
+(Fjärde eller mer)   (Tredje från slutet)    (Näst sista)            (Sista stavelsen)
+  cóm-pra-me-lo           mé-di-co               me-sa                   ca-fé
+```
+
+| Kategori | Betoning på | Standardregel för skriven tilde (RAE) | Exempel med tilde | Exempel utan tilde |
+| :--- | :--- | :--- | :--- | :--- |
+| **Agudas (Oxítonas)** | Sista stavelsen | **Skrivs ut** om ordet slutar på vokal, **-n** eller **-s**. | *café*, *canción*, *compás* | *papel*, *reloj*, *cantar*, *Madrid* |
+| **Llanas / Graves (Paroxítonas)** | Näst sista stavelsen | **Skrivs ut** om ordet slutar på konsonant som **INTE** är vokal, -n eller -s. | *árbol*, *fácil*, *líder*, *césped* | *casa*, *examen*, *crisis*, *cantan* |
+| **Esdrújulas (Proparoxítonas)** | Tredje stavelsen från slutet | **Skrivs ALLTID ut** utan undantag. | *médico*, *música*, *pájaro*, *rápido* | *(Finns inga)* |
+| **Sobreesdrújulas** | Fjärde eller femte från slutet | **Skrivs ALLTID ut** utan undantag (ofta imperativ + klitiska pronomen). | *cómpramelo*, *explícaselo*, *tráigansela* | *(Finns inga)* |
+
+> [!NOTE]
+> **Varför har spanskan denna regel?** Cirka 80 % av alla spanska ord slutar på vokal, -n eller -s och är betonade på näst sista stavelsen (*casa, tienen, libros*). Resterande ord slutar oftast på annan konsonant och är betonade på sista stavelsen (*amor, ciudad, papel*). RAE:s accentregler är därför designade för att **minimera antalet skrivna accenter** i skriftspråket: tilde skrivs bara när ordet bryter mot detta statistiska grundmönster!
+
+---
+
+## 3. Diakritisk accent (*Tilde diacrítica*)
+
+Diakritisk accent används för att skilja mellan **tonande ord (lexikala ord med tryck)** och **obetonade kllitiska ord** med identisk stavning:
+
+### Enstaviga par
+
+| Obetonad form (utan tilde) | Betydelse & klass | Betonad form (med tilde) | Betydelse & klass |
+| :--- | :--- | :--- | :--- |
+| **el** | Bestämd artikel maskulin (*el libro*) | **él** | Personligt subjektspronomen (*él canta*) |
+| **tu** | Possessivt pronomen (*tu casa*) | **tú** | Personligt subjektspronomen (*tú cantas*) |
+| **mi** | Possessivt pronomen (*mi amigo*) / musikalisk ton | **mí** | Prepositionsstyrt objektspronomen (*para mí*) |
+| **te** | Objektspronomen (*te veo*) | **té** | Substantiv (*en kopp te*) |
+| **se** | Reflexivt/klitiskt pronomen (*se lava*) | **sé** | Verb: *yo sé* (saber) / *sé tú* (ser imperativ) |
+| **de** | Preposition (*de Madrid*) | **dé** | Verb: konjunktiv av *dar* (*que me dé el libro*) |
+| **si** | Konditionalkonjunktion (*si vienes*) / ton | **sí** | Jakande svarsord (*sí*) / reflexivt (*para sí*) |
+| **mas** | Litterär konjunktion: *men* (*quiso, mas no pudo*) | **más** | Adverb / kvantifierare: *mer* (*quiero más*) |
+
+### Frågeord och utropsord (*Interrogativos y exclamativos*)
+
+Fråge- och utropsord bär alltid skriven tilde när de introducerar direkta eller indirekta frågor/utrop, i kontrast mot de obetonade relativa konjunktionerna:
+
+- *¿**Qué** quieres?* vs. *El libro **que** compré.*
+- *No sé **dónde** está.* vs. *La casa **donde** vivo.*
+- *¿**Cómo** estás?* vs. *Tan blanco **como** la nieve.*
+- *¡**Cuánto** tiempo!* vs. *Hizo **cuanto** pudo.*
+
+---
+
+## 4. Dubbelbetoning i adverb på *-mente*
+
+Adverb bildade med suffixet **-mente** är de enda orden i hela det spanska språket som har **två självständiga fonologiska accenter**:
+1. En **sekundärbetoning** på grundadjektivets betonade stavelse.
+2. En **primärbetoning** på suffixets näst sista stavelse (*-mén-te*).
+
+```
+         Sekundär F0-topp        Primär F0-topp
+               │                       │
+               ▼                       ▼
+            [ ˈfa  -  sil  -  men  -  ˈte ]
+```
+
+### Ortografisk konsekvens:
+Enligt RAE:s regel bibehåller adjektivet sin tilde **om och endast om grundadjektivet hade skriven tilde som självständigt ord**:
+- *fácil* (tilde) &rarr; **fácilmente**
+- *rápido* (tilde) &rarr; **rápidamente**
+- *feliz* (ingen tilde) &rarr; **felizmente**
+- *lento* (ingen tilde) &rarr; **lentamente**
+
+---
+
+## 5. MiniQuiz
+
+<MiniQuiz
+  questions={[
+    {
+      prompt: "Varför skrivs ordet 'difícilmente' med tilde på det första i:et?",
+      options: [
+          "Eftersom grundadjektivet 'difícil' har tilde och behåller den i sammansättningen med -mente",
+          "Eftersom ordet är en sobreesdrújula",
+          "Eftersom alla ord som slutar på -mente måste ha skriven tilde",
+          "Eftersom tilden är diakritisk"
+        ],
+      answer: 0,
+      explanation: "Adverb på -mente har dubbelbetoning och lyder under en specialregel: de behåller adjektivets ursprungliga tilde om det hade en (difícil -> difícilmente), men får inte tilde om grundadjektivet saknade sådan (feliz -> felizmente).",
+    }
+  ]}
+/>

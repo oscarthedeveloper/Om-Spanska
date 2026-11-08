@@ -150,3 +150,60 @@
   .options { grid-template-columns: minmax(0, 1fr); }
   .quiz :global(.pillButton) { width: 100%; }
 }
+/* Flavin Coordinate-Grid MiniQuiz */
+.quiz {
+  border: 1.5px solid #292b25;
+  border-left: 6px solid #d86b7c;
+  border-radius: 0;
+  background-color: rgba(241, 239, 225, 0.8);
+}
+
+.topline {
+  background: rgba(210, 227, 234, 0.78);
+  padding: 6px 12px;
+  border: 1px solid #292b25;
+}
+
+.eyebrow {
+  color: #b5485a;
+  font-weight: 700;
+}
+
+.prompt {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  color: #242620;
+}
+
+.option {
+  border: 1px solid #292b25;
+  border-left: 4px solid #ede63b;
+  border-radius: 0;
+  background: rgba(241, 239, 225, 0.9);
+  font-family: var(--font-mono);
+}
+
+.option:hover:not(:disabled) {
+  background: rgba(237, 230, 59, 0.62);
+  transform: none;
+}
+
+.optionLetter {
+  border-radius: 0;
+  border: 1px solid #292b25;
+  background: rgba(210, 227, 234, 0.8);
+}
+
+@media (max-width: 640px) {
+  .quiz {
+    margin-inline: 0;
+  }
+
+  .topline {
+    flex-wrap: wrap;
+  }
+
+  .options {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  }
+}

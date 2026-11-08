@@ -1,0 +1,103 @@
+---
+id: X021
+title: 'Prepositionsattribut med de och deras semantiska tolkningar'
+description: 'Subjektiv kontra objektiv genitiv (el amor de Dios), definitiv apposition (la ciudad de Madrid), partitiva och kvalitativa tolkningar.'
+slug: '/fordjupning/nominalfras/prepositionsattribut-med-de-och-deras-tolkningar'
+category: 'Fördjupning'
+suggestedLevels: ['B2', 'C1', 'C2']
+rigoros: true
+prerequisites: ["G01", "S01", "P01", "X016"]
+sources: ["RAE NGLE Sintaxis", "Ignacio Bosque", "Hernanz & Brucart: La sintaxis"]
+---
+
+<LessonIntro
+  situation="Fördjupad semantisk och syntaktisk analys i Om-Spanskas rigorösa läge. Här kartläggs prepositionen des mångfacetterade roller i nominalfrasen: från den klassiska tvetydigheten mellan subjektiv och objektiv genitiv till definitiv apposition och partitiva relationer."
+  goals={[
+    "Identifiera och disambiguera subjektiv genitiv kontra objektiv genitiv",
+    "Förstå mekanismen bakom definitiv och förklarande apposition (la ciudad de Madrid, el mes de mayo)",
+    "Klassificera partitiva, materiella och kvalitativa de-fraser",
+    "Analysera syntaktiska restriktioner vid samordning av flera de-komplement"
+  ]}
+  prerequisites={[
+    { href: "/docs/substantiv/genus", label: "S01: Substantiv och artiklar" },
+    { href: "/docs/prepositioner/introduktion", label: "P01: Prepositioner" }
+  ]}
+/>
+
+## 1. Den syntaktiska mångtydigheten hos komplement med *de*
+
+I avsaknad av morfologiska kasusändelser är prepositionen **de** spanskans universella länk mellan ett substantivhuvud och dess nominala modifikatorer. En fras som:
+- *El miedo de los enemigos*
+
+kan i isolation ha **två diametralt motsatta semantiska tolkningar**:
+1. **Subjektiv genitiv (*genitivo subjetivo*):** Fienderna känner fruktan (*Los enemigos tienen miedo*).
+2. **Objektiv genitiv (*genitivo objetivo*):** Någon annan fruktar fienderna (*Alguien teme a los enemigos*).
+
+---
+
+## 2. Taxonomi över *de*-attributets funktioner
+
+```
+                            SEMANTISKA ROLLER FÖR DE
+       ┌───────────────────────────────┼───────────────────────────────┐
+1. ARGUMENTIELLA ROLLER           2. DEFINITIV APPOSITION        3. KVALITET / MATERIAL
+   Subjektiv genitiv                 la ciudad de Toledo            un reloj de oro
+   Objektiv genitiv                  el mes de mayo                 un hombre de honor
+```
+
+### A. Subjektiv och objektiv genitiv vid deverbala substantiv
+När ett verb nominaliseras ärvs dess underliggande argument:
+
+| Konstruktion | Deverbal nominalfras | Underliggande verbal sats | Genitivtyp |
+| :--- | :--- | :--- | :--- |
+| **Agent** | *El canto de los pájaros* | *Los pájaros cantan.* | **Subjektiv genitiv** |
+| **Agent** | *La llegada del presidente* | *El presidente llegó.* | **Subjektiv genitiv** |
+| **Patient** | *La construcción del puente* | *Alguien construye el puente.* | **Objektiv genitiv** |
+| **Patient** | *La expulsión de los invasores* | *Alguien expulsó a los invasores.* | **Objektiv genitiv** |
+
+> [!TIP]
+> **Disambiguering genom prepositionen *por*:** För att undvika kollision mellan två *de*-fraser kodas subjektet/agenten med **por** när objektet tar *de*:
+> - *La captura del fugitivo **por la policía**.* (Polisens gripande av flyktingen).
+
+---
+
+## 3. Definitiv och specificerande apposition (*De apositivo*)
+
+I konstruktioner som *la ciudad de Madrid* eller *el mes de mayo* fungerar *de* inte som en possessiv markör (Madrid äger inte staden). I stället råder **fullständig referentiell identitet** mellan de två substantiven ($A = B$):
+
+- *la ciudad de Valencia* = staden som är Valencia.
+- *el mes de octubre* = månaden som heter oktober.
+- *la calle de Alcalá* = gatan som heter Alcalá.
+- *el título de doctor* = titeln som innebär doktor.
+- *la fiesta de Navidad* = högtiden som är julen.
+
+---
+
+## 4. Kvalitativa och materiella attribut
+
+1. **Material och substans:**
+   - *una mesa de madera* (ett träbord), *un vaso de cristal* (ett dricksglas).
+2. **Egenskap och karaktär (Inherent kvalitet):**
+   - *un hombre **de honor*** (en hedersman), *una mujer **de talento*** (en begåvad kvinna).
+3. **Innehåll (*Contenido*):**
+   - *un vaso **de agua*** (ett glas vatten — mätfras), *una taza **de café***.
+
+---
+
+## 5. MiniQuiz
+
+<MiniQuiz
+  questions={[
+    {
+      prompt: "I frasen 'La traducción del texto por el profesor', vilken semantisk roll har 'del texto' respektive 'por el profesor'?",
+      options: [
+          "'Del texto' är objektiv genitiv (patient) och 'por el profesor' är agent (subjektiv roll)",
+          "'Del texto' är subjektiv genitiv och 'por el profesor' är mottagare",
+          "Båda är partitiva komplement",
+          "'Por el profesor' är ett rumsadverbial"
+        ],
+      answer: 0,
+      explanation: "I nominaliseringen av verbet traducir (översätta texten -> översättningen av texten) är texten det som översätts (objektiv genitiv / patient), medan läraren är den som utför handlingen (agent, uttryckt med por för att undvika dubbla de-fraser).",
+    }
+  ]}
+/>

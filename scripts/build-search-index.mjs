@@ -32,6 +32,20 @@ function parseFrontmatter(raw) {
   return {data, body: raw.slice(m[0].length)};
 }
 
+function parseBool(val) {
+  if (typeof val === 'boolean') return val;
+  if (typeof val === 'string') {
+    const lower = val.trim().toLowerCase();
+    if (lower === 'true') return true;
+    if (lower === 'false') return false;
+  }
+  return Boolean(val);
+}
+
+function stripRigorosBlocks(text) {
+  return text.replace(/<Rigoros[\s\S]*?<\/Rigoros>/g, ' ');
+}
+
 /** Gör MDX till ren, sökbar text. */
 function toPlainText(body) {
   return body
@@ -82,11 +96,21 @@ for (const [dir, base, fallbackCategory] of [
     const lattsamFile = path.join(rootLattsam, path.relative(root, file));
     let tLattsam;
     let dLattsam;
+    let sLattsam;
+    let bLattsam;
     if (fs.existsSync(lattsamFile)) {
       const parsedL = parseFrontmatter(fs.readFileSync(lattsamFile, 'utf8'));
       if (parsedL.data.title) tLattsam = parsedL.data.title;
       if (parsedL.data.description) dLattsam = parsedL.data.description;
+      sLattsam = headingsOf(parsedL.body);
+      bLattsam = toPlainText(parsedL.body).slice(0, 4000);
+    } else {
+      const bodyClean = stripRigorosBlocks(body);
+      sLattsam = headingsOf(bodyClean);
+      bLattsam = toPlainText(bodyClean).slice(0, 4000);
     }
+
+    const isRigoros = parseBool(data.rigoros);
 
     records.push({
       t: data.title || segments,
@@ -96,9 +120,11 @@ for (const [dir, base, fallbackCategory] of [
       h: `${base}/${segments}`,
       c: category,
       k: 'grammatik',
-      r: Boolean(data.rigoros),
+      r: isRigoros,
       s: headingsOf(body),
+      sl: sLattsam,
       b: toPlainText(body).slice(0, 4000),
+      bl: bLattsam,
     });
   }
 }

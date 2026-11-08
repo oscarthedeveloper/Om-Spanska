@@ -1,0 +1,79 @@
+---
+id: X067
+title: 'Presupposition, faktivitet och informationsbakgrund'
+description: 'Semantisk presupposition: faktiva verb (lamentar, alegrarse), implikativa verb (lograr, conseguir) och deras interaktion med negation och modus.'
+slug: '/fordjupning/semantik/presupposition-faktivitet-och-informationsbakgrund'
+category: 'Fördjupning'
+suggestedLevels: ['B2', 'C1', 'C2']
+rigoros: true
+prerequisites: ["G01", "M05", "X038"]
+sources: ["RAE NGLE Sintaxis", "Kiparsky & Kiparsky: Fact", "Ignacio Bosque"]
+---
+
+<LessonIntro
+  situation="Fördjupad semantisk analys i Om-Spanskas rigorösa läge. Här utforskas presuppositionens logiska natur i spansk syntax: hur faktiva och implikativa predikat förutsätter bisatsens sanning oavsett om huvudsatsen negeras eller ifrågasätts, samt relationen till konjunktiv."
+  goals={[
+    "Definiera begreppet presupposition (förutsättning) och dess motståndskraft mot negation",
+    "Klassificera faktiva predikat (lamentar, alegrarse de, sentir, descubrir)",
+    "Skilja faktiva verb från icke-faktiva påståendeverb (decir, creer, pensar)",
+    "Analysera implikativa verb (lograr, conseguir, evitar) och deras semantiska konsekvenser"
+  ]}
+  prerequisites={[
+    { href: "/docs/modus/substantiviska-bisatser", label: "M05: Konjunktiv i bisatser" },
+    { href: "/docs/fordjupning/verbochvalens/konjunktivens-gransfall-och-modal-vaxling", label: "X038: Konjunktivens gränsfall" }
+  ]}
+/>
+
+## 1. Vad är en Presupposition?
+
+En **presupposition (förutsättning)** är ett påstående som måste vara sant för att hela yttrandet ska vara meningsfullt. 
+
+Det klassiska semantiska testet för en presupposition är att den **överlever negation och frågeform**:
+
+```
+Sats:                 Juan lamenta [haber suspendido el examen].
+Negerad sats:         Juan NO lamenta [haber suspendido el examen].
+Frågesats:            ¿Lamenta Juan [haber suspendido el examen]?
+
+PRESUNIVERSUM:        I ALLA TRE FALLEN ÄR DET ETT FAKTUM ATT JUAN KUGGADES PÅ PROVET!
+```
+
+---
+
+## 2. Faktiva predikat och Konjunktivens roll
+
+Verb som beskriver en känslomässig eller värderande reaktion på ett faktum (*alegrarse de, lamentar, extrañar, dar pena, ser una lástima*) kallas **faktiva predikat (*predicados factivos*)**:
+
+- Eftersom bisatsens innehåll **redan förutsätts vara sant**, representerar den inte en ny assertion.
+- I spanskan kodas sådan icke-assertiv information systematiskt med **konjunktiv**:
+  - *Lamento que **hayas tenido** problemas.* (Det är ett faktum att du haft problem; talaren assertar sin sorg, inte problemen!).
+  - *Me alegro de que **estéis** aquí.*
+
+---
+
+## 3. Implikativa verb (*Verbos implicativos*)
+
+Verb som *lograr, conseguir, olvidar, evitar* medför strikta logiska implikationer:
+- *Juan **logró** abrir la puerta.* $\longrightarrow$ Dörren öppnades!
+- *Juan **intentó** abrir la puerta.* $\longrightarrow$ Neutralt (vi vet inte om han lyckades).
+- *Juan **evitó** caerse.* $\longrightarrow$ Han föll inte.
+
+---
+
+## 4. MiniQuiz
+
+<MiniQuiz
+  questions={[
+    {
+      prompt: "Varför tar bisatsen konjunktiv i 'Me extraña que Juan no haya venido hoy' trots att det är ett bevisat faktum att han inte har kommit?",
+      options: [
+          "Eftersom faktiva känsloverb förutsätter bisatsens sanningshalt som bakgrund, och konjunktiven signalerar att bisatsen inte är en ny assertion",
+          "För att Juan är ett egennamn",
+          "För att extrañar är ett oregelbundet verb",
+          "Det är ett tryckfel; det borde vara indikativ"
+        ],
+      answer: 0,
+      explanation: "Vid faktiva predikat (me extraña, lamento) presenteras bisatsens innehåll som en förutsatt bakgrund (presupposition). Spansk syntax använder konjunktiv för att signalera att talarens syfte är att uttrycka sin reaktion, inte att informera om faktumet.",
+    }
+  ]}
+/>

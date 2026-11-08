@@ -1,0 +1,83 @@
+---
+id: X049
+title: 'Kontroll- och höjningskonstruktioner (verbos de control y de ascenso)'
+description: 'Syntaktiska skillnader mellan subjektskontroll (desear), objektskontroll (obligar) och subjektshöjning (parecer estar cansado).'
+slug: '/fordjupning/syntax/kontroll-och-hojningskonstruktioner'
+category: 'Fördjupning'
+suggestedLevels: ['B2', 'C1', 'C2']
+rigoros: true
+prerequisites: ["G01", "V01", "X025", "X040"]
+sources: ["RAE NGLE Sintaxis", "Chomsky: Lectures on Government and Binding", "Ignacio Bosque"]
+---
+
+<LessonIntro
+  situation="Fördjupad generativ och strukturell syntax i Om-Spanskas rigorösa läge. Här kartläggs de syntaktiska mekanismerna bakom infinitivkomplement: hur satser med tomma subjekt tolkas genom kontrollteori (PRO) kontra subjektshöjning (raising / ascenso)."
+  goals={[
+    "Skilja mellan kontrollkonstruktioner (verbos de control) och höjningskonstruktioner (verbos de ascenso)",
+    "Analysera subjektskontroll (Juan desea [PRO ir]) kontra objektskontroll (Juan forzó a Pedro a [PRO ir])",
+    "Förstå subjektshöjning vid verbet parecer (Juan parece estar cansado)",
+    "Tillämpa diagnostiska test med opersonliga väderverb och idiomatiska fraser"
+  ]}
+  prerequisites={[
+    { href: "/docs/syntax/introduktion", label: "Y01: Spansk ordföljd" },
+    { href: "/docs/fordjupning/verbochvalens/valensteori-och-konstruktionens-argument", label: "X025: Valensteori" }
+  ]}
+/>
+
+## 1. Vad är skillnaden mellan Kontroll och Höjning?
+
+När ett finit verb styr en underordnad infinitiv (*Juan quiere cantar* vs. *Juan parece cantar*) ser ytstrukturen snarlik ut, men deras **djupstrukturella argumentarkitektur** är väsensskild:
+
+```
+KONTROLLVERB (t.ex. querer):          HÖJNINGSVERB (t.ex. parecer):
+Juan vill något. Juan är agent för   "Parecer" tilldelar ingen semantisk roll till Juan.
+både querer och cantar:              Juan är bara subjekt till cantar som lyfts upp:
+[Juan quiere [PRO cantar]]           [Juan parece [t cantar]]  <-- Parece que Juan canta.
+```
+
+---
+
+## 2. De tre huvudtyperna i spansk syntax
+
+### A. Subjektskontroll (*Control de sujeto*)
+Det överordnade subjektet kontrollerar det underförstådda subjektet i infinitiven:
+- *María desea **viajar**.* (María är den som önskar, och María är den som reser).
+- *Los alumnos prometieron **estudiar**.*
+
+### B. Objektskontroll (*Control de objeto*)
+Det överordnade **direkta eller indirekta objektet** styr infinitivens handling:
+- *El médico aconsejó a Juan **dejar de fumar**.* (Juan är den som ska sluta röka).
+- *La policía obligó al sospechoso a **arrodillarse**.*
+
+### C. Subjektshöjning (*Ascenso de sujeto / Raising*)
+Verbet *parecer* (och perifraser som *comenzar a, soler*) tilldelar ingen tematisk roll till subjektet. Subjektet lyfts upp ur bisatsen till huvudsatsens subjektsposition:
+- *Los precios parecen **subir**.* ↔ *Parece que los precios suben.*
+- *Juan suele **llegar** tarde.*
+
+---
+
+## 3. Diagnostiskt test för höjningsverb: Opersonliga vädersubjekt
+
+Eftersom höjningsverb inte ställer några semantiska krav på sitt subjekt kan de ta **opersonliga meteorologiska verb som komplement**. Kontrollverb kan inte göra detta:
+- **Höjning (*parecer*):** *Parece **llover**.* (Fullt grammatiskt: ”Det verkar regna”).
+- **Kontroll (*desear*):** *\*Desea **llover**.* (Ogrammatiskt: regnet kan inte hysa en önskan!).
+
+---
+
+## 4. MiniQuiz
+
+<MiniQuiz
+  questions={[
+    {
+      prompt: "Varför är meningen 'Parece haber muchos problemas' grammatisk medan '*Desea haber muchos problemas' är ogrammatisk?",
+      options: [
+          "Eftersom parecer är ett höjningsverb som inte ställer semantiska krav på sitt subjekt, medan desear kräver en levande mänsklig agent som subjekt",
+          "För att haber alltid styr konjunktiv",
+          "För att desear är ett reflexivt verb",
+          "Det är ett tryckfel i båda meningarna"
+        ],
+      answer: 0,
+      explanation: "Höjningsverb som 'parecer' tilldelar ingen egen semantisk roll till subjektet och fungerar därför utmärkt med existentiella och impersonella predikat ('Parece haber problemas'). Kontrollverb som 'desear' kräver en medveten agent.",
+    }
+  ]}
+/>

@@ -1,107 +1,152 @@
 'use client';
 
 import Link from 'next/link';
-import {useGrammarMode} from '@/lib/grammar-mode';
-import type {SidebarNode, DocMeta} from '@/lib/types';
+import { useGrammarMode } from '@/lib/grammar-mode';
+import type { Category, DocMeta, RegistryLesson } from '@/lib/types';
 import styles from '@/app/grammatik/page.module.css';
 
-function filterNodes(nodes: SidebarNode[], mode: 'lattsam' | 'rigoros'): SidebarNode[] {
-  if (mode === 'rigoros') return nodes;
-  return nodes
-    .filter(node => !node.rigoros)
-    .map(node => {
-      if (node.kind === 'category') {
-        const filteredItems = filterNodes(node.items, mode);
-        if (filteredItems.length === 0) return null;
-        return {...node, items: filteredItems};
-      }
-      return node;
-    })
-    .filter((node): node is SidebarNode => node !== null);
-}
-
-function flatten(nodes: SidebarNode[], mode: 'lattsam' | 'rigoros'): {href: string; label: string; rigoros?: boolean}[] {
-  return nodes.flatMap(node => {
-    if (mode === 'lattsam' && node.rigoros) return [];
-    if (node.kind === 'link') {
-      const label = mode === 'lattsam' && node.labelLattsam ? node.labelLattsam : node.label;
-      return [{href: node.href, label, rigoros: node.rigoros}];
-    }
-    return flatten(node.items, mode);
-  });
-}
-
 export default function GrammarDirectory({
+  docs,
+  registry,
   categories,
-  extra,
 }: {
-  categories: SidebarNode[];
-  extra: DocMeta[];
+  docs: DocMeta[];
+  registry: RegistryLesson[];
+  categories: Category[];
 }) {
   const [mode, setMode] = useGrammarMode();
+  const byId = new Map(docs.map(d => [d.id, d]));
 
-  const visibleCategories = filterNodes(categories, mode);
+  const coreCategories = categories.filter(c => c.id !== 'E' && c.id !== 'X');
+  const merCategory = categories.find(c => c.id === 'E');
 
-  const visibleExtra = mode === 'lattsam'
-    ? extra.filter(d => !d.rigoros)
-    : extra;
+  function getCategoryDocs(catId: string): DocMeta[] {
+    return registry
+      .filter(l => l.id.startsWith(catId))
+      .flatMap(l => {
+        const d = byId.get(l.id);
+        if (!d) return [];
+        if (mode === 'lattsam' && d.rigoros) return [];
+        return [d];
+      });
+  }
+
+  // Advanced X-series grouping
+  const advancedDocs = registry
+    .filter(l => l.id.startsWith('X'))
+    .flatMap(l => {
+      const d = byId.get(l.id);
+      if (!d) return [];
+      if (mode === 'lattsam') return [];
+      return [d];
+    });
+
+  const advancedGroups = new Map<string, DocMeta[]>();
+  for (const d of advancedDocs) {
+    const key = (d.categoryPath && d.categoryPath.length > 1 ? d.categoryPath.slice(1).join(' / ') : '') || d.category || 'Fördjupning';
+    advancedGroups.set(key, [...(advancedGroups.get(key) || []), d]);
+  }
+
+  function renderRows(items: DocMeta[]) {
+    return (
+      <ol className={styles.lessons}>
+        {items.map(d => (
+          <li key={d.id}>
+            <Link href={d.href}>
+              <span className={styles.lessonName}>
+                {mode === 'lattsam' ? d.titleLattsam ?? d.title : d.title}
+                {d.rigoros && <span className={styles.itemBadge}>Fördjupning</span>}
+              </span>
+              <span className={styles.dots} aria-hidden="true" />
+              <span className={styles.level}>{d.suggestedLevels?.join('–')}</span>
+              <span className={styles.folio}>{d.id}</span>
+            </Link>
+          </li>
+        ))}
+      </ol>
+    );
+  }
+
+  const coreCount = coreCategories.reduce((sum, c) => sum + getCategoryDocs(c.id).length, 0);
+  const merDocs = getCategoryDocs('E');
 
   return (
     <>
-      <section aria-labelledby="alla">
-        <div className={styles.sectionHeader}>
-          <h2 id="alla">
-            {mode === 'lattsam' ? 'Alla grammatikområden' : 'Samtliga grammatikområden'}
-          </h2>
-          <span className={styles.modeTag}>
-            {mode === 'lattsam' ? '☕ Lättsam' : '🔬 Rigorös'}
+      <div className={styles.volume} id="alla">
+        <span>DEL I</span>
+        <h2>Grunder, system & referens</h2>
+        <span>
+          {coreCount} genomgångar ·{' '}
+          {mode === 'lattsam' ? 'Lättsamt läge' : 'Rigoröst läge'}
+        </span>
+      </div>
+
+      {coreCategories.map((c, i) => {
+        const items = getCategoryDocs(c.id);
+        if (items.length === 0) return null;
+        return (
+          <section key={c.id} id={`kat-${c.id}`} className={styles.chapter}>
+            <header>
+              <span>{String(i + 1).padStart(2, '0')}</span>
+              <h3>{c.title}</h3>
+            </header>
+            {renderRows(items)}
+          </section>
+        );
+      })}
+
+      <div className={styles.volume} id="fordjupning">
+        <span>DEL II</span>
+        <h2>{merCategory?.title || 'Mer grammatik och fördjupning'}</h2>
+        <span>{merDocs.length} genomgångar</span>
+      </div>
+
+      {mode === 'lattsam' && (
+        <div className={styles.modeNotice}>
+          <span>
+            Du läser i lättsamt läge. Vissa fördjupade lektioner är dolda i listan.
           </span>
+          <button
+            type="button"
+            onClick={() => setMode('rigoros')}
+            className={styles.switchLink}
+          >
+            Visa samtliga {docs.length} genomgångar (slå på Rigoröst läge) →
+          </button>
         </div>
-        <div className={styles.grid}>
-          {visibleCategories.map(node => (
-            <div className={styles.category} key={node.label}>
-              <h3>{node.label}</h3>
-              <ul>
-                {flatten([node], mode).map(link => (
-                  <li key={link.href}>
-                    <Link href={link.href}>
-                      {link.label}
-                      {mode === 'rigoros' && link.rigoros && (
-                        <span className={styles.itemBadge}>🔬 Rigorös</span>
-                      )}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </div>
+      )}
+
+      <section id="kat-E" className={styles.chapter}>
+        <header>
+          <span>{String(coreCategories.length + 1).padStart(2, '0')}</span>
+          <h3>Valfrågor, konstruktioner & referens</h3>
+        </header>
+        {renderRows(merDocs)}
       </section>
 
-      <section aria-labelledby="fordjupa">
-        <div className={styles.sectionHeader}>
-          <h2 id="fordjupa">Fördjupningar och klurigheter</h2>
-          {mode === 'lattsam' && (
-            <button
-              type="button"
-              onClick={() => setMode('rigoros')}
-              className={styles.switchLink}>
-              Visa fördjupade artiklar (slå på Rigoröst läge) →
-            </button>
-          )}
-        </div>
-        <ul className={styles.linkList}>
-          {visibleExtra.map(doc => (
-            <li key={doc.href}>
-              <Link href={doc.href}>
-                {doc.title}
-                {doc.rigoros && <span className={styles.itemBadge}>🔬 Rigorös</span>}
-              </Link>
-              <p>{doc.description}</p>
-            </li>
+      {mode === 'rigoros' && advancedDocs.length > 0 && (
+        <>
+          <div className={styles.volume} id="avancerad-fordjupning">
+            <span>DEL III</span>
+            <h2>Fördjupning & lingvistisk analys (Rigorös)</h2>
+            <span>{advancedDocs.length} monografier</span>
+          </div>
+
+          {[...advancedGroups].map(([title, items], i) => (
+            <section
+              className={styles.chapter}
+              key={title}
+              id={`kat-X-${i + 1}`}
+            >
+              <header>
+                <span>{String(coreCategories.length + 2 + i).padStart(2, '0')}</span>
+                <h3>{title}</h3>
+              </header>
+              {renderRows(items.sort((a, b) => a.sidebar_position - b.sidebar_position))}
+            </section>
           ))}
-        </ul>
-      </section>
+        </>
+      )}
     </>
   );
 }

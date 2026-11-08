@@ -3,7 +3,7 @@ import {getAllDocs, getAllPosts} from '@/lib/content';
 import {absoluteUrl} from '@/lib/site';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const staticPages = ['', '/grammatik', '/larstig', '/blog', '/verbdrillen', '/glosdrillen', '/kontakt'];
+  const staticPages = ['', '/grammatik', '/larstig', '/blog', '/ovningar', '/verbdrillen', '/tabellpusslet', '/glosdrillen', '/konstruktionsdrillen', '/meningsbygget', '/kontakt'];
 
   return [
     ...staticPages.map(p => ({

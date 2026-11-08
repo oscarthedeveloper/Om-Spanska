@@ -1,0 +1,80 @@
+---
+id: X048
+title: 'Queísmo och dequeísmo: syntaktisk diagnostik och analys'
+description: 'Det ofelbara utbytestestet med eso/de eso: felaktigt inskott av de (dequeísmo) kontra normstridigt bortfall av preposition (queísmo).'
+slug: '/fordjupning/syntax/queismo-och-dequeismo-diagnostik-och-analys'
+category: 'Fördjupning'
+suggestedLevels: ['B2', 'C1', 'C2']
+rigoros: true
+prerequisites: ["G01", "P01", "X025"]
+sources: ["RAE NGLE Sintaxis", "RAE DPD: Dequeísmo / Queísmo", "Manuel Seco"]
+---
+
+<LessonIntro
+  situation="Fördjupad syntaktisk och normativ analys i Om-Spanskas rigorösa läge. Här kartläggs de två mest omtalade syntaktiska felen i modern spanska: dequeísmo (att skjuta in ett obefogat 'de') och queísmo (att felaktigt stryka ett nödvändigt 'de'), samt det diagnostiska testet som löser alla gränsfall."
+  goals={[
+    "Definiera dequeísmo och queísmo ur ett morfosyntaktiskt perspektiv",
+    "Tillämpa det ofelbara utbytestestet med ersättningspronomenet eso / de eso",
+    "Identifiera transitiva verb som förbjuder 'de' (pensar, creer, decir, temer)",
+    "Känna igen prepositionella verb och substantiv som kräver 'de' (alegrarse de, estar seguro de, la idea de)"
+  ]}
+  prerequisites={[
+    { href: "/docs/prepositioner/introduktion", label: "P01: Prepositioner" },
+    { href: "/docs/fordjupning/verbochvalens/valensteori-och-konstruktionens-argument", label: "X025: Valensteori" }
+  ]}
+/>
+
+## 1. Vad är Dequeísmo och Queísmo?
+
+I spansk bisatssyntax uppstår ofta osäkerhet kring huruvida komplementeraren **que** ska föregås av prepositionen **de** eller inte:
+
+- **Dequeísmo:** Att sätta ut prepositionen *de* framför *que* när verbet eller substantivet **inte** styr någon preposition:
+  - *\*Pienso de que va a llover.* (Grovt fel! Verbet *pensar* är direkt transitivt).
+  - *\*Me dijo de que vendría.* (Grovt fel! Verbet *decir* tar direkt objekt).
+- **Queísmo:** Att stryka prepositionen *de* framför *que* när verbet eller uttrycket **obligatoriskt kräver *de***:
+  - *\*Me alegro que estés bien.* (Normstridigt! Verbet är *alegrarse de algo*).
+  - *\*Tengo miedo que pase algo.* (Normstridigt! Substantivet styr *miedo de algo*).
+
+---
+
+## 2. Det ofelbara diagnostiska testet: *Eso* kontra *De eso*
+
+För att med 100 % matematisk precision avgöra om en mening ska ha *de que* eller enbart *que*, ersätter man hela bisatsen med det neutrala pronomenet **eso**:
+
+```
+                              DIAGNOSTISKT TEST
+    1. Ersätt [que + bisats] med pronomenet ESO.
+    2. Formulera meningen eller ställ en kontrollfråga.
+    3. Krävs "de eso" -> KORREKT MED DE QUE.
+       Krävs "eso"    -> KORREKT MED ENBART QUE.
+```
+
+### Praktisk tillämpning av testet:
+
+| Ursprunglig mening | Test med *eso* | Resultat | Korrekt form enligt RAE |
+| :--- | :--- | :--- | :--- |
+| *Pienso (de) que vendrá.* | *Pienso **eso**.* (Aldrig \*de eso) | Endast *eso* fungerar | **Pienso que vendrá.** (*Dequeísmo* undviket). |
+| *Me alegro (de) que vengas.* | *Me alegro **de eso**.* (Aldrig \*me alegro eso) | *De eso* krävs | **Me alegro de que vengas.** (*Queísmo* undviket). |
+| *Estoy seguro (de) que sí.* | *Estoy seguro **de eso**.* | *De eso* krävs | **Estoy seguro de que sí.** |
+| *Temo (de) que sea tarde.* | *Temo **eso**.* | Endast *eso* fungerar | **Temo que sea tarde.** |
+| *Tengo la certeza (de) que...*| *Tengo la certeza **de eso**.* | *De eso* krävs | **Tengo la certeza de que...** |
+
+---
+
+## 3. MiniQuiz
+
+<MiniQuiz
+  questions={[
+    {
+      prompt: "Vilken av följande meningar är fri från både queísmo och dequeísmo enligt RAE:s norm?",
+      options: [
+          "Me di cuenta de que había olvidado las llaves.",
+          "Me di cuenta que había olvidado las llaves.",
+          "Pienso de que no es la mejor solución.",
+          "Tengo la impresión que va a nevar."
+        ],
+      answer: 0,
+      explanation: "Uttrycket är 'darse cuenta de algo'. Med utbytestestet: 'Me di cuenta de eso'. Därför krävs obligatoriskt 'de que': 'Me di cuenta de que había olvidado las llaves'. Att ta bort de är queísmo.",
+    }
+  ]}
+/>

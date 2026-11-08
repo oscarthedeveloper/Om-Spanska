@@ -1,0 +1,87 @@
+---
+id: X025
+title: 'Valensteori och konstruktionens argument i spanskan'
+description: 'Predikatets valens, aktanter kontra cirkumstanter, transitiva, ditransitiva och prepositionsstyrande verb (complemento de régimen).'
+slug: '/fordjupning/verbochvalens/valensteori-och-konstruktionens-argument'
+category: 'Fördjupning'
+suggestedLevels: ['B2', 'C1', 'C2']
+rigoros: true
+prerequisites: ["G01", "V01", "P01", "Y01"]
+sources: ["RAE NGLE Sintaxis", "Lucien Tesnière: Éléments de syntaxe structurale", "Ignacio Bosque"]
+---
+
+<LessonIntro
+  situation="Fördjupad syntaktisk analys i Om-Spanskas rigorösa läge. Här utforskas verbets valensarkitektur: hur predikatet projicerar argument (subjekt, direkt objekt, indirekt objekt och prepositionskomplement) och hur dessa skiljer sig från valfria adverbial."
+  goals={[
+    "Definiera verbets valens i spansk syntax: nollvalenta, envärda, tvåvärda och trevärda predikat",
+    "Skilja mellan obligatoriska argument (aktanter) och valfria adverbial (cirkumstanter)",
+    "Behärska prepositionsobjektet (complemento de régimen preposicional / suplemento)",
+    "Analysera argumentreduktion och argumentutökning i det spanska verbsystemet"
+  ]}
+  prerequisites={[
+    { href: "/docs/verb/introduktion", label: "V01: Regelbundna verb" },
+    { href: "/docs/syntax/introduktion", label: "Y01: Spansk ordföljd" }
+  ]}
+/>
+
+## 1. Valensbegreppet: Verbets syntaktiska öppningar
+
+I modern valensteori (ursprungligen formulerad av Lucien Tesnière och integrerad i RAE:s *NGLE*) betraktas verbet som en atomkärna med ett bestämt antal ”klor” eller **valensplatser** som måste fyllas av grammatiska argument (*actantes / argumentos*):
+
+```
+                               VERBVALENS
+        ┌───────────────┬────────────────┬───────────────┬───────────────┐
+  AVALENTA          MONOVALENTA      BIVALENTA       TRIVALENTA
+ (0 argument)       (1 argument)    (2 argument)    (3 argument)
+  llueve            Juan duerme      Juan lee un     Juan dio un libro
+  amanece                            libro           a María
+ (Subjektlöst)      (Subjekt)       (Subj + DO)     (Subj + DO + IO)
+```
+
+---
+
+## 2. Argument kontra Adverbial (Aktanter vs. Cirkumstanter)
+
+Skillnaden mellan ett **argument (*argumento*)** och ett **adverbial (*adjunto / circunstancial*)** är grundläggande:
+- **Argument:** Krävs av verbets lexikala semantik. Utelämnas det blir satsen ofullständig eller ändrar betydelse:
+  - *María puso el libro **en la mesa**.* (*Poner* kräver 3 argument: Subjekt, DO och Platskomplement. *\*María puso el libro* är ogrammatiskt!).
+- **Adverbial:** Frivilligt element som ger kontextuell information (tid, orsak, sällskap) och kan strykas utan att satsens grammatikalitet kollapsar:
+  - *María leyó el libro **ayer en la biblioteca con Pedro**.* (Alla tre fetstilta led kan strykas).
+
+---
+
+## 3. Prepositionsobjektet (*Complemento de régimen preposicional*)
+
+I spansk grammatik har **complemento de régimen (CRég)** en särställning. Det är ett **argumentkomplement som styrs obligatoriskt av en specifik preposition**:
+
+| Verb | Styrd preposition | Autentiskt exempel | Svensk översättning |
+| :--- | :--- | :--- | :--- |
+| **confiar** | *en* | *Confío **en mis amigos**.* | Jag litar på mina vänner. |
+| **depender** | *de* | *El éxito depende **del esfuerzo**.* | Framgången beror på ansträngningen. |
+| **pensar** | *en* | *Pienso **en ti**.* (Aldrig \*de ti!) | Jag tänker på dig. |
+| **carecer** | *de* | *El informe carece **de rigor**.* | Rapporten saknar stringens. |
+| **acostumbrarse** | *a* | *Se acostumbró **al frío**.* | Han vande sig vid kylan. |
+| **insistir** | *en* | *Insistió **en su inocencia**.* | Han insisterade på sin oskuld. |
+
+> [!NOTE]
+> Till skillnad från ett direkt objekt kan ett *complemento de régimen* **aldrig ersättas av klitiska pronomen som lo/la/los/las** och det **kan inte passiveras**. Vid pronominalisering behålls prepositionen: *Confío en ellos.* (inte \**Los confío*).
+
+---
+
+## 4. MiniQuiz
+
+<MiniQuiz
+  questions={[
+    {
+      prompt: "Vilken funktion har 'de su inocencia' i meningen 'El acusado convenció al juez de su inocencia'?",
+      options: [
+          "Complemento de régimen preposicional (ett prepositionellt argument styrt av verbet convencer)",
+          "Complemento circunstancial de causa (adverbial)",
+          "Complemento directo (direkt objekt)",
+          "Atributo"
+        ],
+      answer: 0,
+      explanation: "Verbet 'convencer' är ett trevärt predikat som kräver ett subjekt (el acusado), ett direkt objekt för den som övertygas (al juez) och ett obligatoriskt prepositionsobjekt med 'de' för vad man övertygas om (de su inocencia).",
+    }
+  ]}
+/>

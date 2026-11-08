@@ -193,3 +193,84 @@
   .session :global(.pillButton),
   .actions { width: 100%; }
 }
+/* Flavin Coordinate-Grid Repetition Session */
+.page {
+  max-width: 1120px;
+  padding: 42px 56px 84px;
+}
+
+.hero h1 {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  color: #242620;
+}
+
+.progress {
+  border: 1px solid #292b25;
+  border-radius: 0;
+  background: rgba(210, 227, 234, 0.55);
+}
+
+.progress span {
+  border-radius: 0;
+  background: #d86b7c;
+}
+
+.session {
+  border: 1.5px solid #292b25;
+  border-left: 6px solid #d86b7c;
+  border-radius: 0;
+  background-color: rgba(241, 239, 225, 0.78);
+}
+
+.session h2 {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  background: rgba(210, 227, 234, 0.75);
+  border: 1px solid #292b25;
+  padding: 10px 14px;
+  color: #242620;
+}
+
+.option {
+  border: 1px solid #292b25;
+  border-left: 4px solid #ede63b;
+  border-radius: 0;
+  background: rgba(241, 239, 225, 0.85);
+  font-family: var(--font-mono);
+}
+
+.option:hover {
+  background: rgba(237, 230, 59, 0.58);
+}
+
+.option > span {
+  border-radius: 0;
+  border: 1px solid #292b25;
+  background: rgba(210, 227, 234, 0.8);
+}
+
+.answerForm input {
+  border: 1.5px solid #292b25;
+  border-radius: 0;
+  background: #faf8ef;
+  font-family: var(--font-mono);
+}
+
+.accents button {
+  border: 1px solid #292b25;
+  border-radius: 0;
+  background: rgba(210, 227, 234, 0.75);
+  font-family: var(--font-mono);
+}
+
+@media (max-width: 560px) {
+  .page {
+    padding: 24px 16px 56px;
+  }
+
+  .session {
+    margin: 0;
+  }
+}

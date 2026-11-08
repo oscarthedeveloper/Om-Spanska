@@ -1,0 +1,70 @@
+---
+id: X084
+title: 'Grammatisk terminologi och analysmodeller (RAE NGLE vs. svensk grammatik)'
+description: 'Korsreferensnyckel mellan spansk lingvistisk terminologi (NGLE/DPD) och traditionell svensk skolgrammatik: atributo, complemento predicativo och régimen.'
+slug: '/fordjupning/referensmetod/grammatisk-terminologi-och-analysmodeller-ngle-kontra-svensk-skolgrammatik'
+category: 'Fördjupning'
+suggestedLevels: ['B2', 'C1', 'C2']
+rigoros: true
+prerequisites: ["G01", "V01", "X025"]
+sources: ["RAE & ASALE: Nueva gramática de la lengua española (NGLE)", "Svenska Akademiens grammatik (SAG)"]
+---
+
+<LessonIntro
+  situation="Fördjupad metalingvistisk analys i Om-Spanskas rigorösa läge. Här byggs en auktoritativ korsreferensnyckel mellan den officiella spanska grammatiska begreppsapparaten (RAE:s NGLE) och svensk skolgrammatik samt internationell lingvistik."
+  goals={[
+    "Mappa spanskans satsdelar till svensk grammatisk terminologi",
+    "Förstå begreppsparet Atributo (vid ser/estar) kontra Complemento predicativo (vid fullbetydande verb)",
+    "Behärska spanskans unika Complemento de régimen preposicional (suplemento)",
+    "Avkoda förkortningar och notationer i akademiska spanska grammatikverk"
+  ]}
+  prerequisites={[
+    { href: "/mer/grammatiska-termer", label: "E09: Grammatiska termer" },
+    { href: "/docs/fordjupning/verbochvalens/valensteori-och-konstruktionens-argument", label: "X025: Valensteori" }
+  ]}
+/>
+
+## 1. Komparativ terminologisk ordlista (Spanska &larr;&rarr; Svenska)
+
+| Spansk term (RAE *NGLE*) | Spansk förkortning | Svensk grammatisk motsvarighet | Lingvistisk funktion |
+| :--- | :--- | :--- | :--- |
+| **Sujeto** | Suj | **Subjekt** | Kongruerar med verbet i person och numerus. |
+| **Sujeto tácito / elíptico** | — | **Nollsubjekt / Underförstått subjekt** | Pro-drop: subjekt som framgår av verbändelsen. |
+| **Complemento directo** | CD | **Direkt objekt / Ackusativobjekt** | Argument som kan ersättas av *lo, la, los, las*. |
+| **Complemento indirecto** | CI | **Indirekt objekt / Dativobjekt** | Argument som kan ersättas av *le, les*. |
+| **Complemento de régimen** | CRég | **Prepositionsobjekt / Suplemento** | Argumentkomplement styrt av en fast preposition. |
+| **Atributo** | Atrib | **Subjekts-/objektspredikativ vid kopula** | Predikativ vid *ser, estar, parecer*. |
+| **Complemento predicativo**| CPred | **Sekundärt predikativt attribut** | Dubbelberoende predikativ vid vanliga verb (*Llegó cansada*). |
+| **Complemento circunstancial**| CC | **Adverbial** | Valfria modifikatorer av tid, plats, sätt, orsak. |
+| **Complemento agente** | CAg | **Agent i passiv sats** | Prepositionsfras med *por* (*por el parlamento*). |
+| **Pasiva refleja** | — | **Reflexiv passiv med se** | Passiv med tingssubjekt (*Se venden casas*). |
+
+---
+
+## 2. Det svåra paret: *Atributo* kontra *Complemento predicativo*
+
+I svensk grammatik kallas båda för ”predikativ”. I spansk grammatik hålls de strikt isär:
+- **Atributo:** Uppträder **endast** tillsammans med kopulativa verb (*ser, estar, parecer*). Det kan ersättas av det neutrala klitiska pronomenet **lo**:
+  - *María es inteligente.* &rarr; *María **lo** es.* (Atributo!).
+- **Complemento predicativo:** Uppträder tillsammans med **fullbetydande semantiska verb** (*llegar, vivir, considerar*). Det kan **aldrig** ersättas av *lo*:
+  - *María llegó cansada.* (inte \**María lo llegó*). Det är ett *CPred*.
+
+---
+
+## 3. MiniQuiz
+
+<MiniQuiz
+  questions={[
+    {
+      prompt: "Vilken är den spanska termen enligt RAE:s NGLE för satsdelen 'en sus posibilidades' i meningen 'El director confía en sus posibilidades'?",
+      options: [
+          "Complemento de régimen preposicional (prepositionsobjekt styrt av verbet confiar)",
+          "Complemento circunstancial de modo",
+          "Complemento directo",
+          "Atributo"
+        ],
+      answer: 0,
+      explanation: "Eftersom verbet confiar kräver prepositionen en som ett obligatoriskt argumentkomplement kallas satsdelen 'complemento de régimen preposicional' (eller suplemento).",
+    }
+  ]}
+/>

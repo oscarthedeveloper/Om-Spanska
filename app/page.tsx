@@ -1,206 +1,186 @@
 import Link from 'next/link';
 import type {Metadata} from 'next';
-import {getAllPosts, getAllDocs} from '@/lib/content';
+import {getAllDocs, getRegistryCategories} from '@/lib/content';
+import {siteConfig} from '@/site.config';
 import styles from './page.module.css';
 
 export const metadata: Metadata = {
   title: 'Om Spanska — spansk grammatik på svenska',
   description:
-    'En gratis digital spansk grammatika för svenska elever: grammatiska genomgångar, interaktiva exempel, 750 glosor och två drillverktyg.',
+    'Spansk grammatik förklarad på svenska. Upptäck reglerna, öva verb och lär dig 750 glosor — gratis och utan konto.',
   alternates: {canonical: '/'},
 };
 
-/* Ordklasserna i den ordning grammatiken är tänkt att läsas. */
-const SECTIONS = [
-  {num: '01', name: 'Grunder & uttal', path: '/docs/grunder/alfabet',
-   tag: 'Alfabet · Uttal · Ordförändringar'},
-  {num: '02', name: 'Substantiv', path: '/docs/substantiv/genus',
-   tag: 'Genus · Artiklar · Plural · Genitiv'},
-  {num: '03', name: 'Adjektiv', path: '/docs/adjektiv/kongruens',
-   tag: 'Kongruens · Komparation · Ísimo'},
-  {num: '04', name: 'Pronomen', path: '/docs/pronomen/personliga',
-   tag: 'Personliga · Reflexiva · Possessiva · Demonstrativa'},
-  {num: '05', name: 'Verb', path: '/docs/verb/introduktion',
-   tag: 'Tidsformer · Imperativ · Konjunktiv · Perifraser · Oregelbundna verb'},
-  {num: '06', name: 'Adverb', path: '/docs/adverb/anvandning',
-   tag: 'Användning · Muy & mucho · Tan & tanto · Aquí, allí & ahí'},
-  {num: '07', name: 'Prepositioner', path: '/docs/prepositioner/introduktion',
-   tag: 'Plats · Riktning · Personligt a'},
-  {num: '08', name: 'Syntax', path: '/docs/syntax/introduktion',
-   tag: 'Ordföljd · Frågor · Que'},
+const ENTRIES = [
+  {
+    n: '01',
+    title: 'Grammatikan',
+    subtitle: 'Läs. Slå upp. Förstå.',
+    text: 'Från språkets första byggstenar till dess finaste förgreningar.',
+    href: '/grammatik',
+  },
+  {
+    n: '02',
+    title: 'Lärstigen',
+    subtitle: 'En väg genom språket.',
+    text: 'Sammanhängande steg, från de första ljuden till egna meningar.',
+    href: '/larstig',
+  },
+  {
+    n: '03',
+    title: 'Verkstaden',
+    subtitle: 'Pröva det du vet.',
+    text: 'Böj verb, pussla pronomen och bygg meningar. Gör förståelsen till färdighet.',
+    href: '/ovningar',
+  },
+  {
+    n: '04',
+    title: 'Anteckningar',
+    subtitle: 'Stanna vid en fråga.',
+    text: 'Språkliga iakttagelser, svenska fällor och spanska egenheter.',
+    href: '/blog',
+  },
 ];
 
-const MARQUEE = [
-  'Presens', 'Preteritum', 'Imperfekt', 'Perfekt', 'Futurum', 'Konditionalis',
-  'Konjunktiv', 'Imperativ', 'Gerundium', 'Oregelbundna verb', 'Genus',
-  'Kongruens', 'Ser & estar', 'Muy & mucho', 'Ordföljd',
+const PLATE_TOKENS = [
+  {
+    coord: 'x:01 · tidsadverbial',
+    word: 'Mañana',
+    gloss: 'Imorgon',
+    tone: 'neutral',
+  },
+  {
+    coord: 'x:02 · dativ + ackusativ',
+    word: 'te lo',
+    gloss: 'det för dig (framför böjt verb)',
+    tone: 'pink',
+  },
+  {
+    coord: 'x:03 · finit hjälpverb',
+    word: 'quiero',
+    gloss: 'vill jag (1:a pers. sg.)',
+    tone: 'blue',
+  },
+  {
+    coord: 'x:04 · infinitiv',
+    word: 'explicar.',
+    gloss: 'förklara',
+    tone: 'yellow',
+  },
 ];
 
 export default function Home() {
-  const posts = getAllPosts().slice(0, 4);
-  const run = [...MARQUEE, ...MARQUEE];
+  const count = getAllDocs('docs').length + getAllDocs('mer').length;
+  const categories = getRegistryCategories();
 
   return (
-    <>
-      <section className={styles.hero}>
-        <p className={styles.heroEyebrow}>Digital grammatika · Spanska</p>
-        <h1 className={styles.heroHeading}>
-          Spansk grammatik,<br />
-          förklarad på svenska.
-        </h1>
-        <div className={styles.heroBottom}>
-          <p className={styles.heroLead}>
-            Grammatik, vardagliga exempel och övningar som hjälper dig förstå sambanden. Skrivet för dig
-            som pluggar spanska i skolan eller på egen hand — och gratis, utan konto.
-          </p>
-          <div className={styles.heroActions}>
-            <Link href="/larstig" className="pillButton pillButton--primary">
-              Följ lärstigen
-            </Link>
-            <Link href="/verbdrillen" className="pillButton pillButton--secondary">
-              Öva verb
-            </Link>
+    <main className={styles.page}>
+      <section className={styles.portal} aria-labelledby="portal-title">
+        <div className={styles.frontispiece}>
+          <div className={styles.intro}>
+            <h1 id="portal-title">
+              Allt<br />
+              <em>om spanska</em>
+            </h1>
+            <p>
+              Spanskans mönster, tidsformer och meningsbyggnad utritade på rak
+              svenska — fritt och utan konto.
+            </p>
           </div>
+
+          <figure
+            className={styles.plate}
+            aria-label="Syntaktisk koordinatplansch över spansk meningsbyggnad">
+            <div className={styles.plateBar}>
+              <span>PLANSCH 2/3 · SATSKÄRNANS GEOMETRI</span>
+              <span>SV — ES</span>
+            </div>
+            <div className={styles.plateGrid}>
+              {PLATE_TOKENS.map(token => (
+                <div
+                  key={token.coord}
+                  className={`${styles.tokenRow} ${styles[`tone_${token.tone}`]}`}>
+                  <span className={styles.tokenCoord}>{token.coord}</span>
+                  <strong lang="es">{token.word}</strong>
+                  <small>{token.gloss}</small>
+                </div>
+              ))}
+            </div>
+            <figcaption>Fig. I / Språkets geometri</figcaption>
+          </figure>
+        </div>
+
+        <nav
+          className={styles.destinations}
+          aria-label="Fyra ingångar till Om Spanska">
+          {ENTRIES.map(e => (
+            <Link key={e.n} href={e.href} className={styles.destination}>
+              <div className={styles.entryTop}>
+                <span>{e.n} /</span>
+                <h2>{e.title}</h2>
+                <span aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p className={styles.subtitle}>{e.subtitle}</p>
+                <p>{e.text}</p>
+              </div>
+            </Link>
+          ))}
+        </nav>
+      </section>
+
+      <section className={styles.register} aria-labelledby="register-title">
+        <div className={styles.registerIntro}>
+          <p className={styles.label}>I / Språkets delar</p>
+          <h2 id="register-title">
+            En grammatika
+            <br />
+            att återvända till.
+          </h2>
+          <p>{count} genomgångar. Från grunder till fördjupning.</p>
+          <Link href="/grammatik">Till hela innehållsförteckningen →</Link>
+        </div>
+
+        <div className={styles.subjects}>
+          {categories.map((c, i) => (
+            <Link href={`/grammatik#kat-${c.id}`} key={c.id}>
+              <span>{String(i + 1).padStart(2, '0')}</span>
+              <span>{c.title}</span>
+              <span aria-hidden="true">↗</span>
+            </Link>
+          ))}
         </div>
       </section>
 
-      <div className={styles.marquee} aria-hidden="true">
-        <div className={styles.marqueeTrack}>
-          {run.map((word, i) => (
-            <span key={i} className={styles.marqueeItem}>{word}</span>
+      <section
+        className={styles.workshop}
+        id="verkstaden"
+        aria-labelledby="workshop-title">
+        <div className={styles.workshopTitle}>
+          <div>
+            <p className={styles.label}>II / Verkstaden</p>
+            <h2 id="workshop-title">Kunskap i arbete.</h2>
+          </div>
+          <Link href="/repetition">Dagens repetition ↗</Link>
+        </div>
+
+        <div className={styles.tools}>
+          {siteConfig.tools.map((t, i) => (
+            <Link key={t.id} href={t.href}>
+              <span>
+                0{i + 1} / {t.tag}
+              </span>
+              <h3>
+                <span className={styles.toolName}>
+                  {t.id === 'konstruktionsdrillen' ? 'Konstruktions\u00addrillen' : t.title}
+                </span>
+                <span className={styles.toolArrow} aria-hidden="true">↗</span>
+              </h3>
+              <p>{t.description}</p>
+            </Link>
           ))}
         </div>
-      </div>
-
-      <main className={styles.main}>
-        <section className={styles.index}>
-          <div className={styles.sectionHead}>
-            <p className="eyebrow">Grammatikområden</p>
-            <Link href="/grammatik">Se alla genomgångar →</Link>
-          </div>
-          <ol className={styles.indexList}>
-            {SECTIONS.map(s => (
-              <li key={s.num}>
-                <Link href={s.path} className={styles.indexRow}>
-                  <span className={styles.indexNum}>{s.num}</span>
-                  <span className={styles.indexName}>{s.name}</span>
-                  <span className={styles.indexTag}>{s.tag}</span>
-                  <span className={styles.indexArrow} aria-hidden="true">→</span>
-                </Link>
-              </li>
-            ))}
-          </ol>
-        </section>
-
-        <section className={`${styles.block} ${styles.blockCream}`}>
-          <div className={styles.blockInner}>
-            <p className="eyebrow">Förstå skillnaden</p>
-            <h2 className={styles.blockHeading}>Två sätt att säga det. Vad ändras?</h2>
-            <p className={styles.blockLead}>Växla mellan meningar, följ förklaringen steg för steg och prova själv.</p>
-            <div className={styles.postGrid}>
-              <Link className={styles.postCard} href="/docs/verb/tempus/preteritum-eller-imperfekt"><h3 className={styles.postTitle}>Preteritum eller imperfekt?</h3><p className={styles.postBlurb}>Händelser, bakgrund och vanor i samma berättelse.</p></Link>
-              <Link className={styles.postCard} href="/docs/pronomen/objektspronomen-tillsammans"><h3 className={styles.postTitle}>Från boken till se lo</h3><p className={styles.postBlurb}>Se hur objekten blir pronomen och hittar sin plats.</p></Link>
-            </div>
-            <Link href="/grammatik" className={styles.blockLink}>Hitta rätt i grammatiken →</Link>
-          </div>
-        </section>
-
-        <section className={`${styles.block} ${styles.blockLime}`}>
-          <div className={styles.blockInner}>
-            <p className="eyebrow">Om hemsidan</p>
-            <h2 className={styles.blockHeading}>
-              Allt du behöver, ingenting du inte behöver.
-            </h2>
-            <p className={styles.blockLead}>
-              De flesta spanska grammatikor på nätet är antingen skrivna på engelska
-              eller gömda bakom en betalvägg. Om Spanska är varken. Varje regel
-              förklaras på svenska, med jämförelser mot hur vi säger samma sak.
-            </p>
-            <dl className={styles.stats}>
-              <div className={styles.stat}>
-                <dt className="eyebrow">Avsnitt</dt>
-                <dd>{getAllDocs('docs').length + getAllDocs('mer').length}</dd>
-              </div>
-              <div className={styles.stat}>
-                <dt className="eyebrow">Glosor att öva</dt>
-                <dd>750</dd>
-              </div>
-              <div className={styles.stat}>
-                <dt className="eyebrow">Kostnad</dt>
-                <dd>0 kr</dd>
-              </div>
-            </dl>
-          </div>
-        </section>
-
-        <section className={`${styles.block} ${styles.blockNavy}`}>
-          <div className={styles.blockInner}>
-            <p className="eyebrow">Öva</p>
-            <h2 className={styles.blockHeading}>
-              Läsa räcker inte. Det måste sitta i fingrarna.
-            </h2>
-            <div className={styles.drillGrid}>
-              <div className={styles.drillCard}>
-                <h3 className={styles.drillTitle}>Verbdrillen</h3>
-                <p className={styles.drillBody}>
-                  Böj verb i presens, preteritum, imperfekt, perfekt, futurum och
-                  konditionalis — i indikativ, konjunktiv och imperativ. Filtrera på
-                  regelbundna, reflexiva, diftongerande eller oregelbundna.
-                </p>
-                <p className={styles.drillMeta}>265 verb · 8 tidsformer</p>
-                <Link href="/verbdrillen" className="pillButton pillButton--onColor">
-                  Öppna Verbdrillen
-                </Link>
-              </div>
-              <div className={styles.drillCard}>
-                <h3 className={styles.drillTitle}>Glosdrillen</h3>
-                <p className={styles.drillBody}>
-                  Femton kortlekar från absolut nybörjare till akademisk spanska.
-                  Skriv svaret själv eller välj bland alternativ — och öva om just de
-                  ord du missade förra gången.
-                </p>
-                <p className={styles.drillMeta}>750 glosor · 15 kortlekar</p>
-                <Link href="/glosdrillen" className="pillButton pillButton--onColor">
-                  Öppna Glosdrillen
-                </Link>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section className={`${styles.block} ${styles.blockCream}`}>
-          <div className={styles.blockInner}>
-            <div className={styles.sectionHead}>
-              <p className="eyebrow">Från bloggen</p>
-              <Link href="/blog" className={styles.blockLink}>Alla inlägg →</Link>
-            </div>
-            <div className={styles.postGrid}>
-              {posts.map(p => (
-                <Link key={p.href} href={p.href} className={styles.postCard}>
-                  <h3 className={styles.postTitle}>{p.title}</h3>
-                  <p className={styles.postBlurb}>{p.description}</p>
-                </Link>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <section className={styles.closing}>
-          <h2 className={styles.closingHeading}>Börja där du står.</h2>
-          <p className={styles.closingLead}>
-            Kan du ingen spanska alls? Börja med alfabetet. Har du läst i tre år och
-            fastnat på konjunktiven? Hoppa rakt dit.
-          </p>
-          <div className={styles.heroActions}>
-            <Link href="/larstig" className="pillButton pillButton--primary">
-              Spanska från början
-            </Link>
-            <Link href="/docs/verb/konjunktiv" className="pillButton pillButton--secondary">
-              Rakt till konjunktiven
-            </Link>
-          </div>
-        </section>
-      </main>
-    </>
+      </section>
+    </main>
   );
 }

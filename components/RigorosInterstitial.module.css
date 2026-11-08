@@ -1,0 +1,83 @@
+.interstitial {
+  margin: var(--s-xl) 0;
+  padding: 24px 28px;
+  background: rgba(210, 227, 234, 0.45);
+  border: 1.5px solid #292b25;
+  border-left: 6px solid #d86b7c;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-md);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.badge {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  background: #ede63b;
+  border: 1px solid #292b25;
+  color: #242620;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #242620;
+  margin: 0;
+}
+
+.body {
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #2f312a;
+  margin: 0;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+.switchButton {
+  border: 1.5px solid #292b25;
+  border-left: 5px solid #ede63b;
+  background: #292b25;
+  color: #f1efe1;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 8px 16px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.switchButton:hover {
+  background: #ede63b;
+  color: #242620;
+}
+
+.backLink {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: #55594e;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.backLink:hover {
+  color: #242620;
+}

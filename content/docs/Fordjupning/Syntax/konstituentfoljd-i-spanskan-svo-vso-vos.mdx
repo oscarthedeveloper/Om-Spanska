@@ -1,0 +1,91 @@
+---
+id: X043
+title: 'Konstituentföljd i spanskan: SVO, VSO, VOS och informationsfokus'
+description: 'Satsens informationsstruktur: tema (topik) och rema (fokus), den flexibla ordföljden SVO, VSO och VOS samt subjektets slutplacering.'
+slug: '/fordjupning/syntax/konstituentfoljd-i-spanskan-svo-vso-vos'
+category: 'Fördjupning'
+suggestedLevels: ['B2', 'C1', 'C2']
+rigoros: true
+prerequisites: ["G01", "V01", "Y01", "X025"]
+sources: ["RAE NGLE Sintaxis", "Violeta Demonte & Yolanda Rodríguez: Sintaxis de las oraciones simples", "Ignacio Bosque"]
+---
+
+<LessonIntro
+  situation="Fördjupad syntaktisk analys i Om-Spanskas rigorösa läge. Här kartläggs spanskans rika repertoar av konstituentföljder: från den neutrala grundordföljden SVO till VSO och VOS, styrt av informationsstrukturens lagar om tema och rema."
+  goals={[
+    "Förstå spanskans typologi: ett SVO-språk med hög permeabilitet för inversion",
+    "Analysera informationsstruktur: tema (topic / given information) kontra rema (focus / ny information)",
+    "Behärska VOS-ordföljden för kontrastivt fokus på subjektet (Compró el periódico María)",
+    "Förstå varför uttryckta subjektspronomen ger emfatiskt eller kontrasterande fokus i ett pro-drop-språk"
+  ]}
+  prerequisites={[
+    { href: "/docs/syntax/introduktion", label: "Y01: Spansk ordföljd" },
+    { href: "/docs/fordjupning/verbochvalens/valensteori-och-konstruktionens-argument", label: "X025: Valensteori" }
+  ]}
+/>
+
+## 1. Konstituentföljdens arkitektur: Ett flexibelt språk
+
+Till skillnad från germanska språk (där V2-regeln i svenskan tvingar verbet till andra position) och engelskan (med strikt SVO) kännetecknas spanskan av en **hög syntaktisk rörlighet**. Alla tre kärnkonstituenter kan omordnas:
+
+```
+                            DE TRE HUVUDORDFÖLJDERNA
+       ┌───────────────────────────────┼───────────────────────────────┐
+      SVO                             VSO                             VOS
+ (Omarkerad standard)          (Berättande dynamik)          (Fokuserat subjekt)
+ María compró el pan.          Compró María el pan.          Compró el pan María.
+ (Neutral påståendesats)       (Ofta i bisatser / narrativ)  (Det var María som köpte)
+```
+
+---
+
+## 2. Informationsstrukturens lag: Tema sist mot Rema först
+
+Spansk ordföljd styrs i mycket hög grad av **pragmatisk informationsförpackning**:
+- **Tema (*Tópico*):** Det som samtalet handlar om, information som redan är känd för lyssnaren. Placeras **först i satsen**.
+- **Rema (*Foco*):** Den nya, informativa eller kontrasterande informationen. Spanskan har en stark tendens till **slutposition för fokus (*foco final*)**:
+
+### Jämförande kontextuell analys:
+
+| Fråga / Kontext | Optimal spansk ordföljd | Funktion |
+| :--- | :--- | :--- |
+| *—¿Qué hizo María?* (Vad gjorde María?) | *María **compró un libro**.* (SVO) | *María* är tema, predikatet är rema. |
+| *—¿Quién compró el libro?* (Vem köpte boken?) | *Compró el libro **María**.* (VOS) | *María* är det fokuserade svaret och placeras sist! |
+| *—¿Qué compró María?* (Vad köpte María?) | *María compró **un libro**.* (SVO) | Boken är det nya fokuset. |
+
+> [!IMPORTANT]
+> **Subjektets slutplacering (VOS):** På frågan *¿Quién ha llamado?* svarar en modersmålstalare nästan aldrig med SVO (*\*Juan ha llamado*), utan med efterställt subjekt: **Ha llamado Juan.**
+
+---
+
+## 3. Subjektspronomenens pragmatiska funktion i pro-drop
+
+Eftersom spanskan är ett **nollsubjektsspråk (*pro-drop*)** signaleras person och numerus redan fullständigt i verbets böjningsändelse (*cant-o*, *cant-as*). 
+
+Att sätta ut ett självständigt subjektspronomen (*yo, tú, él*) är därför en **markerad handling** som bär specifik pragmatisk laddning:
+1. **Kontrast eller antites:**
+   - *Tú te quedas aquí, pero **yo** me voy.* (Du stannar, men **jag** går).
+2. **Fokus / Avgränsning:**
+   - ***Yo** no he sido.* (Det var inte **jag**!).
+3. **Disambiguering i dåtid:**
+   - Vid imperfekt och konjunktiv där 1:a och 3:e person sammanfaller (*yo cantaba / él cantaba*).
+
+---
+
+## 4. MiniQuiz
+
+<MiniQuiz
+  questions={[
+    {
+      prompt: "På frågan '¿Quién preparó la cena?', vilken ordföljd är den mest naturliga och pragmatiskt korrekta i modern spanska?",
+      options: [
+          "Preparó la cena mi hermano. (VOS, eftersom subjektet är ny information som ska placeras i fokusposition sist)",
+          "Mi hermano preparó la cena.",
+          "La cena preparó mi hermano.",
+          "Mi hermano la preparó cena."
+        ],
+      answer: 0,
+      explanation: "När subjektet utgör svaret på en vem-fråga (rema/fokus), placeras det i spansk standardnorm naturligt sist i satsen: 'Preparó la cena mi hermano' (VOS).",
+    }
+  ]}
+/>

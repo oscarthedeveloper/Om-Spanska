@@ -71,3 +71,55 @@
   margin: 0 0 var(--s-xs);
   line-height: 1.4;
 }
+/* Flavin Coordinate-Grid Mode Toggle */
+.toggleGroup {
+  border-radius: 0;
+  border: 1px solid #292b25;
+  background: rgba(241, 239, 225, 0.85);
+  padding: 0;
+}
+
+.button {
+  border-radius: 0;
+  font: 0.72rem var(--font-mono);
+  padding: 4px 10px;
+  min-height: 30px;
+  color: #3e4138;
+  transition: background-color 0.15s;
+}
+
+.button:hover {
+  background: rgba(237, 230, 59, 0.55);
+  color: #242620;
+}
+
+.buttonActive {
+  background: #ede63b;
+  border-left: 3px solid #d86b7c;
+  color: #242620;
+  font-weight: 700;
+  box-shadow: none;
+  text-decoration: none;
+}
+
+.icon {
+  display: none;
+}
+
+.mobileContainer {
+  border-radius: 0;
+  border: 1px solid #292b25;
+  border-left: 4px solid #d86b7c;
+  background: rgba(210, 227, 234, 0.72);
+}
+
+@media (max-width: 560px) {
+  .toggleGroup {
+    display: none;
+  }
+
+  .mobileContainer .toggleGroup {
+    display: inline-flex;
+    align-self: start;
+  }
+}

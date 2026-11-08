@@ -1,11 +1,11 @@
 .shell {
-  max-width: var(--content-width);
-  margin: 0 auto;
-  padding: var(--s-xl) var(--s-lg) var(--s-section);
+  width: 100%;
+  margin: 0;
+  padding: 28px 24px 84px 6px;
   display: grid;
-  grid-template-columns: 16rem minmax(0, 1fr);
+  grid-template-columns: 14rem minmax(0, 1fr);
   min-width: 0;
-  gap: var(--s-xl);
+  gap: 48px;
   align-items: start;
 }
 
@@ -13,6 +13,12 @@
   .shell {
     grid-template-columns: minmax(0, 1fr);
     gap: 0;
-    padding: var(--s-lg) var(--s-lg) var(--s-xxl);
+    padding: 24px 20px 56px;
+  }
+}
+
+@media (max-width: 560px) {
+  .shell {
+    padding-inline: 12px;
   }
 }

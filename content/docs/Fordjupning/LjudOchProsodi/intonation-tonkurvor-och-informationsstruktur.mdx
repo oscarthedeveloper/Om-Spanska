@@ -1,0 +1,118 @@
+---
+id: X006
+title: 'Intonation, tonkurvor och informationsstruktur'
+description: 'Spansk satsmelodi enligt Sp_ToBI: deklarativa satser, absoluta och pronominella frågor samt kontrastivt fokus och topicalisering.'
+slug: '/fordjupning/ljudochprosodi/intonation-tonkurvor-och-informationsstruktur'
+category: 'Fördjupning'
+suggestedLevels: ['B2', 'C1', 'C2']
+rigoros: true
+prerequisites: ["G01", "G02", "X001", "X004"]
+sources: ["RAE NGLE Fonética y fonología", "Prieto & Roseano: Transcription of Intonation of the Spanish Language (Sp_ToBI)"]
+---
+
+<LessonIntro
+  situation="Fördjupad prosodisk analys i Om-Spanskas rigorösa läge. Här kartläggs spanskans intonationsmönster, tonkurvor (F0) och sambandet mellan satsmelodi, syntaktisk satstyp och pragmatisk informationsstruktur med hjälp av Sp_ToBI-modellen."
+  goals={[
+    "Förstå grunddragen i det autosegmentella-metriska systemet (Sp_ToBI) för spansk intonation",
+    "Skilja tonkurvan för påståendesatser från ja/nej-frågor och frågeordsfrågor",
+    "Identifiera regional variation i frågeintonation mellan Kastilien, Karibien och Mexiko",
+    "Analysera hur tonaccent flyttas för att markera kontrastivt fokus (tema vs. rema)"
+  ]}
+  prerequisites={[
+    { href: "/docs/grunder/uttal", label: "G02: Spanskt uttal i praktiken" },
+    { href: "/docs/fordjupning/ljudochprosodi/ordaccentens-morfofonologi-och-sekundarbetoning", label: "X004: Ordaccentens morfofonologi" }
+  ]}
+/>
+
+## 1. Den spanska intonationens arkitektur (Sp_ToBI)
+
+I modern intonationsforskning beskrivs satsmelodi med hjälp av **Sp_ToBI (*Spanish Tones and Break Indices*)**. Modellen delar in tonkurvan (grundfrekvensen $F_0$) i två komponenter:
+1. **Tonala accenter (*tonos nucleares*, t.ex. L\*, H\*, L+H\*):** Markeras i samband med de betonade stavelserna i satsens ord.
+2. **Gränstoner (*tonos de juntura*, t.ex. L%, H%, M%):** Anger hur melodin avslutas vid slutet av en intonationsfras.
+
+```
+                  TYPISKA GRÄNSTONER I SPANSKAN
+    ┌───────────────────────────┼───────────────────────────┐
+   L%                          H%                          M%
+(Låg gränston)              (Hög gränston)              (Medel gränston)
+Markerar avslutad         Markerar oavslutad          Markerar uppräkning
+påståendesats / dekret     fras eller ja/nej-fråga     eller parentes
+```
+
+---
+
+## 2. De grundläggande satstypernas melodiska mönster
+
+### A. Påståendesatser (Enunciativas declarativas)
+Deklarativa satser kännetecknas av en **nedåtgående kadens (*deklinationsbåge*)**:
+- **Initial topp (L+H\*):** Tonen stiger snabbt på den första betonade stavelsen.
+- **Deklination:** Melodin sjunker jämnt över mellanliggande ord.
+- **Kärnton och låg gränston (L\* L%):** På den sista betonade stavelsen faller tonen drastiskt till talarens lägsta register.
+
+```
+       L+H*                                         L* L%
+     ┌──────┐
+     │      │   \
+     │      │     \      \
+─────┘      └────────────────────\───────────────────────
+   Ma- rí-  a    com- pró  man-  za-  nas.
+```
+
+### B. Absoluta ja/nej-frågor (Interrogativas absolutas)
+I standardspanska från Spanien (Madrid/Kastilien) skiljer sig ja/nej-frågor dramatiskt från påståenden genom en **kraftigt stigande slutkadens (L\* H%)**:
+- Frasen inleds i ett lågt tonläge.
+- Den sista betonade stavelsen är låg (L\*), men följs omedelbart av ett abrupt skutt uppåt (H%) på den sista obetonade stavelsen:
+  - *¿Tienes frío?* [L\* H%] (Tonen skjuter i höjden på *-o*).
+
+### C. Frågeordsfrågor (Interrogativas parciales)
+Frågor som inleds med ett frågeord (*qué, quién, dónde, cuándo*) har en helt annan melodi:
+- **Maximal initial topp på frågeordet:** Högsta tonen läggs direkt på det interrogativa pronomenet.
+- **Fallande kadens (L\* L%):** Därefter faller kurvan gradvis, precis som i en påståendesats:
+  - *¿Dónde compraste el libro?* (Hög på *dónde*, fallande därefter).
+
+---
+
+## 3. Panhispanska intonationsdialekter
+
+Mellan olika delar av den spanskspråkiga världen är intonationsskillnaderna mycket större än de syntaktiska reglerna:
+
+| Område | Karakteristiskt melodimönster vid ja/nej-frågor | Kurvtyp |
+| :--- | :--- | :--- |
+| **Kastiliansk spanska (Spanien)** | Brant stigning i absolut slutposition | L\* H% (Slutstigande) |
+| **Karibisk spanska (Kuba, Puerto Rico, Dominikanska rep.)** | Inre melodisk topp och ofta fallande slutkadens (*pre-nuclear circumflex*) | (L+H)\* L% (Avslutande fall) |
+| **Mexikansk höglandsspanska** | Förlängning av den näst sista stavelsen med svag stigning (*cantadito*) | L+&iexcl;H\* L% |
+| **Rioplatensisk spanska (Argentina/Uruguay)** | Påverkad av italiensk (neapolitansk) intonation: breda tonala svängningar | L+H\* L% |
+
+---
+
+## 4. Informationsstruktur och kontrastivt fokus
+
+Intonationen är i spanskan nära förbunden med syntaxen för att skilja mellan **tema (*tema*, given information)** och **rema (*foco*, ny information)**:
+
+1. **Brett fokus (Neutral sats):**
+   - *Juan compró un coche.* (Juan köpte en bil — kärntonen ligger på *coche*).
+2. **Kontrastivt fokus på subjektet:**
+   - Om talaren vill markera att det var *Juan* (och ingen annan) som köpte bilen, läggs den nukleära tonen (L+H\*) på *Juan*, varpå resten av satsen uttalas i ett helt tillplattat lågt tonregister (*desacentuación postfocal*):
+   - *JUAN compró un coche (no Pedro).*
+3. **Syntaktisk omflyttning:** Spanskan föredrar dock ofta att flytta det fokuserade ledet till slutet av satsen snarare än att enbart förlita sig på intonation:
+   - *Compró el coche Juan.*
+
+---
+
+## 5. MiniQuiz
+
+<MiniQuiz
+  questions={[
+    {
+      prompt: "Hur skiljer sig intonationskurvan för en standardkastiliansk ja/nej-fråga (¿Tienes frío?) från en deklarativ påståendesats?",
+      options: [
+          "Ja/nej-frågan avslutas med en kraftigt stigande gränston (H%), medan påståendet avslutas med en fallande gränston (L%)",
+          "Båda har exakt samma intonationskurva",
+          "Ja/nej-frågan uttalas i viskande tonläge",
+          "Påståendet avslutas med ett skutt uppåt medan frågan är helt platt"
+        ],
+      answer: 0,
+      explanation: "I standardkastiliansk intonation avslutas påståendesatser med fallande kadens mot lägsta tonläge (L* L%), medan ja/nej-frågor har en karakteristisk melodisk resning på slutet (L* H%).",
+    }
+  ]}
+/>

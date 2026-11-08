@@ -9,23 +9,10 @@ import {
   readLearningProgress,
   type LearningProgress,
 } from '@/lib/learning-progress';
+import {GRAMMAR_LINKS, PRACTICE_LINKS} from '@/lib/navigation';
 import SearchDialog from './SearchDialog';
 import GrammarModeToggle from './GrammarModeToggle';
 import styles from './Navbar.module.css';
-
-const GRAMMAR_LINKS = [
-  {href: '/docs/grunder/alfabet', label: 'Grunder & uttal'},
-  {href: '/docs/substantiv/genus', label: 'Ordklasser'},
-  {href: '/mer/ser-och-estar', label: 'Mer grammatik'},
-  {href: '/grammatik', label: 'Hitta rätt i grammatiken'},
-];
-
-const PRACTICE_LINKS = [
-  {href: '/larstig', label: 'Lärstigen'},
-  {href: '/repetition', label: 'Dagens repetition'},
-  {href: '/verbdrillen', label: 'Verbdrillen'},
-  {href: '/glosdrillen', label: 'Glosdrillen'},
-];
 
 type OpenMenu = 'grammar' | 'practice' | null;
 
@@ -82,7 +69,7 @@ export default function Navbar() {
   }, []);
 
   const grammarActive = pathname.startsWith('/grammatik') || pathname.startsWith('/docs') || pathname.startsWith('/mer');
-  const practiceActive = ['/larstig', '/repetition', '/verbdrillen', '/glosdrillen']
+  const practiceActive = ['/ovningar', '/larstig', '/repetition', '/verbdrillen', '/tabellpusslet', '/glosdrillen', '/konstruktionsdrillen', '/meningsbygget']
     .some(path => pathname.startsWith(path));
 
   return (

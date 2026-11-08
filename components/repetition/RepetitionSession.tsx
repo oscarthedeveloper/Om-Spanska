@@ -13,7 +13,7 @@ import styles from './RepetitionSession.module.css';
 const ACCENT_CHARS = ['á', 'é', 'í', 'ó', 'ú', 'ñ', 'ü'];
 
 function clean(value: string): string {
-  return value.toLowerCase().trim().replace(/[¿¡?!.,;:]/g, '').replace(/\s+/g, ' ');
+  return value.normalize('NFC').toLowerCase().trim().replace(/[¿¡?!.,;:]/g, '').replace(/\s+/g, ' ');
 }
 
 function expectedAnswer(item: ReviewItem): string {

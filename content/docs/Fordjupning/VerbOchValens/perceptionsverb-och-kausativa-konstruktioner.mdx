@@ -1,0 +1,83 @@
+---
+id: X040
+title: 'Perceptionsverb och kausativa konstruktioner (ver, oír, hacer, dejar)'
+description: 'Satsflätor med sinnes- och kausativverb (ver, oír, hacer, dejar + infinitiv/gerundium): placering av subjekt och klitiska pronomen.'
+slug: '/fordjupning/verbochvalens/perceptionsverb-och-kausativa-konstruktioner'
+category: 'Fördjupning'
+suggestedLevels: ['B2', 'C1', 'C2']
+rigoros: true
+prerequisites: ["G01", "V01", "R02", "X025"]
+sources: ["RAE NGLE Sintaxis", "Violeta Demonte", "Ignacio Bosque"]
+---
+
+<LessonIntro
+  situation="Fördjupad syntaktisk analys i Om-Spanskas rigorösa läge. Här undersöks perceptionsverb (ver, oír, sentir) och kausativa predikat (hacer, dejar): hur ett överordnat verb kontrollerar en icke-finit bisats, och hur argumentens kasus och klitika pronomen omstruktureras."
+  goals={[
+    "Behärska spanskans ackusativ med infinitiv (AcI) efter ver, oír, hacer och dejar",
+    "Skilja mellan infinitivkonstruktion (fullbordad handling) och gerundiumkonstruktion (pågående förlopp)",
+    "Förstå kasusväxlingen för den underliggande agenten: direkt objekt (lo/la) vid intransitiva verb kontra indirekt objekt (le) vid transitiva verb",
+    "Tillämpa reglerna för klitisk klättring och pronomenplacering"
+  ]}
+  prerequisites={[
+    { href: "/docs/pronomen/reflexiva", label: "R02: Objektspronomen" },
+    { href: "/docs/fordjupning/verbochvalens/valensteori-och-konstruktionens-argument", label: "X025: Valensteori" }
+  ]}
+/>
+
+## 1. Perceptionsverb och Kausativer: Grundstrukturen
+
+I spanskan kan perceptionsverb (*ver, oír, sentir, escuchar*) och kausativa verb (*hacer, dejar*) bilda en intim syntaktisk förbindelse med en underordnad **infinitiv** eller ett **gerundium**:
+
+- *Vi salir a María.* (Jag såg María gå ut).
+- *Hice llorar al niño.* (Jag fick barnet att gråta).
+- *Dejó entrar a los invitados.* (Han lät gästerna komma in).
+
+---
+
+## 2. Den avgörande regeln för Kasusväxling vid Kausativa konstruktioner
+
+När den underliggande agenten pronominaliseras med klitiska pronomen styrs valet mellan **ackusativ (*lo/la*)** och **dativ (*le*)** strikt av **infinitivens egen valens**:
+
+```
+                       KASUS HOS AGENTEN EFTER HACER / DEJAR
+       ┌─────────────────────────────────┴─────────────────────────────────┐
+INFINTIVEN ÄR INTRANSITIV (Saknar eget objekt)   INFINITIVEN ÄR TRANSITIV (Har eget direkt objekt)
+Agenten blir DIREKT OBJEKT (Ackusativ: lo/la)   Agenten blir INDIREKT OBJEKT (Dativ: le)
+Hice salir a Juan  ──> LO hice salir.            Hice leer el libro a Juan ──> LE hice leer el libro.
+Hice salir a María ──> LA hice salir.                                          (SE lo hice leer).
+```
+
+### Jämförande analys:
+1. *Hice cantar **a María**.* &rarr; *Cantar* är här intransitivt: **La hice cantar.** (Ackusativ *la*).
+2. *Hice cantar **una canción** **a María**.* &rarr; *Una canción* är direkt ackusativobjekt. För att undvika två ackusativobjekt skjuts María över till dativ: **Le hice cantar una canción.** (Dativ *le* &rarr; *Se la hice cantar*).
+
+---
+
+## 3. Infinitiv kontra Gerundium efter perceptionsverb
+
+Efter *ver* och *oír* kan den icke-finita formen stå i antingen infinitiv eller gerundium med en subtil aspektuell skillnad:
+
+| Konstruktion | Aspektuell tolkning | Autentiskt exempel | Svensk nyans |
+| :--- | :--- | :--- | :--- |
+| **Ver / Oír + Infinitiv** | Handlingen uppfattas i sin **helhet**, som ett avslutat skeende. | *La vi **cruzar** la calle.* | Jag såg henne korsa gatan (från trottoar till trottoar). |
+| **Ver / Oír + Gerundium** | Handlingen uppfattas **mitt i sitt förlopp** (durativt). | *La vi **cruzando** la calle.* | Jag såg henne när hon höll på att gå över gatan. |
+
+---
+
+## 4. MiniQuiz
+
+<MiniQuiz
+  questions={[
+    {
+      prompt: "Hur pronominaliseras 'Hice firmar el contrato a Pedro' korrekt med klitiska objektspronomen?",
+      options: [
+          "Se lo hice firmar.",
+          "Lo lo hice firmar.",
+          "La lo hice firmar.",
+          "Lo hice firmarlo."
+        ],
+      answer: 0,
+      explanation: "Eftersom firmar har ett eget direkt objekt (el contrato -> lo), kodas Pedro som indirekt dativobjekt (le). När le möter lo byts det fonologiskt mot 'se': 'Se lo hice firmar'.",
+    }
+  ]}
+/>

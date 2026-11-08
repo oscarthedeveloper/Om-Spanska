@@ -1,12 +1,12 @@
 import type {Metadata} from 'next';
-import Link from 'next/link';
 import {notFound} from 'next/navigation';
 
 import Mdx from '@/components/mdx/Mdx';
 import TableOfContents from '@/components/TableOfContents';
 import LearningStepProgress from '@/components/learning/LearningStepProgress';
 import MiniQuiz from '@/components/mdx/MiniQuiz';
-import RigorosBanner from '@/components/RigorosBanner';
+import LessonHeader from '@/components/edition/LessonHeader';
+import RigorosInterstitial from '@/components/RigorosInterstitial';
 import DocPager from '@/components/DocPager';
 import {LEARNING_QUIZZES} from '@/data/learning-quizzes';
 import {getAllDocs, getDocBySegments, getDocNeighbours} from '@/lib/content';
@@ -84,35 +84,7 @@ export default async function DocPage({params}: {params: Promise<Params>}) {
         dangerouslySetInnerHTML={{__html: JSON.stringify(breadcrumbsSchema)}}
       />
       <article className={styles.article}>
-        <nav className={styles.breadcrumbs} aria-label="Brödsmulor">
-          <Link href="/grammatik">Grammatik</Link>
-          {doc.categoryPath.map(part => (
-            <span key={part}>
-              <span aria-hidden="true"> / </span>
-              {part}
-            </span>
-          ))}
-        </nav>
-
-        {doc.titleLattsam && doc.titleLattsam !== doc.title ? (
-          <>
-            <h1 className="lattsam-only">{doc.titleLattsam}</h1>
-            <h1 className="rigoros-only">{doc.title}</h1>
-          </>
-        ) : (
-          <h1>{doc.title}</h1>
-        )}
-
-        {doc.rigoros && <RigorosBanner />}
-
-        {doc.descriptionLattsam ? (
-          <>
-            <p className={`${styles.lead} lattsam-only`}>{doc.descriptionLattsam}</p>
-            {doc.description && <p className={`${styles.lead} rigoros-only`}>{doc.description}</p>}
-          </>
-        ) : (
-          doc.description && <p className={styles.lead}>{doc.description}</p>
-        )}
+        <LessonHeader doc={doc} />
 
         {doc.contentLattsam ? (
           <>
@@ -123,6 +95,15 @@ export default async function DocPage({params}: {params: Promise<Params>}) {
               <Mdx key={`${doc.href}-rigoros`} source={doc.content} hideDrill={Boolean(learningQuiz)} />
             </div>
           </>
+        ) : doc.rigoros ? (
+          <>
+            <div className="lattsam-only">
+              <RigorosInterstitial title={doc.title} href={doc.href} />
+            </div>
+            <div className={`${styles.content} mdxContent rigoros-only`}>
+              <Mdx key={doc.href} source={doc.content} hideDrill={Boolean(learningQuiz)} />
+            </div>
+          </>
         ) : (
           <div className={`${styles.content} mdxContent`}>
             <Mdx key={doc.href} source={doc.content} hideDrill={Boolean(learningQuiz)} />
@@ -130,15 +111,23 @@ export default async function DocPage({params}: {params: Promise<Params>}) {
         )}
 
         {learningQuiz && (
-          <MiniQuiz key={doc.href} title={learningQuiz.title} questions={learningQuiz.questions} />
+          <div className={doc.rigoros && !doc.contentLattsam ? 'rigoros-only' : undefined}>
+            <MiniQuiz key={doc.href} title={learningQuiz.title} questions={learningQuiz.questions} />
+          </div>
         )}
 
-        <LearningStepProgress href={doc.href} />
+        <div className={doc.rigoros && !doc.contentLattsam ? 'rigoros-only' : undefined}>
+          <LearningStepProgress href={doc.href} lessonId={doc.id} />
+        </div>
 
         <DocPager lattsam={neighbours.lattsam} rigoros={neighbours.rigoros} />
       </article>
 
-      <TableOfContents headings={doc.headings} headingsLattsam={doc.headingsLattsam} />
+      <TableOfContents
+        headings={doc.headings}
+        headingsLattsam={doc.headingsLattsam}
+        docRigorosOnly={Boolean(doc.rigoros && !doc.contentLattsam)}
+      />
     </div>
   );
 }

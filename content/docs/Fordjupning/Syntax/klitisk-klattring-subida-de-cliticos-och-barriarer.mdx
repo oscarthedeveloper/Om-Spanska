@@ -1,0 +1,87 @@
+---
+id: X047
+title: 'Klitisk klättring (subida de clíticos) och syntaktiska barriärer'
+description: 'Restriktioner för klitisk klättring i verbala komplex: semi-auxiliärer, rörelseverb, barriärer och förbud mot klustersplittring.'
+slug: '/fordjupning/syntax/klitisk-klattring-subida-de-cliticos-och-barriarer'
+category: 'Fördjupning'
+suggestedLevels: ['B2', 'C1', 'C2']
+rigoros: true
+prerequisites: ["G01", "R02", "X033", "X046"]
+sources: ["RAE NGLE Sintaxis", "Gemma Rigau: Els pronoms febles", "Ignacio Bosque"]
+---
+
+<LessonIntro
+  situation="Fördjupad syntaktisk analys i Om-Spanskas rigorösa läge. Här undersöks fenomenet klitisk klättring (subida de clíticos): under vilka förhållanden objektspronomen kan förflytta sig från en icke-finit verbform till ett överordnat verb, samt de syntaktiska barriärer som blockerar rörelsen."
+  goals={[
+    "Identifiera miljöer som tillåter klitisk klättring (hjälpverb, modala verb, rörelseverb)",
+    "Förstå det absoluta förbudet mot att splittra pronominella kluster (*Te voy a darlo)",
+    "Kartlägga syntaktiska barriärer som omöjliggör klättring (införda konjunktioner, mellanliggande negation)",
+    "Skilja mellan fakultativ klättring och obligatorisk position vid finita verb"
+  ]}
+  prerequisites={[
+    { href: "/docs/pronomen/reflexiva", label: "R02: Objektspronomen" },
+    { href: "/docs/fordjupning/verbochvalens/verbala-perifraser-syntaktiska-kriterier-och-taxonomi", label: "X033: Verbala perifraser" }
+  ]}
+/>
+
+## 1. Mekanismen för Klitisk klättring (*Subida de clíticos*)
+
+I spanska verbalkomplex kan ett klitiskt pronomen som semantiskt tillhör en infinitiv eller ett gerundium **klättra upp** och fästas proklitiskt före det finita verbet:
+
+```
+                            VALFRI KLITISK PLACERING
+      ENKLITISKT (Fäst i slutet)                 PROKLITISKT (Klättrat till början)
+      Quiero ver-LO.                       ───>  LO quiero ver.
+      Está leyéndo-LO.                     ───>  LO está leyendo.
+      Voy a decír-TE-LO.                   ───>  TE LO voy a decir.
+```
+
+Båda varianterna är fullständigt synonyma och har samma grammatiska giltighet.
+
+---
+
+## 2. Förbudet mot klustersplittring (*Integridad del clúster*)
+
+Om det finns **två klitiska pronomen** (t.ex. dativ + ackusativ: *te lo, se la*), måste de behandlas som en **odelbar enhet**:
+
+> [!CAUTION]
+> **Kardinalfel:** Båda pronomenen måste flyttas tillsammans eller stanna kvar tillsammans. Att splittra klustret är strikt ogrammatiskt i standardspanska:
+> - **Te lo voy a decir.** (Korrekt: båda klättrar).
+> - **Voy a decírtelo.** (Korrekt: båda stannar).
+> - *\*Te voy a decirlo.* (STRIKT OGRAMMATISKT!).
+> - *\*Lo voy a decirte.* (STRIKT OGRAMMATISKT!).
+
+---
+
+## 3. Syntaktiska barriärer som BLOCKERAR klättring
+
+Klättring är inte möjlig i alla sammanhang. Följande syntaktiska strukturer fungerar som ogenomträngliga barriärer (*islas sintácticas*):
+
+1. **Mellanliggande negation på det underordnade verbet:**
+   - *Prefiero **no** verlo.* (Klättring blockeras: *\*Lo prefiero no ver* är fel!).
+2. **Substantiviska bisatser med *que*:**
+   - *Deseo **que** lo hagas.* (Klättring över *que* är omöjlig: *\*Lo deseo que hagas*).
+3. **Prepositionsstyrda bisatser med innehållsfulla prepositioner:**
+   - *Insisto **en** hacerlo.* (Klättring blockeras: *\*Lo insisto en hacer*).
+4. **Verb med eget agentivt objekt:**
+   - *Convencí a Juan **de** hacerlo.* (Klättring blockeras).
+
+---
+
+## 4. MiniQuiz
+
+<MiniQuiz
+  questions={[
+    {
+      prompt: "Vilken av följande meningar bryter mot den syntaktiska integriteten hos klitiska kluster?",
+      options: [
+          "Se la voy a enviar mañana.",
+          "Voy a enviársela mañana.",
+          "Se voy a enviarla mañana.",
+          "Tengo que explicártelo."
+        ],
+      answer: 2,
+      explanation: "Klitikaklustret 'se la' är en odelbar syntaktisk enhet. Att placera 'se' före verbet och lämna 'la' efter infinitiven ('*Se voy a enviarla') är ett gravt brott mot spansk syntax.",
+    }
+  ]}
+/>

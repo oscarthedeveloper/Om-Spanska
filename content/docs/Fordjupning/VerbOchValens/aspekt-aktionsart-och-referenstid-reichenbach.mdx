@@ -1,0 +1,100 @@
+---
+id: X035
+title: 'Aspekt, aktionsart (Aktionsart) och referenstid (Reichenbach)'
+description: 'Formell tids- och aspektanalys: Hans Reichenbachs modell (S, E, R), grammatisk aspekt kontra lexikal aktionsart (Vendler-klasser).'
+slug: '/fordjupning/verbochvalens/aspekt-aktionsart-och-referenstid-reichenbach'
+category: 'Fördjupning'
+suggestedLevels: ['B2', 'C1', 'C2']
+rigoros: true
+prerequisites: ["G01", "V01", "T01", "T03", "T04"]
+sources: ["Hans Reichenbach: Elements of Symbolic Logic", "Zeno Vendler: Verbs and Times", "RAE NGLE Sintaxis"]
+---
+
+<LessonIntro
+  situation="Fördjupad formell semantik och lingvistisk analys i Om-Spanskas rigorösa läge. Här formaliseras det spanska tempussystemet med hjälp av Hans Reichenbachs trepunktsmodell samt Zeno Vendlers klassiska aktionsartstaxonomi."
+  goals={[
+    "Tillämpa Reichenbachs tre tidsdimensioner: Talögonblick (S), Händelsetid (E) och Referenstid (R)",
+    "Skilja mellan grammatisk aspekt (perfektiv vs. imperfektiv) och lexikal aktionsart (Aktionsart)",
+    "Klassificera spanska verb i Vendlers fyra semantiska klasser: tillstånd, aktiviteter, fullbordanden och prestationer",
+    "Förstå varför vissa verb ändrar lexikal betydelse vid skifte mellan preteritum och imperfekt"
+  ]}
+  prerequisites={[
+    { href: "/docs/verb/tempus/imperfekt", label: "T03: Preteritum" },
+    { href: "/docs/verb/tempus/preteritum-eller-imperfekt", label: "T04: Imperfekt" }
+  ]}
+/>
+
+## 1. Reichenbachs trepunktsmodell för spanskans tempus
+
+I formell lingvistik (Reichenbach 1947) beskrivs ett tempus som en logisk relation mellan tre tidspunkter:
+1. **$S$ (Point of Speech / Momento del habla):** Ögonblicket då orden yttras.
+2. **$E$ (Point of Event / Momento del evento):** Tidpunkten då själva händelsen utspelar sig.
+3. **$R$ (Point of Reference / Punto de referencia):** Det temporala perspektiv eller den blickpunkt varifrån händelsen betraktas.
+
+```
+                      REICHENBACHS MODELL FÖR SPANSKA TEMPUS
+  TEMPUS              RELATION MELLAN S, E, R             EXEMPEL
+  Presens             E = R = S                           Canto ahora.
+  Preteritum          E = R < S                           Canté ayer.
+  Pluskvamperfekt     E < R < S                           Ya había cantado cuando llegó.
+  Futurum simplex     S < R = E                           Cantaré mañana.
+  Konditionalis       R < S OCH R < E                     Dijo que cantaría.
+```
+
+---
+
+## 2. Grammatisk aspekt kontra Lexikal aktionsart
+
+- **Grammatisk aspekt (*Aspecto gramatical*):** Talarens subjektiva perspektiv på handlingen:
+  - **Perfektiv aspekt (Preteritum):** Handlingen betraktas utifrån som en sluten, avslutad helhet med definierad början och slut (*Cantó*).
+  - **Imperfektiv aspekt (Imperfekt):** Handlingen betraktas inifrån dess förlopp utan fokus på start eller slut (*Cantaba*).
+- **Lexikal aktionsart (*Aktionsart*):** Verbets inneboende semantiska tidsstruktur (oberoende av böjningsform).
+
+---
+
+## 3. Vendlers fyra verbklasser
+
+Zeno Vendler delade in alla världens verb i fyra klasser baserat på tre binära drag: **statisk/dynamisk**, **durativ/punktuell** och **telisk (har ett naturligt slut)/atelisk**:
+
+| Vendler-klass | Egenskaper | Spanska exempel | Beteende i preteritum |
+| :--- | :--- | :--- | :--- |
+| **1. Tillstånd (*Estados*)** | Statisk, durativ, atelisk | *saber, conocer, tener, estar, querer* | Får ofta **ingresiv betydelse** (övergång till tillståndet): *supe* = fick veta. |
+| **2. Aktiviteter (*Actividades*)** | Dynamisk, durativ, atelisk (pågår utan naturligt mål) | *correr, nadar, hablar, trabajar* | Kräver tidsrymdsadverbial med *durante*: *Corrió durante una hora.* |
+| **3. Fullbordanden (*Realizaciones / Accomplishments*)** | Dynamisk, durativ, telisk (leder mot ett slutmål) | *escribir una carta, construir un puente* | Kräver tidsrymdsadverbial med *en*: *Escribió la carta en dos horas.* |
+| **4. Prestationer (*Logros / Achievements*)** | Dynamisk, punktuell, telisk (ögonblicklig förändring) | *llegar, nacer, morir, encontrar, explotar* | Kan inte användas naturligt med progressivt gerundium utom som förberedelsefas. |
+
+---
+
+## 4. Verb som byter lexikal betydelse med grammatisk aspekt
+
+När ett **tillståndsverb** sätts i den perfektiva aspekten (preteritum) tvingas tillståndet att tolkas som en punktuell inträdeshändelse:
+
+| Verb | Betydelse i Imperfekt (Pågående tillstånd) | Betydelse i Preteritum (Ingresiv händelse / Resultat) |
+| :--- | :--- | :--- |
+| **conocer** | *conocía* = kände sedan tidigare | *conocí* = lärde känna (mötte för första gången) |
+| **saber** | *sabía* = visste om, hade kunskap om | *supe* = fick reda på, upptäckte |
+| **poder** | *podía* = hade förmågan eller möjligheten | *pude* = lyckades genomföra det |
+| **no poder** | *no podía* = hade inte möjlighet | *no pude* = försökte men misslyckades |
+| **querer** | *quería* = önskade, ville | *quise* = gjorde ett aktivt försök / beslutade mig |
+| **no querer** | *no quería* = kände ingen lust | *no quise* = vägrade kategoriskt |
+| **tener** | *tenía una carta* = innehade ett brev | *tuve una carta* = mottog / fick ett brev |
+
+---
+
+## 5. MiniQuiz
+
+<MiniQuiz
+  questions={[
+    {
+      prompt: "Vad innebär meningen 'Ayer conocí a la nueva directora' i kontrast till 'Ayer conocía a la nueva directora'?",
+      options: [
+          "'Ayer conocí' betyder att jag träffade och lärde känna henne för första gången igår (ingresiv aspekt), medan 'conocía' betyder att jag redan visste vem hon var",
+          "Det betyder att jag inte tyckte om henne",
+          "Det finns ingen skillnad",
+          "'Conocí' är felaktig spanska eftersom conocer inte kan böjas i preteritum"
+        ],
+      answer: 0,
+      explanation: "I preteritum tvingar den perfektiva aspekten tillståndsverbet 'conocer' att tolkas som en momentan övergångshändelse: att lära känna någon för första gången (conocer -> conocí).",
+    }
+  ]}
+/>

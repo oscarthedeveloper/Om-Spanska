@@ -1,0 +1,89 @@
+---
+id: X038
+title: 'Konjunktivens gränsfall och modal växling (alternancia modal)'
+description: 'Kontexter där både indikativ och konjunktiv är grammatiskt tillåtna med semantiska nyanser: el hecho de que, aunque, quizá, no creer i frågor.'
+slug: '/fordjupning/verbochvalens/konjunktivens-gransfall-och-modal-vaxling'
+category: 'Fördjupning'
+suggestedLevels: ['B2', 'C1', 'C2']
+rigoros: true
+prerequisites: ["G01", "V01", "M01", "M05", "M06"]
+sources: ["RAE NGLE Sintaxis", "Ignacio Bosque: Indicativo y subjuntivo", "José Álvaro Porto Dapena"]
+---
+
+<LessonIntro
+  situation="Fördjupad modal och semantisk analys i Om-Spanskas rigorösa läge. Här kartläggs de mest sofistikerade gränsfallen i spansk syntax: kontexter där talaren kan välja mellan indikativ och konjunktiv för att signalera informationsstatus, förutsättning (presupposition) och subjektiv attityd."
+  goals={[
+    "Behärska modal växling efter el hecho de que (faktiskt påstående vs. tematiserad bakgrund)",
+    "Analysera skillnaden mellan aunque med indikativ (faktum) och aunque med konjunktiv (hypotes eller känd information)",
+    "Förstå modalt skifte vid no creer och no pensar i nekande frågor och imperativer",
+    "Tillämpa modala nyanser vid tvivelsadverb (quizá, tal vez, probablemente)"
+  ]}
+  prerequisites={[
+    { href: "/docs/modus/indikativ-kontra-konjunktiv", label: "M01: Indikativ vs konjunktiv" },
+    { href: "/docs/modus/substantiviska-bisatser", label: "M05: Konjunktiv i bisatser" }
+  ]}
+/>
+
+## 1. Vad är modal växling (*Alternancia modal*)?
+
+I grundläggande spanskundervisning presenteras konjunktiv ofta som ett mekaniskt tvång efter vissa verb (*Quiero que...* &rarr; konjunktiv). 
+
+I avancerad spansk syntax existerar dock ett stort antal kontexter där **både indikativ och konjunktiv är fullständigt grammatiska**, men där valet kodar talarens **epistemiska åtagande (*compromiso epistémico*)** och informationsstatus (*tema vs. rema*):
+
+```
+                   MODAL VÄXLING (Alternancia modal)
+    ┌───────────────────────────────┴───────────────────────────────┐
+INDIKATIV                                       KONJUNKTIV
+Talaren introducerar påståendet som ny,         Talaren behandlar påståendet som redan känt,
+sann och informativ verklighet (REMA).           tematiserat, hypotetiskt eller irrelevant (TEMA).
+```
+
+---
+
+## 2. Analys av de fyra stora gränsfallen
+
+### A. *El hecho de que...*
+1. **Med indikativ:** Talaren framhåller faktumet som en ny eller objektiv observation:
+   - *El hecho de que **tienes** talento no te exime de trabajar.* (Du har talang, det är ett bevisat faktum).
+2. **Med konjunktiv:** Faktumet förutsätts redan vara bekant för lyssnaren och fungerar som bakgrund:
+   - *El hecho de que **tengas** talento no te exime de trabajar.* (Att du må ha talang är ovidkommande).
+
+### B. *Aunque...* (Medgivandesatser)
+Detta är spanskans mest berömda modala kontrastpar:
+
+| Konstruktion | Modus | Betydelse & Informationsstatus | Svensk motsvarighet |
+| :--- | :--- | :--- | :--- |
+| *Aunque **llueve**, saldré.* | **Indikativ** | Talaren tittar ut och ser att det **faktiskt regnar just nu** (nytt faktum). | Fastän det regnar (och det gör det!), går jag ut. |
+| *Aunque **llueva**, saldré.* | **Konjunktiv** | Regnet är antingen **hypotetiskt** (om det så regnar) eller **redan känt och irrelevant**. | Även om det skulle regna / Oavsett om det regnar, går jag ut. |
+
+### C. *No creer que...* i nekande frågor
+Vanligtvis styr *no creer* konjunktiv (*No creo que venga*). Men om yttrandet formuleras som en **nekande fråga**, kan talaren välja indikativ för att visa att han/hon lutar åt att det är sant:
+
+- *¿No crees que **tiene** razón?* (Indikativ: Talaren anser att han har rätt och söker bekräftelse: ”Tycker du inte att han har rätt?”).
+- *¿No crees que **tenga** razón?* (Konjunktiv: Äkta öppet tvivel: ”Tror du verkligen att han kan ha rätt?”).
+
+### D. Tvivelsadverb (*Quizá, tal vez, acaso*)
+Står adverbet **före verbet** är båda modusen tillåtna:
+- *Quizá **viene** mañana.* (Indikativ: Högre sannolikhet, talaren tror det är troligt).
+- *Quizá **venga** mañana.* (Konjunktiv: Lägre sannolikhet, ren möjlighet).
+- *Står adverbet EFTER verbet är endast indikativ möjlig:* *Viene mañana, quizá.*
+
+---
+
+## 3. MiniQuiz
+
+<MiniQuiz
+  questions={[
+    {
+      prompt: "Vad signalerar talaren genom att säga 'Aunque es difícil, lo conseguiré' med indikativ (es) i stället för konjunktiv (sea)?",
+      options: [
+          "Att det faktiskt är bevisat svårt här och nu, och talaren bekräftar denna verklighet",
+          "Att talaren inte vet om det är svårt",
+          "Att talaren anser att det är lätt",
+          "Det är ett grammatiskt fel; aunque kräver alltid konjunktiv"
+        ],
+      answer: 0,
+      explanation: "När 'aunque' följs av indikativ (aunque es difícil) bekräftar talaren att omständigheten är ett faktiskt rådande tillstånd ('fastän det faktiskt är svårt'). Med konjunktiv (aunque sea difícil) lämnas det hypotetiskt ('även om det skulle vara svårt').",
+    }
+  ]}
+/>

@@ -8,9 +8,11 @@ import styles from './TableOfContents.module.css';
 export default function TableOfContents({
   headings,
   headingsLattsam,
+  docRigorosOnly,
 }: {
   headings: Heading[];
   headingsLattsam?: Heading[];
+  docRigorosOnly?: boolean;
 }) {
   const [mode] = useGrammarMode();
   const [rigorosIds, setRigorosIds] = useState<Set<string>>(new Set());
@@ -27,11 +29,11 @@ export default function TableOfContents({
   }, [headings]);
 
   const visibleHeadings =
-    mode === 'lattsam' && headingsLattsam
-      ? headingsLattsam
-      : mode === 'rigoros'
-      ? headings
-      : headings.filter(h => !rigorosIds.has(h.id));
+    mode === 'lattsam'
+      ? docRigorosOnly
+        ? []
+        : headingsLattsam ?? headings.filter(h => !rigorosIds.has(h.id))
+      : headings;
 
   if (visibleHeadings.length < 2) return null;
 

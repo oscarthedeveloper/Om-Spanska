@@ -1,8 +1,17 @@
 'use client';
 
 import {useState, useRef, useCallback, useEffect} from 'react';
+import Link from 'next/link';
 import {useSearchParams} from 'next/navigation';
 import {VERB_DATA, type VerbEntry} from '@/data/verbs';
+import {
+  MODES,
+  VERB_COLUMNS,
+  buildVerbTable,
+  getSpanishVerbCatalog,
+  type VerbModus,
+} from '@/data/verb-tables';
+import InflectionTable from '@/components/exercises/InflectionTable';
 import styles from './Verbdrillen.module.css';
 
 type Progress = Record<string, {done: string[]; missed: string[]}>;
@@ -92,7 +101,7 @@ const STORAGE_KEY = 'omspanska.verbdrillen.v1';
 
 // ─── HJÄLPFUNKTIONER ──────────────────────────────────────────────────────────
 
-const tidy = (s: string): string => s.toLowerCase().trim().replace(/\s+/g, ' ');
+const tidy = (s: string): string => s.normalize('NFC').toLowerCase().trim().replace(/\s+/g, ' ');
 
 const withoutAccents = (s: string): string =>
   tidy(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '');
@@ -369,6 +378,22 @@ export default function Verbdrillen() {
 
   // ── Rendering ──────────────────────────────────────────────────────────────
 
+  const [drillView, setDrillView] = useState<'quick' | 'table'>('quick');
+  const [tableVerbType, setTableVerbType] = useState<string>('alla');
+  const [tableVerbInf, setTableVerbInf] = useState<string>('hablar');
+  const [tableModus, setTableModus] = useState<VerbModus>('indikativ');
+  const [tableTense, setTableTense] = useState<string>('alla');
+  const [tableMethod, setTableMethod] = useState<'write' | 'pieces'>('write');
+
+  const catalog = getSpanishVerbCatalog();
+  const filteredCatalog = catalog.filter(
+    v => tableVerbType === 'alla' || v.type === tableVerbType
+  );
+  const selectedTableVerb =
+    filteredCatalog.find(v => v.inf === tableVerbInf) || filteredCatalog[0] || catalog[0];
+  const builtTable = buildVerbTable(selectedTableVerb.inf, tableModus, tableTense);
+  const activeModeLabel = MODES.find(m => m.id === tableModus)?.label || 'Indikativ';
+
   const verbsDone  = usedIdx.size;
   const verbsTotal = verbList.length;
   const tempusLabel = TEMPUS_OPTIONS.find(t => t.id === tempus)?.label;
@@ -381,14 +406,131 @@ export default function Verbdrillen() {
 
         {/* ── RUBRIK ── */}
         <header className={styles.header}>
-          <p className={styles.eyebrow}>Övning</p>
-          <h1 className={styles.title}>Verbdrillen</h1>
+          <div className={styles.runningRow}>
+            <Link href="/ovningar" className={styles.backLink}>← OM SPANSKA / VERKSTADEN</Link>
+            <span className={styles.eyebrow}>VERB / PERSON / TEMPUS / MODUS</span>
+          </div>
+          <h1 className={styles.title}>Verbdrillen.</h1>
           <p className={styles.desc}>
-            Välj tidsform, modus och verbtyp — fyll sedan i den tomma
-            konjugationstabellen. Dina resultat sparas i den här webbläsaren.
+            Öva spanska verb antingen i <strong>snabbdrill</strong> (ett verb i taget med direkt rättning) eller i <strong>tabellstudie</strong> (fyll ett eller alla tempus samtidigt genom att skriva eller dra pusselbitar).
           </p>
+          <div className={styles.viewSwitch} role="group" aria-label="Välj övningsläge">
+            <button
+              type="button"
+              aria-pressed={drillView === 'quick'}
+              className={`${styles.filterBtn} ${drillView === 'quick' ? styles.filterBtnActive : ''}`}
+              onClick={() => setDrillView('quick')}>
+              01 / Snabbdrill (verb för verb)
+            </button>
+            <button
+              type="button"
+              aria-pressed={drillView === 'table'}
+              className={`${styles.filterBtn} ${drillView === 'table' ? styles.filterBtnActive : ''}`}
+              onClick={() => setDrillView('table')}>
+              02 / Tabellstudie (alla tempus · skriv eller pussla)
+            </button>
+          </div>
         </header>
 
+        {drillView === 'table' ? (
+          <div className={styles.tableModeContainer}>
+            <div className={styles.filters}>
+              <div className={styles.filterGroup}>
+                <span className={styles.filterLabel}>01 / Välj verbtyp & verb</span>
+                <div className={styles.tableSelectRow}>
+                  <select
+                    aria-label="Verbtyp"
+                    className={styles.tableSelect}
+                    value={tableVerbType}
+                    onChange={e => setTableVerbType(e.target.value)}>
+                    <option value="alla">Alla verb ({catalog.length})</option>
+                    {TYP_OPTIONS.map(t => (
+                      <option key={t.id} value={t.id}>{t.label}</option>
+                    ))}
+                  </select>
+                  <select
+                    aria-label="Verb"
+                    className={styles.tableSelect}
+                    value={selectedTableVerb.inf}
+                    onChange={e => setTableVerbInf(e.target.value)}>
+                    {filteredCatalog.map(v => (
+                      <option key={v.inf} value={v.inf}>
+                        {v.inf} — {v.swe}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+              </div>
+
+              <div className={styles.filterGroup}>
+                <span className={styles.filterLabel}>02 / Välj modus</span>
+                <div className={styles.filterBtns}>
+                  {MODES.map(m => (
+                    <button
+                      key={m.id}
+                      type="button"
+                      aria-pressed={tableModus === m.id}
+                      onClick={() => {
+                        setTableModus(m.id);
+                        setTableTense(m.id === 'imperativ' ? 'presens' : 'alla');
+                      }}
+                      className={`${styles.filterBtn} ${tableModus === m.id ? styles.filterBtnActive : ''}`}>
+                      {m.label}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              <div className={styles.filterGroup}>
+                <span className={styles.filterLabel}>03 / Välj tempus & arbetssätt</span>
+                <div className={styles.filterBtns}>
+                  {VERB_COLUMNS[tableModus].length > 1 && (
+                    <button
+                      type="button"
+                      aria-pressed={tableTense === 'alla'}
+                      onClick={() => setTableTense('alla')}
+                      className={`${styles.filterBtn} ${tableTense === 'alla' ? styles.filterBtnActive : ''}`}>
+                      Alla tempus samtidigt
+                    </button>
+                  )}
+                  {VERB_COLUMNS[tableModus].map(col => (
+                    <button
+                      key={col.id}
+                      type="button"
+                      aria-pressed={tableTense === col.id}
+                      onClick={() => setTableTense(col.id)}
+                      className={`${styles.filterBtn} ${tableTense === col.id ? styles.filterBtnActive : ''}`}>
+                      {col.label}
+                    </button>
+                  ))}
+                </div>
+                <div className={styles.filterBtns} style={{marginTop: 10}}>
+                  <button
+                    type="button"
+                    aria-pressed={tableMethod === 'write'}
+                    onClick={() => setTableMethod('write')}
+                    className={`${styles.filterBtn} ${tableMethod === 'write' ? styles.filterBtnActive : ''}`}>
+                    Skriv formerna
+                  </button>
+                  <button
+                    type="button"
+                    aria-pressed={tableMethod === 'pieces'}
+                    onClick={() => setTableMethod('pieces')}
+                    className={`${styles.filterBtn} ${tableMethod === 'pieces' ? styles.filterBtnActive : ''}`}>
+                    Dra pusselbitar
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <InflectionTable
+              key={`${selectedTableVerb.inf}:${tableModus}:${tableTense}:${tableMethod}`}
+              table={builtTable}
+              title={`${selectedTableVerb.inf} (${selectedTableVerb.swe}) · ${activeModeLabel}`}
+              mode={tableMethod}
+            />
+          </div>
+        ) : (
         <div className={styles.main}>
 
           {/* ── FILTER ── */}
@@ -456,7 +598,7 @@ export default function Verbdrillen() {
             {!typ && (
               <div className={styles.emptyState}>
                 <p className={styles.emptyText}>
-                  Välj tidsform, modus och verbtyp ovan för att börja.
+                  Välj tidsform, modus och verbtyp för att börja.
                 </p>
               </div>
             )}
@@ -644,6 +786,7 @@ export default function Verbdrillen() {
             )}
           </div>
         </div>
+        )}
     </div>
   );
 }

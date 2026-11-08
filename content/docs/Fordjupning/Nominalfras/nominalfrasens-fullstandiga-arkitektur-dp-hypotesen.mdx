@@ -1,0 +1,113 @@
+---
+id: X016
+title: 'Nominalfrasens fullständiga arkitektur (DP-hypotesen i spanskan)'
+description: 'Determinerarfrasens (DP) struktur: specifierare, kvantifierare, determinerare, adjektivfält och prepositionsattribut.'
+slug: '/fordjupning/nominalfras/nominalfrasens-fullstandiga-arkitektur-dp-hypotesen'
+category: 'Fördjupning'
+suggestedLevels: ['B2', 'C1', 'C2']
+rigoros: true
+prerequisites: ["G01", "S01", "A01", "R01"]
+sources: ["RAE NGLE Sintaxis", "Ignacio Bosque & Javier Gutiérrez-Rexach: Fundamentos de sintaxis formal", "Abney (1987)"]
+---
+
+<LessonIntro
+  situation="Fördjupad syntaktisk analys i Om-Spanskas rigorösa läge. Här granskas nominalfrasens inre hierarki utifrån den moderna generativa lingvistikens determinerarfrashypotes (DP-analysen), från överordnade kvantifierare till postnominala komplement."
+  goals={[
+    "Förstå DP-hypotesen: varför determineraren (D) är frasens syntaktiska huvud och projicerar DP",
+    "Analysera nominalfrasens zoner: specifierare, prenominala modifikatorer, substantivkärna och postnominala komplement",
+    "Kartlägga den strikta ordningsföljden mellan artiklar, demonstrativer, possessiver och räkneord",
+    "Skilja mellan argumentkomplement och fria attribut i spanska nominalfraser"
+  ]}
+  prerequisites={[
+    { href: "/docs/substantiv/genus", label: "S01: Substantiv och artiklar" },
+    { href: "/docs/pronomen/personliga", label: "R01: Pronomen" }
+  ]}
+/>
+
+## 1. Från traditionell NP till modern DP-arkitektur
+
+I traditionell grammatik betraktades substantivet (*nombre / sustantivo*) som huvud i frasen: *[NP los tres libros de sintaxis]*. I modern spansk lingvistik och i RAE:s *NGLE* tillämpas **determinerarfrashypotesen (DP-hypotesen)**.
+
+Enligt denna modell är det **determineraren (D)** — artikeln eller demonstrativet — som är det funktionella huvudet. Determineraren tar en substantivfras (NP) som sitt komplement:
+
+```
+                            DP (Determiner Phrase)
+                           ┌──┴──┐
+                         Spec    D'
+                        (todos) ┌┴──┐
+                                D   NumP / QP
+                              (los) ┌──┴──┐
+                                  Num     NP
+                                 (tres)  ┌┴──┐
+                                         N   PP
+                                      (libros) (de sintaxis)
+```
+
+Denna analys förklarar varför ett naket substantiv i spanskans standardspråk normalt inte kan uppträda som förbestämt subjekt:
+- *\*Niños llegaron tarde.* (Icke-grammatiskt i standardspråk).
+- **Los niños llegaron tarde.** (Grammatiskt: DP tillhandahåller det nödvändiga referentiella och syntaktiska höljet).
+
+---
+
+## 2. Den linjära och hierarkiska fältstrukturen
+
+Inom en spansk DP råder en mycket strikt ordningsföljd mellan de olika bestämningsorden:
+
+```
+POS 1              POS 2             POS 3            POS 4          POS 5
+PRE-DETERMINERARE   DETERMINERARE    KVANTIFIERARE    PRENOMINALT    SUBSTANTIV
+(Kvantifierare)     (Artikel/Demon)  (Kardinaltal)    ADJEKTIV       (Kärna)
+ todos               los              tres             fieles         amigos
+```
+
+### De fem positionella zonerna:
+
+1. **Zon 1 — Pre-determinerare (*Cuantificadores prearticulares*):**
+   - Endast *todo/toda/todos/todas* kan stå före artikeln: *todos los libros*, *toda la noche*.
+2. **Zon 2 — Determinerare (*Determinantes nucleares*):**
+   - Bestämd artikel (*el, la, los, las*), demonstrativ (*este, ese, aquel*) eller frågepronomen (*qué, cuánto*). Dessa är komplementära och kan **aldrig samordnas direkt**:
+     - *\*el este libro* (Omöjligt i spanskan).
+3. **Zon 3 — Kvantifierare och räkneord (*Cuantificadores / Numerales*):**
+   - Grundtal och obestämda räkneord: *los **dos** coches*, *las **muchas** dificultades*.
+4. **Zon 4 — Prenominala intensionella adjektiv:**
+   - Värderande eller epitetiska adjektiv: *un **gran** hombre*, *su **viejo** amigo*.
+5. **Zon 5 — Postnominala restriktiva modifikatorer och komplement:**
+   - Klassificerande adjektiv, prepositionsfraser och bisatser: *el coche **eléctrico**, el libro **de matemáticas**, la chica **que conocí ayer**.*
+
+---
+
+## 3. Komplement kontra Fria attribut i nominalfrasen
+
+Spansk syntax skiljer mellan **argumentkomplement (*complementos argumentales*)** som styrs av substantivets valens, och **fria attribut (*adjuntos*)**:
+
+### A. Argumentkomplement (Styrs av deverbala substantiv)
+Ett transitivt verb som *destruir* (förstöra) behåller sina argument när det nominaliseras till *destrucción*:
+- *La destrucción **de la ciudad** por los enemigos.*
+  - *de la ciudad* = underliggande direkt objekt (patient).
+  - *por los enemigos* = underliggande subjekt (agent).
+
+### B. Fria attribut (Adjuntos nominales)
+Attribut som specificerar material, ursprung eller ägande utan att krävas av substantivets inneboende semantik:
+- *La mesa **de madera**.* (Material)
+- *El tren **de Valencia**.* (Ursprung)
+- *El perro **de mi vecino**.* (Besittning)
+
+---
+
+## 4. MiniQuiz
+
+<MiniQuiz
+  questions={[
+    {
+      prompt: "Varför är meningen '*Perros ladran por la noche' i regel icke-grammatisk som neutralt påstående i standardspanska?",
+      options: [
+          "Eftersom ett naket substantiv i subjektsposition saknar det determinerarhuvud (DP) som krävs för att etablera specifik eller generisk referens i spanskan",
+          "För att verbet ladrar kräver objekt",
+          "För att hundar alltid måste specificeras med personligt a",
+          "För att ordet perros är oregelbundet"
+        ],
+      answer: 0,
+      explanation: "I spansk syntax kan generiska eller specifika subjekt inte uppträda som nakna nominaler (utan determinerare) i preverbal position: spanskan kräver en full DP med bestämd artikel: 'Los perros ladran por la noche'.",
+    }
+  ]}
+/>

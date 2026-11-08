@@ -1,0 +1,1583 @@
+{
+  "fixtures": [
+    {
+      "inf": "ser",
+      "mode": "indikativ",
+      "tense": "preteritum",
+      "row": 0,
+      "expected": "fui",
+      "actual": "sí",
+      "pass": false
+    },
+    {
+      "inf": "ir",
+      "mode": "indikativ",
+      "tense": "preteritum",
+      "row": 5,
+      "expected": "fueron",
+      "actual": "ieron",
+      "pass": false
+    },
+    {
+      "inf": "dormir",
+      "mode": "indikativ",
+      "tense": "preteritum",
+      "row": 2,
+      "expected": "durmió",
+      "actual": "dormió",
+      "pass": false
+    },
+    {
+      "inf": "dormir",
+      "mode": "konjunktiv",
+      "tense": "presens",
+      "row": 3,
+      "expected": "durmamos",
+      "actual": "dormamos",
+      "pass": false
+    },
+    {
+      "inf": "oír",
+      "mode": "indikativ",
+      "tense": "perfekt",
+      "row": 0,
+      "expected": "he oído",
+      "actual": "he oido",
+      "pass": false
+    },
+    {
+      "inf": "oír",
+      "mode": "konjunktiv",
+      "tense": "presens",
+      "row": 0,
+      "expected": "oiga",
+      "actual": "oa",
+      "pass": false
+    },
+    {
+      "inf": "conseguir",
+      "mode": "konjunktiv",
+      "tense": "presens",
+      "row": 0,
+      "expected": "consiga",
+      "actual": "consegua",
+      "pass": false
+    },
+    {
+      "inf": "levantarse",
+      "mode": "imperativ",
+      "tense": "presens",
+      "row": 0,
+      "expected": "levántate",
+      "actual": "levanta",
+      "pass": false
+    }
+  ],
+  "placeholderMismatch": [
+    "K-SE-04",
+    "K-SE-05",
+    "K-PP-04",
+    "K-PP-05",
+    "K-VR-03",
+    "K-VR-04",
+    "K-FV-01",
+    "K-FV-02",
+    "K-FV-03",
+    "K-FV-04",
+    "K-FK-01",
+    "K-FK-02"
+  ],
+  "shuffleGroups": {
+    "ser-estar": [
+      13,
+      13,
+      13,
+      13,
+      13
+    ],
+    "por-para": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "personligt-a": [
+      5,
+      5
+    ],
+    "verbrektion": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "forandringsverb": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "framtid-konjunktiv": [
+      1,
+      1
+    ]
+  },
+  "mdxFiles": 258,
+  "mdxCounts": {
+    "MeaningSwitch": 12,
+    "SentenceTransform": 12,
+    "MiniQuiz": 110,
+    "SentenceSteps": 8
+  },
+  "mdxIssues": [
+    {
+      "file": "content/docs/Fordjupning/LjudOchProsodi/foneminventarium-och-allofonisk-distribution.mdx",
+      "line": 112,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/LjudOchProsodi/intonation-tonkurvor-och-informationsstruktur.mdx",
+      "line": 94,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/LjudOchProsodi/ordaccentens-morfofonologi-och-sekundarbetoning.mdx",
+      "line": 110,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/LjudOchProsodi/sammanhangande-tal-sinalefa-och-koda-forsvagning.mdx",
+      "line": 101,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/LjudOchProsodi/seseo-ceceo-distincion-och-yeismo.mdx",
+      "line": 93,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/LjudOchProsodi/stavelsestruktur-diftongering-och-hiatus.mdx",
+      "line": 122,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Morfologi/appreciativ-morfologi-diminutiver-och-augmentativer.mdx",
+      "line": 107,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Morfologi/epentes-velara-och-starka-preteritumstammar.mdx",
+      "line": 102,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Morfologi/genusvariation-genuskonflikt-och-ambigua-substantiv.mdx",
+      "line": 84,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Morfologi/kompositionens-syntax-och-morfologi.mdx",
+      "line": 93,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Morfologi/morfem-allomorfi-och-produktivitet.mdx",
+      "line": 89,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Morfologi/pluralbildningens-gransfall-och-pluralia-tantum.mdx",
+      "line": 102,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Morfologi/produktiva-nominala-och-adjektiviska-avledningssuffix.mdx",
+      "line": 93,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Morfologi/verbavledning-och-parasynetiska-verb.mdx",
+      "line": 115,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Morfologi/vokalskifte-och-diftongeringens-morfofonologi.mdx",
+      "line": 96,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Nominalfras/adjektivets-position-restriktivitet-och-semantik.mdx",
+      "line": 75,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Nominalfras/definithet-specificitet-och-generisk-referens.mdx",
+      "line": 82,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Nominalfras/det-neutrala-lo-syntaktiska-och-semantiska-funktioner.mdx",
+      "line": 101,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Nominalfras/egennamn-titlar-och-geografiska-namn.mdx",
+      "line": 76,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Nominalfras/kvantifierarnas-syntax-todo-cada-cualquiera-sendos.mdx",
+      "line": 83,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Nominalfras/matt-mangd-kollektiv-och-partitivfraser.mdx",
+      "line": 82,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Nominalfras/nominalfrasens-fullstandiga-arkitektur-dp-hypotesen.mdx",
+      "line": 89,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Nominalfras/prepositionsattribut-med-de-och-deras-tolkningar.mdx",
+      "line": 79,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Nominalfras/substantivering-nominal-ellips-och-el-que.mdx",
+      "line": 84,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Ortografi/interpunktion-och-satsstruktur-i-spansk-sakprosa.mdx",
+      "line": 58,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Ortografi/raes-ortografiska-system-accenter-och-diakritisk-tilde.mdx",
+      "line": 57,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Referensmetod/grammatisk-terminologi-och-analysmodeller-ngle-kontra-svensk-skolgrammatik.mdx",
+      "line": 46,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Referensmetod/spanska-grammatiska-tveksamhetsfall-a-o-dudas-frecuentes.mdx",
+      "line": 193,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Satstyper/fria-och-halvfria-relativsatser.mdx",
+      "line": 56,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Satstyper/indirekta-fragor-och-inbaddade-utropssatser.mdx",
+      "line": 63,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Satstyper/kausala-finala-och-koncessiva-bisatser-modus-och-fokus.mdx",
+      "line": 63,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Satstyper/komparativa-och-proportionella-konstruktioner.mdx",
+      "line": 60,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Satstyper/konditionalitet-och-irrelevansvillkor-bortom-si.mdx",
+      "line": 68,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Satstyper/konsekutiva-och-intensifierande-konstruktioner.mdx",
+      "line": 50,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Satstyper/relativsatsernas-arkitektur-que-quien-el-cual-cuyo.mdx",
+      "line": 59,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Satstyper/substantiviska-bisatser-que-el-que-och-infinitiv.mdx",
+      "line": 65,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Satstyper/temporala-och-modala-bisatser-framtidskravet-pa-konjunktiv.mdx",
+      "line": 68,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Semantik/aspektuell-koercion-och-absoluta-satser.mdx",
+      "line": 47,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Semantik/epistemisk-och-evidential-modalitet-i-tempussystemet.mdx",
+      "line": 62,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Semantik/fokuspartiklar-och-skalara-operatorer.mdx",
+      "line": 53,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Semantik/negation-negationskonkordans-och-npi.mdx",
+      "line": 69,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Semantik/presupposition-faktivitet-och-informationsbakgrund.mdx",
+      "line": 55,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Semantik/semantiska-roller-och-animacitetshierarkin.mdx",
+      "line": 46,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Semantik/tema-rema-kontrastivt-fokus-och-utbrytning.mdx",
+      "line": 60,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Semantik/tids-och-rumsdeixis-tregradig-orientering.mdx",
+      "line": 51,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Syntax/differentiell-objektsmarkering-personligt-a-i-alla-gransfall.mdx",
+      "line": 63,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Syntax/ellips-gapping-stripping-och-verbfrasproformer.mdx",
+      "line": 48,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Syntax/klitisk-klattring-subida-de-cliticos-och-barriarer.mdx",
+      "line": 63,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Syntax/klitisk-vanster-och-hogerdislokation-clld-clrd.mdx",
+      "line": 60,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Syntax/kongruensens-gransfall-kollektiva-subjekt-och-samordning.mdx",
+      "line": 48,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Syntax/konstituentfoljd-i-spanskan-svo-vso-vos.mdx",
+      "line": 67,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Syntax/koordination-pa-fras-och-satsniva-samt-asymmetri.mdx",
+      "line": 51,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Syntax/oackusativa-kontra-oergativa-intransitiva-verb.mdx",
+      "line": 59,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Syntax/opersonliga-och-subjektlosa-satser.mdx",
+      "line": 63,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Syntax/queismo-och-dequeismo-diagnostik-och-analys.mdx",
+      "line": 56,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/Syntax/satsflator-wh-flyttning-och-inversion-i-fragor.mdx",
+      "line": 57,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/TextOchSamtal/diskursmarkorer-i-fullstandig-taxonomi.mdx",
+      "line": 46,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/TextOchSamtal/referat-och-fritt-indirekt-tal-estilo-indirecto-libre.mdx",
+      "line": 43,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/TextOchSamtal/samtalsmarkorer-modalpartiklar-och-interjektioner.mdx",
+      "line": 46,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/TextOchSamtal/talad-spansk-syntax-ellips-och-anakolut.mdx",
+      "line": 40,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/TextOchSamtal/textbindning-och-anaforiska-kedjor.mdx",
+      "line": 46,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/VariationOchNorm/den-panhispanska-sprakmodellen-och-dialektzoner.mdx",
+      "line": 53,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/VariationOchNorm/grammatik-i-juridiskt-och-akademiskt-facksprak.mdx",
+      "line": 45,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/VariationOchNorm/historisk-grammatik-for-klassisk-textlasning.mdx",
+      "line": 43,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/VariationOchNorm/morfosyntaktiska-skillnader-mellan-spanien-och-latinamerika.mdx",
+      "line": 56,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/VariationOchNorm/voseo-i-fullstandig-morfologisk-och-sociolingvistisk-matris.mdx",
+      "line": 64,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/VerbOchValens/aspekt-aktionsart-och-referenstid-reichenbach.mdx",
+      "line": 76,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/VerbOchValens/dativens-semantiska-roller-bortom-mottagaren.mdx",
+      "line": 72,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/VerbOchValens/de-sju-funktionerna-hos-se-enhetlig-analys.mdx",
+      "line": 69,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/VerbOchValens/funktionsverb-och-kollokationer-med-dar-hacer-poner-tener.mdx",
+      "line": 72,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/VerbOchValens/gerundium-tillatna-funktioner-och-felaktigt-efterfoljande-bruk.mdx",
+      "line": 76,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/VerbOchValens/imperfekt-konjunktiv-ra-kontra-se-samt-futuro-de-subjuntivo.mdx",
+      "line": 82,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/VerbOchValens/konjunktivens-gransfall-och-modal-vaxling.mdx",
+      "line": 65,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/VerbOchValens/kopulativa-och-semikopulativa-verb-utover-ser-och-estar.mdx",
+      "line": 59,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/VerbOchValens/leismo-laismo-och-loismo-i-norm-och-bruk.mdx",
+      "line": 59,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/VerbOchValens/modalitetens-semantik-och-skopus.mdx",
+      "line": 62,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/VerbOchValens/passiverbarhet-ser-passiv-estar-passiv-och-pasiva-refleja.mdx",
+      "line": 74,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/VerbOchValens/perceptionsverb-och-kausativa-konstruktioner.mdx",
+      "line": 59,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/VerbOchValens/perfekt-kontra-preteritum-i-den-spansktalande-varlden.mdx",
+      "line": 66,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/VerbOchValens/psykologiska-verb-och-kausativitetsvaxling.mdx",
+      "line": 66,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/VerbOchValens/sekundar-predikation-och-predikativa-attribut.mdx",
+      "line": 71,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/VerbOchValens/tempus-i-indirekt-och-inbaddat-tal-consecutio-temporum.mdx",
+      "line": 63,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/VerbOchValens/valensteori-och-konstruktionens-argument.mdx",
+      "line": 63,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Fordjupning/VerbOchValens/verbala-perifraser-syntaktiska-kriterier-och-taxonomi.mdx",
+      "line": 80,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Grunder & uttal/Konsonanter och assimilation.mdx",
+      "line": 106,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Modus/Handelsepassiv och tillstandspassiv.mdx",
+      "line": 114,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Modus/Imperfekt konjunktiv ra och se.mdx",
+      "line": 134,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Modus/Konjunktiv i relativsatser och adverbial.mdx",
+      "line": 105,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Modus/Konjunktiv i substantiviska bisatser.mdx",
+      "line": 124,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Modus/Medeldiates och oforutsedda handelser.mdx",
+      "line": 109,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Modus/Presens konjunktiv i detalj.mdx",
+      "line": 149,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Prepositioner/De och con ursprung material och instrument.mdx",
+      "line": 107,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Prepositioner/Dubbla prepositioner.mdx",
+      "line": 104,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Prepositioner/Rums- och riktningsprepositioner.mdx",
+      "line": 103,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Prepositioner/Tidsprepositioner.mdx",
+      "line": 105,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Satser/Orsaks- och foljdsatser.mdx",
+      "line": 106,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Satser/Samordnande konjunktioner.mdx",
+      "line": 110,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Syntax/Emfas och utbrytningssatser.mdx",
+      "line": 97,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Verb/Betydelseskiftande reflexiva verb.mdx",
+      "line": 114,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Verb/Kopulaverb och forandringsverb.mdx",
+      "line": 123,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Verb/Perfekt particip.mdx",
+      "line": 144,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Verb/Tempus/Indirekt tal och anforing.mdx",
+      "line": 115,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/docs/Verb/Tempus/Tempusfoljd i bisatser.mdx",
+      "line": 107,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/mer/Affektiva suffix diminutiver och augmentativer.mdx",
+      "line": 152,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/mer/Deber deber de och maste-uttryck.mdx",
+      "line": 104,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/mer/Pedir och preguntar.mdx",
+      "line": 112,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/mer/Rorelseverb llevar traer tomar coger.mdx",
+      "line": 112,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/mer/Saber och conocer.mdx",
+      "line": 116,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/mer/Tampoco tambien ni och siquiera.mdx",
+      "line": 104,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    },
+    {
+      "file": "content/mer/Tilltal artighet och pragmatik.mdx",
+      "line": 104,
+      "error": "MiniQuiz saknar questions-array",
+      "props": [
+        "question",
+        "options",
+        "correctIndex",
+        "explanation"
+      ]
+    }
+  ],
+  "parseErrors": [
+    {
+      "file": "content/docs/Fordjupning/Syntax/kontroll-och-hojningskonstruktioner.mdx",
+      "error": "Unexpected character `─` (U+2500) before name, expected a character that can start a name, such as a letter, `$`, or `_`",
+      "line": 44,
+      "column": 37
+    },
+    {
+      "file": "content/docs/Grunder & uttal/Satsmelodi och rytm.mdx",
+      "error": "Could not parse expression with acorn",
+      "line": 46,
+      "column": 13
+    },
+    {
+      "file": "content/docs/Grunder & uttal/Vokaler, diftonger och hiatus.mdx",
+      "error": "Could not parse expression with acorn",
+      "line": 20,
+      "column": 16
+    },
+    {
+      "file": "content/docs/Modus/Indikativ kontra konjunktiv.mdx",
+      "error": "Could not parse expression with acorn",
+      "line": 90,
+      "column": 35
+    },
+    {
+      "file": "content/docs/Modus/Passiv reflexiv kontra opersonligt se.mdx",
+      "error": "Could not parse expression with acorn",
+      "line": 51,
+      "column": 29
+    },
+    {
+      "file": "content/docs/Modus/Perfekt och pluskvamperfekt konjunktiv.mdx",
+      "error": "Could not parse expression with acorn",
+      "line": 21,
+      "column": 18
+    },
+    {
+      "file": "content/docs/Prepositioner/Sammansatta prepositionsuttryck.mdx",
+      "error": "Could not parse expression with acorn",
+      "line": 20,
+      "column": 42
+    },
+    {
+      "file": "content/docs/Satser/Avsikts- och villkorssatser.mdx",
+      "error": "Could not parse expression with acorn",
+      "line": 20,
+      "column": 16
+    },
+    {
+      "file": "content/docs/Satser/Jamforelsesatser och korrelat.mdx",
+      "error": "Could not parse expression with acorn",
+      "line": 79,
+      "column": 18
+    },
+    {
+      "file": "content/docs/Satser/Medgivandesatser aunque och a pesar de que.mdx",
+      "error": "Could not parse expression with acorn",
+      "line": 68,
+      "column": 16
+    },
+    {
+      "file": "content/docs/Satser/Relativsatser i fullstandig oversikt.mdx",
+      "error": "Could not parse expression with acorn",
+      "line": 76,
+      "column": 44
+    },
+    {
+      "file": "content/docs/Satser/Satsforkortningar med infinitiv gerundium och particip.mdx",
+      "error": "Could not parse expression with acorn",
+      "line": 80,
+      "column": 22
+    },
+    {
+      "file": "content/docs/Satser/Tidssatser och temporala konnektorer.mdx",
+      "error": "Could not parse expression with acorn",
+      "line": 77,
+      "column": 61
+    },
+    {
+      "file": "content/docs/Syntax/Impersonella verbkonstruktioner.mdx",
+      "error": "Could not parse expression with acorn",
+      "line": 20,
+      "column": 24
+    },
+    {
+      "file": "content/docs/Syntax/Klitisk fordubbling och vansterutstallning.mdx",
+      "error": "Could not parse expression with acorn",
+      "line": 20,
+      "column": 19
+    },
+    {
+      "file": "content/docs/Syntax/Subjektets placering och inversion.mdx",
+      "error": "Could not parse expression with acorn",
+      "line": 22,
+      "column": 27
+    },
+    {
+      "file": "content/docs/Verb/Tempus/Futurum.mdx",
+      "error": "Could not parse expression with acorn",
+      "line": 58,
+      "column": 36
+    },
+    {
+      "file": "content/docs/Verb/Tempus/Preterito anterior och litterara tempus.mdx",
+      "error": "Could not parse expression with acorn",
+      "line": 20,
+      "column": 25
+    },
+    {
+      "file": "content/docs/Verb/Verbrektion med fasta prepositioner.mdx",
+      "error": "Could not parse expression with acorn",
+      "line": 20,
+      "column": 13
+    },
+    {
+      "file": "content/mer/Nominalstil kontra verbalstil i spansk sakprosa.mdx",
+      "error": "Could not parse expression with acorn",
+      "line": 20,
+      "column": 13
+    },
+    {
+      "file": "content/mer/Sino kontra pero.mdx",
+      "error": "Could not parse expression with acorn",
+      "line": 58,
+      "column": 26
+    },
+    {
+      "file": "content/mer/Svenska fallgropar och falska vanner.mdx",
+      "error": "Could not parse expression with acorn",
+      "line": 20,
+      "column": 15
+    },
+    {
+      "file": "content/mer/Tidsuttryck med hace desde och llevar.mdx",
+      "error": "Could not parse expression with acorn",
+      "line": 72,
+      "column": 65
+    }
+  ],
+  "constructionItems": 22,
+  "constructionTargets": 44,
+  "constructionIssues": [],
+  "decks": [
+    {
+      "id": 1,
+      "size": 50,
+      "duplicates": []
+    },
+    {
+      "id": 2,
+      "size": 50,
+      "duplicates": []
+    },
+    {
+      "id": 3,
+      "size": 50,
+      "duplicates": []
+    },
+    {
+      "id": 4,
+      "size": 50,
+      "duplicates": []
+    },
+    {
+      "id": 5,
+      "size": 50,
+      "duplicates": []
+    },
+    {
+      "id": 6,
+      "size": 50,
+      "duplicates": []
+    },
+    {
+      "id": 7,
+      "size": 50,
+      "duplicates": []
+    },
+    {
+      "id": 8,
+      "size": 50,
+      "duplicates": []
+    },
+    {
+      "id": 9,
+      "size": 50,
+      "duplicates": []
+    },
+    {
+      "id": 10,
+      "size": 50,
+      "duplicates": []
+    },
+    {
+      "id": 11,
+      "size": 50,
+      "duplicates": []
+    },
+    {
+      "id": 12,
+      "size": 50,
+      "duplicates": []
+    },
+    {
+      "id": 13,
+      "size": 50,
+      "duplicates": []
+    },
+    {
+      "id": 14,
+      "size": 50,
+      "duplicates": []
+    },
+    {
+      "id": 15,
+      "size": 50,
+      "duplicates": []
+    }
+  ],
+  "words": 750,
+  "vocabSelfReject": 0,
+  "nfc": {
+    "word": "café",
+    "nfd": "café",
+    "assessment": {
+      "correct": false,
+      "detail": "Bokstäverna stämmer, men ett accenttecken saknas eller sitter fel."
+    }
+  },
+  "syntaxUnreachableEvenIgnoringCasePunctuation": [
+    {
+      "id": "syn-dis-02",
+      "order": 1,
+      "reachable": false
+    }
+  ],
+  "youngPuzzleLabel": "Slutar på -n med accent (joven)"
+}

@@ -1,0 +1,114 @@
+.plate {
+  margin: 24px 0 0;
+  padding: 20px 24px 16px;
+  border: 1.5px solid var(--line-strong);
+  border-left: 4px solid var(--tube-pink-core);
+  border-right: 4px solid var(--tube-yellow);
+  background: rgba(210, 227, 234, 0.32);
+  color: var(--ink);
+}
+
+.plate figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  margin-bottom: 24px;
+}
+
+.frame {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  position: relative;
+}
+
+.frame > div {
+  border-top: 1.5px dashed var(--line-strong);
+  padding-top: 12px;
+  position: relative;
+}
+
+.frame > div::before {
+  content: '+';
+  position: absolute;
+  top: -10px;
+  left: -3px;
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--tube-pink-deep);
+}
+
+.frame span {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  line-height: 1.4;
+  display: block;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.frame p {
+  font-family: var(--font-mono);
+  font-size: clamp(1.1rem, 1.8vw, 1.55rem);
+  line-height: 1.2;
+  margin: 10px 0 12px;
+  color: var(--ink);
+}
+
+.frame small {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  line-height: 1.5;
+  display: block;
+  color: var(--ink-soft);
+}
+
+.verb p {
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: var(--tube-pink-core);
+  text-underline-offset: 4px;
+}
+
+.bracket {
+  margin: 16px 10% 0 10%;
+  height: 24px;
+  border: 1px solid var(--line-strong);
+  border-top: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.bracket span {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  background: var(--paper);
+  padding: 0 10px;
+  transform: translateY(50%);
+}
+
+.translation {
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  text-align: center;
+  margin: 22px 0 0;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 720px) {
+  .frame {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 12px;
+  }
+  .bracket {
+    display: none;
+  }
+}

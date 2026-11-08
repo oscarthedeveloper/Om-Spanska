@@ -1,0 +1,75 @@
+---
+id: X052
+title: 'Koordination på fras- och satsnivå samt asymmetrisk samordning'
+description: 'Samordningens syntax: kopulativa (y/e, ni), disjunktiva (o/u) och adversativa konnektorer (pero, mas, sino) samt asymmetrisk koordination.'
+slug: '/fordjupning/syntax/koordination-pa-fras-och-satsniva-samt-asymmetri'
+category: 'Fördjupning'
+suggestedLevels: ['B2', 'C1', 'C2']
+rigoros: true
+prerequisites: ["G01", "B01", "X043"]
+sources: ["RAE NGLE Sintaxis", "Ignacio Bosque", "Emilio Alarcos Llorach"]
+---
+
+<LessonIntro
+  situation="Fördjupad syntaktisk analys i Om-Spanskas rigorösa läge. Här kartläggs koordinerande strukturer i spansk meningsbyggnad: fonologiska konjunktionsväxlingar (y->e, o->u), den strikta oppositionen mellan pero och sino/sino que samt asymmetrisk koordination."
+  goals={[
+    "Behärska de fonologiskt betingade växlingarna y -> e och o -> u",
+    "Dra en knivskarp syntaktisk gräns mellan restriktiv motsats (pero) och exkluderande motsats (sino / sino que)",
+    "Analysera distributiva konjunktionspar (ya... ya, bien... bien, sea... sea)",
+    "Förstå asymmetrisk samordning och villkorad koordination (Haz eso y verás)"
+  ]}
+  prerequisites={[
+    { href: "/docs/satser/samordning", label: "B01: Samordning" },
+    { href: "/docs/syntax/introduktion", label: "Y01: Spansk ordföljd" }
+  ]}
+/>
+
+## 1. De tre koordinerande huvudtyperna
+
+Koordination sammanbinder två eller flera syntaktiskt likvärdiga element utan att skapa ett underordningsförhållande:
+
+```
+                            KOORDINATIONSTYPER
+       ┌───────────────────────────────┼───────────────────────────────┐
+1. KOPULATIVA                    2. DISJUNKTIVA                  3. ADVERSATIVA
+   y / e (och)                      o / u (eller)                   pero / mas (men)
+   ni... ni (varken... eller)       o bien... o bien                sino / sino que (utan)
+```
+
+### Fonologiska växlingar:
+- **y ──> e:** Framför ord som börjar på ljudet /i/ (skrivet *i-* eller *hi-*):
+  - *padre **e** hijo*, *español **e** inglés*.
+  - *Undantag:* Framför diftongen /ie/ bibehålls *y*: *agua **y** hielo*, *cobre **y** hierro*.
+- **o ──> u:** Framför ord som börjar på ljudet /o/ (skrivet *o-* eller *ho-*):
+  - *uno **u** otro*, *siete **u** ocho*, *mujer **u** hombre*.
+
+---
+
+## 2. Den avgörande skillnaden: *Pero* kontra *Sino / Sino que*
+
+- **Pero (Begränsande motpol):** Den första satsen förnekas inte, utan förses med en reservation:
+  - *Es inteligente, **pero** vago.* (Han är smart, men lat).
+- **Sino (Uteslutande korrigering):** Kräver en **föregående negation** och **ersätter** det första ledet med ett nytt:
+  - *No es médico, **sino** profesor.* (Han är inte läkare, utan lärare).
+- **Sino que:** Används när det andra ledet är en **fullständig finit sats**:
+  - *No vino en coche, **sino que** tomó el tren.*
+
+---
+
+## 3. MiniQuiz
+
+<MiniQuiz
+  questions={[
+    {
+      prompt: "Vilken konjunktion ska användas i luckan: 'No quiero que me ayudes, [...] que me escuches'?",
+      options: [
+          "sino que (eftersom det följer en negerad huvudsats och introducerar en ny finit bisats)",
+          "pero",
+          "sino",
+          "aunque"
+        ],
+      answer: 0,
+      explanation: "Efter en negerad sats där en ny finit bisats (que me escuches) ersätter det föregående påståendet krävs formen 'sino que' ('utan att du lyssnar på mig').",
+    }
+  ]}
+/>

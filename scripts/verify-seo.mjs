@@ -40,8 +40,12 @@ const validRoutes = new Set([
   '/framsteg',
   '/repetition',
   '/blog',
+  '/ovningar',
   '/verbdrillen',
+  '/tabellpusslet',
   '/glosdrillen',
+  '/konstruktionsdrillen',
+  '/meningsbygget',
   '/kontakt',
   '/tack',
 ]);

@@ -19,5 +19,5 @@
     }
   },
   "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
-  "exclude": ["node_modules", "bilder-arkiv"]
+  "exclude": ["node_modules", "bilder-arkiv", "planning"]
 }

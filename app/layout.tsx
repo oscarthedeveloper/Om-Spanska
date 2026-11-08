@@ -1,24 +1,10 @@
 import type {Metadata} from 'next';
-import {Inter, JetBrains_Mono} from 'next/font/google';
 import Script from 'next/script';
 
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import {SITE_URL} from '@/lib/site';
 import './globals.css';
-
-const inter = Inter({
-  subsets: ['latin'],
-  variable: '--font-inter',
-  display: 'swap',
-});
-
-const jetbrains = JetBrains_Mono({
-  subsets: ['latin'],
-  variable: '--font-jetbrains',
-  display: 'swap',
-  weight: ['400', '500'],
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -61,7 +47,6 @@ export default function RootLayout({children}: {children: React.ReactNode}) {
   return (
     <html
       lang="sv"
-      className={`${inter.variable} ${jetbrains.variable}`}
       data-grammar-mode="lattsam"
       suppressHydrationWarning>
       <head>

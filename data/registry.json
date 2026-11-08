@@ -1,0 +1,4900 @@
+{
+  "version": "1.0",
+  "date": "2026-11-07",
+  "languageOfInstruction": "sv",
+  "targetLanguage": "es",
+  "status": "ready",
+  "categories": [
+    {
+      "id": "G",
+      "title": "Grunder och uttal",
+      "lessons": 8
+    },
+    {
+      "id": "S",
+      "title": "Substantiv och artiklar",
+      "lessons": 8
+    },
+    {
+      "id": "A",
+      "title": "Adjektiv",
+      "lessons": 7
+    },
+    {
+      "id": "N",
+      "title": "Räkneord",
+      "lessons": 3
+    },
+    {
+      "id": "R",
+      "title": "Pronomen",
+      "lessons": 11
+    },
+    {
+      "id": "V",
+      "title": "Verbens system och modus",
+      "lessons": 14
+    },
+    {
+      "id": "M",
+      "title": "Modalitet, konjunktiv och passiv",
+      "lessons": 9
+    },
+    {
+      "id": "T",
+      "title": "Tempus",
+      "lessons": 13
+    },
+    {
+      "id": "D",
+      "title": "Adverb",
+      "lessons": 5
+    },
+    {
+      "id": "P",
+      "title": "Prepositioner",
+      "lessons": 7
+    },
+    {
+      "id": "B",
+      "title": "Satser och sambandsord",
+      "lessons": 8
+    },
+    {
+      "id": "Y",
+      "title": "Syntax och ordföljd",
+      "lessons": 7
+    },
+    {
+      "id": "E",
+      "title": "Mer grammatik och fördjupning",
+      "lessons": 20
+    },
+    {
+      "id": "X",
+      "title": "Fördjupning & lingvistisk analys",
+      "lessons": 85
+    }
+  ],
+  "counts": {
+    "docs": 53,
+    "mer": 9,
+    "total": 62,
+    "learningPathSteps": 24,
+    "totalLessons": 62,
+    "writtenLessons": 62,
+    "missingLessons": 0
+  },
+  "lessons": [
+    {
+      "id": "G01",
+      "section": "docs",
+      "slug": "/grunder/alfabet",
+      "href": "/docs/grunder/alfabet",
+      "title": "Det spanska alfabetet",
+      "suggestedLevel": "A1",
+      "prerequisites": [],
+      "requiredCoverage": "Det spanska alfabetet bokstav för bokstav, med ljudvärde och uttalsexempel för varje tecken – inklusive ñ, ll och rr.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": 1,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "G02",
+      "section": "docs",
+      "slug": "/grunder/uttal",
+      "href": "/docs/grunder/uttal",
+      "title": "Uttal",
+      "suggestedLevel": "A1",
+      "prerequisites": [
+        "G01"
+      ],
+      "requiredCoverage": "Genomgång av spanskt uttal för svensktalande: vokaler, konsonanter, betoning och de ljud som saknar motsvarighet i svenskan.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": 2,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "G03",
+      "section": "docs",
+      "slug": "/grunder/ordforandringar",
+      "href": "/docs/grunder/ordforandringar",
+      "title": "Ordförändringar",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "G02"
+      ],
+      "requiredCoverage": "Hur spanska ord ändrar form: stavningsändringar, accenttecken och de mönster som återkommer i böjningen.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "G04",
+      "section": "docs",
+      "slug": "/grunder/betoning-och-accenter",
+      "href": "/docs/grunder/betoning-och-accenter",
+      "title": "Betoning och accenttecken",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "G03"
+      ],
+      "requiredCoverage": "Hitta den betonade stavelsen, förstå accenttecknen, skilj mellan tu/tú, si/sí och sé/se, och lär dig reglerna för -mente och versaler.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": 16,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "G05",
+      "section": "docs",
+      "slug": "/grunder/skrivregler",
+      "href": "/docs/grunder/skrivregler",
+      "title": "Skrivregler",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "G04"
+      ],
+      "requiredCoverage": "Spanska skrivregler: stor och liten bokstav (mayúsculas), hur datum, klockslag och temperatur skrivs och uttalas, samt spanska skiljetecken.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "S01",
+      "section": "docs",
+      "slug": "/substantiv/genus",
+      "href": "/docs/substantiv/genus",
+      "title": "Substantivens genus",
+      "suggestedLevel": "A1",
+      "prerequisites": [],
+      "requiredCoverage": "Maskulinum och femininum i spanskan: grundregler (-o/-a), konsonantändelser, personbeteckningar, sammansatta ord och ord som byter betydelse med genus.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": 3,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "S02",
+      "section": "docs",
+      "slug": "/substantiv/artiklar",
+      "href": "/docs/substantiv/artiklar",
+      "title": "Artiklar",
+      "suggestedLevel": "A1",
+      "prerequisites": [
+        "S01"
+      ],
+      "requiredCoverage": "Bestämd och obestämd artikel på spanska (el, la, los, las, un, una, unos, unas), neutrala lo och alla regler för när artikeln ska användas eller utelämnas.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": 4,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "S03",
+      "section": "docs",
+      "slug": "/substantiv/plural",
+      "href": "/docs/substantiv/plural",
+      "title": "Substantivens plural",
+      "suggestedLevel": "A1",
+      "prerequisites": [
+        "S02"
+      ],
+      "requiredCoverage": "Hur spanska substantiv bildar plural: ändelserna -s och -es, betonade vokaler, accentändringar, ord som bara finns i plural eller singular samt släktskapsord.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": 5,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "S04",
+      "section": "docs",
+      "slug": "/substantiv/genitiv",
+      "href": "/docs/substantiv/genitiv",
+      "title": "Genitiv och de-konstruktion",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "S03"
+      ],
+      "requiredCoverage": "Uttryck för ägande och relationer med prepositionen de: genitivmotsvarigheter, sammansatta ord, mått och mängd samt geografiska ord.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "A01",
+      "section": "docs",
+      "slug": "/adjektiv/kongruens",
+      "href": "/docs/adjektiv/kongruens",
+      "title": "Adjektivens böjning och kongruens",
+      "suggestedLevel": "A1",
+      "prerequisites": [],
+      "requiredCoverage": "Fullständig genomgång av spanska adjektiv: böjningsmönster, femininum, plural, färgadjektiv, flera huvudord, prepositionsbruk och placering med betydelseskillnader.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": 6,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "A02",
+      "section": "docs",
+      "slug": "/adjektiv/komparation",
+      "href": "/docs/adjektiv/komparation",
+      "title": "Adjektivens komparation",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "A01"
+      ],
+      "requiredCoverage": "Hur spanska adjektiv kompareras: más, menos, oregelbundna former (mejor, peor, mayor, menor), jämförelseord (que, de, de lo que) och superlativregler.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "A03",
+      "section": "docs",
+      "slug": "/adjektiv/isimo",
+      "href": "/docs/adjektiv/isimo",
+      "title": "Ísimo",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "A02"
+      ],
+      "requiredCoverage": "Absolut superlativ med -ísimo: hur ändelsen bildas, vilka stavningsändringar den utlöser och när den används.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "N01",
+      "section": "docs",
+      "slug": "/rakneord/grundtal",
+      "href": "/docs/rakneord/grundtal",
+      "title": "Grundtal",
+      "suggestedLevel": "A1",
+      "prerequisites": [],
+      "requiredCoverage": "Spanska grundtal från 0 till över en miljard – tal, stavning, böjning i maskulinum/femininum, apokopering (un/uno/veintiún) och skillnaden mellan cien och ciento.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "N02",
+      "section": "docs",
+      "slug": "/rakneord/ordningstal",
+      "href": "/docs/rakneord/ordningstal",
+      "title": "Ordningstal",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "N01"
+      ],
+      "requiredCoverage": "Spanska ordningstal (primero, segundo, tercero...), apokopering (primer, tercer), placering och när spanskan i stället använder grundtal.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "N03",
+      "section": "docs",
+      "slug": "/rakneord/procent-och-brak",
+      "href": "/docs/rakneord/procent-och-brak",
+      "title": "Procent, bråk och matematik",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "N02"
+      ],
+      "requiredCoverage": "Spanska matematiska uttryck: procent (por ciento), bråktal (medio, tercio, cuarto), de fyra räknesätten och prisangivelser med decimaler.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "R01",
+      "section": "docs",
+      "slug": "/pronomen/personliga",
+      "href": "/docs/pronomen/personliga",
+      "title": "Personliga pronomen",
+      "suggestedLevel": "A1",
+      "prerequisites": [],
+      "requiredCoverage": "Personliga pronomen på spanska: subjektsformer, objektsformer (ackusativ och dativ), leísmo, reflexivt se och placering.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": 7,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "R02",
+      "section": "docs",
+      "slug": "/pronomen/reflexiva",
+      "href": "/docs/pronomen/reflexiva",
+      "title": "Reflexiva pronomen",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "R01"
+      ],
+      "requiredCoverage": "Reflexiva pronomen och reflexiva verb på spanska: me, te, se, nos, os, sí och consigo – placering, reciprokt bruk och de fyra funktionerna hos se.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": 12,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "R03",
+      "section": "docs",
+      "slug": "/pronomen/objektspronomen-tillsammans",
+      "href": "/docs/pronomen/objektspronomen-tillsammans",
+      "title": "Objektspronomen tillsammans",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "R02"
+      ],
+      "requiredCoverage": "Från doy el libro a Ana till se lo doy. Förstå ordningen, le som blir se och var pronomenen ska stå.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": 19,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "R04",
+      "section": "docs",
+      "slug": "/pronomen/possessiva",
+      "href": "/docs/pronomen/possessiva",
+      "title": "Possessiva pronomen",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "R03"
+      ],
+      "requiredCoverage": "Ägande på spanska: obetonade former (mi, tu, su) och betonade former (mío, tuyo, suyo) – böjning, självständig användning, samordning och dativkonstruktioner.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "R05",
+      "section": "docs",
+      "slug": "/pronomen/demonstrativa",
+      "href": "/docs/pronomen/demonstrativa",
+      "title": "Demonstrativa pronomen",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "R04"
+      ],
+      "requiredCoverage": "Este, ese och aquel – spanskans tre avstånd i tid och rum, med böjning, neutrala former (esto, eso, aquello) och tidsuttryck.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "R06",
+      "section": "docs",
+      "slug": "/pronomen/relativa",
+      "href": "/docs/pronomen/relativa",
+      "title": "Relativa pronomen",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "R05"
+      ],
+      "requiredCoverage": "Spanskans relativa pronomen: que, quien, el que, el cual, lo que, cuyo och donde – regler vid prepositioner, syftning och emfatisk omskrivning.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "R07",
+      "section": "docs",
+      "slug": "/pronomen/frageord",
+      "href": "/docs/pronomen/frageord",
+      "title": "Frågeord och utrop",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "R06"
+      ],
+      "requiredCoverage": "Spanska frågeord och utropsord: qué, quién, cuál, cuánto, cómo, dónde, cuándo – accentregler, ordföljd, indirekta frågor och vanliga uttryck.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "R08",
+      "section": "docs",
+      "slug": "/pronomen/indefinita",
+      "href": "/docs/pronomen/indefinita",
+      "title": "Indefinita pronomen och kvantifikatorer",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "R07"
+      ],
+      "requiredCoverage": "Obestämda pronomen på spanska: alguien, nadie, algo, nada, alguno, ninguno, todo, otro, cada och ord för mängd och grad.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "V01",
+      "section": "docs",
+      "slug": "/verb/introduktion",
+      "href": "/docs/verb/introduktion",
+      "title": "Introduktion till verb",
+      "suggestedLevel": "A1",
+      "prerequisites": [],
+      "requiredCoverage": "Grunderna i det spanska verbsystemet: de tre konjugationerna -ar, -er och -ir, person, tempus och modus.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": 8,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "V02",
+      "section": "docs",
+      "slug": "/verb/verbkonstruktion",
+      "href": "/docs/verb/verbkonstruktion",
+      "title": "Verbkonstruktion och rektion",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "V01"
+      ],
+      "requiredCoverage": "Hur spanska verb konstrueras: direkt och indirekt objekt, skillnader mot svenskan, predikatsfyllnad samt verbens prepositionsstyrsel (rektion).",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "V03",
+      "section": "docs",
+      "slug": "/verb/verb-som-gustar",
+      "href": "/docs/verb/verb-som-gustar",
+      "title": "Verb som gustar",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "V02"
+      ],
+      "requiredCoverage": "Hur spanska verb med dativkonstruktion fungerar: gustar, encantar, doler, parecer, quedar, faltar och importar.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "V04",
+      "section": "docs",
+      "slug": "/verb/reflexiva-verb",
+      "href": "/docs/verb/reflexiva-verb",
+      "title": "Reflexiva verb",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "V03"
+      ],
+      "requiredCoverage": "Spanska reflexiva verb: böjning, verb som är reflexiva på spanska men inte på svenska, pronominala nyanser samt ofrivillighetskonstruktionen (accidental se).",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "V05",
+      "section": "docs",
+      "slug": "/verb/infinitiv",
+      "href": "/docs/verb/infinitiv",
+      "title": "Infinitiv",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "V04"
+      ],
+      "requiredCoverage": "Infinitiv på spanska: substantivering, ren infinitiv, prepositioner framför infinitiv (de, a, en, con, por, para) och infinitiv som bisatsersättning.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "V06",
+      "section": "docs",
+      "slug": "/verb/imperativ",
+      "href": "/docs/verb/imperativ",
+      "title": "Imperativ",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "V05"
+      ],
+      "requiredCoverage": "Uppmaningar på spanska: bekräftande och nekande imperativ i alla personer, med oregelbundna former och pronomenplacering.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "V07",
+      "section": "docs",
+      "slug": "/verb/konjunktiv",
+      "href": "/docs/verb/konjunktiv",
+      "title": "Konjunktiv",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "V06"
+      ],
+      "requiredCoverage": "Spanskans konjunktiv från grunden: presens och imperfekt konjunktiv, bildning, oregelbundna former och alla uttryck som utlöser den.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "V08",
+      "section": "docs",
+      "slug": "/verb/perifraser",
+      "href": "/docs/verb/perifraser",
+      "title": "Verbperifraser",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "V07"
+      ],
+      "requiredCoverage": "Verbkonstruktioner som ir a, tener que, acabar de, volver a, andar/venir + gerundium – vad de betyder och hur de böjs.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": 23,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "V09",
+      "section": "docs",
+      "slug": "/verb/modala-hjalpverb",
+      "href": "/docs/verb/modala-hjalpverb",
+      "title": "Modala hjälpverb",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "V08"
+      ],
+      "requiredCoverage": "Spanska modala hjälpverb: poder, saber, tener que, deber, haber que, soler, querer och haber/tener.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "V10",
+      "section": "docs",
+      "slug": "/verb/oregelbundna-verb",
+      "href": "/docs/verb/oregelbundna-verb",
+      "title": "Oregelbundna verb",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "V09"
+      ],
+      "requiredCoverage": "De oregelbundna spanska verben samlade: ser, estar, ir, tener, hacer och alla de andra, med fullständiga böjningstabeller.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": 11,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "T01",
+      "section": "docs",
+      "slug": "/verb/tempus/presens",
+      "href": "/docs/verb/tempus/presens",
+      "title": "Presens",
+      "suggestedLevel": "A1",
+      "prerequisites": [],
+      "requiredCoverage": "Presens indikativ på spanska: regelbunden böjning, diftongerande och vokalskiftande verb samt de vanligaste oregelbundna formerna.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": 9,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "T02",
+      "section": "docs",
+      "slug": "/verb/tempus/preteritum",
+      "href": "/docs/verb/tempus/preteritum",
+      "title": "Preteritum",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "T01"
+      ],
+      "requiredCoverage": "Spanskans preteritum (pretérito indefinido): bildning, oregelbundna stammar och skillnaden mot imperfekt.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": 15,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "T03",
+      "section": "docs",
+      "slug": "/verb/tempus/imperfekt",
+      "href": "/docs/verb/tempus/imperfekt",
+      "title": "Imperfekt",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "T02"
+      ],
+      "requiredCoverage": "Imperfekt på spanska: böjning, de tre oregelbundna verben och när du väljer imperfekt framför preteritum.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": 20,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "T04",
+      "section": "docs",
+      "slug": "/verb/tempus/preteritum-eller-imperfekt",
+      "href": "/docs/verb/tempus/preteritum-eller-imperfekt",
+      "title": "Preteritum eller imperfekt?",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "T03"
+      ],
+      "requiredCoverage": "Samma dåtid, olika perspektiv. Välj mellan händelser, bakgrund och vanor med exempel du kan ändra själv.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": 21,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "T05",
+      "section": "docs",
+      "slug": "/verb/tempus/perfekt",
+      "href": "/docs/verb/tempus/perfekt",
+      "title": "Perfekt",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "T04"
+      ],
+      "requiredCoverage": "Perfekt på spanska med haber och particip – bildning, oregelbundna particip och skillnaden mot svenskans perfekt.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": 14,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "T06",
+      "section": "docs",
+      "slug": "/verb/tempus/pluskvamperfekt",
+      "href": "/docs/verb/tempus/pluskvamperfekt",
+      "title": "Pluskvamperfekt",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "T05"
+      ],
+      "requiredCoverage": "Berätta vad som redan hade hänt: había comido, habíamos salido. Bildning, tidsordning och vanliga fallgropar.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": 22,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "T07",
+      "section": "docs",
+      "slug": "/verb/tempus/futurum",
+      "href": "/docs/verb/tempus/futurum",
+      "title": "Futurum",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "T06"
+      ],
+      "requiredCoverage": "Framtid på spanska med ir a + infinitiv: hur konstruktionen bildas och när den används i stället för det enkla futurum.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": 24,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "T08",
+      "section": "docs",
+      "slug": "/verb/tempus/futurum-ii",
+      "href": "/docs/verb/tempus/futurum-ii",
+      "title": "Futurum II",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "T07"
+      ],
+      "requiredCoverage": "Det enkla futurum (futuro simple): ändelserna som är lika för alla tre konjugationerna, de oregelbundna stammarna och gissningsfuturum.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "T09",
+      "section": "docs",
+      "slug": "/verb/tempus/konditionalis",
+      "href": "/docs/verb/tempus/konditionalis",
+      "title": "Konditionalis",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "T08"
+      ],
+      "requiredCoverage": "Konditionalis på spanska: bildning, oregelbundna stammar och användning i villkorssatser och artiga uttryck.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "T10",
+      "section": "docs",
+      "slug": "/verb/tempus/gerundium",
+      "href": "/docs/verb/tempus/gerundium",
+      "title": "Gerundium",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "T09"
+      ],
+      "requiredCoverage": "Gerundium på spanska: bildning (-ando/-iendo), presens progressiv med estar, tidsuttryck med llevar, adverbial användning och kontrast mot svenskt presensparticip.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "D01",
+      "section": "docs",
+      "slug": "/adverb/anvandning",
+      "href": "/docs/adverb/anvandning",
+      "title": "Adverb och deras användning",
+      "suggestedLevel": "A2",
+      "prerequisites": [],
+      "requiredCoverage": "Allt om spanska adverb: bildning med -mente, bien och mal, komparation av adverb, gradadverb och uttryck som cada vez.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "D02",
+      "section": "docs",
+      "slug": "/adverb/muy-mucho",
+      "href": "/docs/adverb/muy-mucho",
+      "title": "Muy och mucho",
+      "suggestedLevel": "A1",
+      "prerequisites": [
+        "D01"
+      ],
+      "requiredCoverage": "Skillnaden mellan muy och mucho på spanska – när du använder vilket, med tydliga exempel och minnesregel.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "D03",
+      "section": "docs",
+      "slug": "/adverb/tan-tanto",
+      "href": "/docs/adverb/tan-tanto",
+      "title": "Tan och tanto",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "D02"
+      ],
+      "requiredCoverage": "Tan eller tanto? Så fungerar spanskans två sätt att uttrycka så och så mycket, med jämförelser och exempel.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "D04",
+      "section": "docs",
+      "slug": "/adverb/aqui-alli-ahi",
+      "href": "/docs/adverb/aqui-alli-ahi",
+      "title": "Aquí, allí och ahí",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "D03"
+      ],
+      "requiredCoverage": "Spanskans tre platsadverb aquí, ahí och allí – avstånden de uttrycker och hur de hänger ihop med demonstrativa pronomen.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "D05",
+      "section": "docs",
+      "slug": "/adverb/tidsadverb",
+      "href": "/docs/adverb/tidsadverb",
+      "title": "Tidsadverb",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "D04"
+      ],
+      "requiredCoverage": "Spanska tidsadverb och deras svenska motsvarigheter: först, nyss, inte längre, ännu, redan samt vanliga uttryck som ya no och acabar de.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "P01",
+      "section": "docs",
+      "slug": "/prepositioner/introduktion",
+      "href": "/docs/prepositioner/introduktion",
+      "title": "Prepositioner",
+      "suggestedLevel": "A2",
+      "prerequisites": [],
+      "requiredCoverage": "Prepositioner på spanska: rum, tid, klockslag, abstrakta uttryck, dubbla prepositioner och systematisk genomgång av a, de och en.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": 17,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "P02",
+      "section": "docs",
+      "slug": "/prepositioner/personligt-a",
+      "href": "/docs/prepositioner/personligt-a",
+      "title": "Personligt a",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "P01"
+      ],
+      "requiredCoverage": "Veo a Ana men veo la casa. Förstå personligt a framför direkta objekt och undvik att blanda ihop det med indirekta objekt.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": 18,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "Y01",
+      "section": "docs",
+      "slug": "/syntax/introduktion",
+      "href": "/docs/syntax/introduktion",
+      "title": "Introduktion till syntax",
+      "suggestedLevel": "A1",
+      "prerequisites": [],
+      "requiredCoverage": "Ordföljd och satsbyggnad i spanskan: SVO, omvänd ordföljd, inledande adverbial, adverbialets placering och skillnader mot svenskan.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": 10,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "Y02",
+      "section": "docs",
+      "slug": "/syntax/ordfoljd-i-fragor",
+      "href": "/docs/syntax/ordfoljd-i-fragor",
+      "title": "Ordföljd i frågor",
+      "suggestedLevel": "A1",
+      "prerequisites": [
+        "Y01"
+      ],
+      "requiredCoverage": "Så bildar du frågor på spanska: omvänd ordföljd, frågeord, frågetecknen och intonationsmönster.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": 13,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "Y03",
+      "section": "docs",
+      "slug": "/syntax/que",
+      "href": "/docs/syntax/que",
+      "title": "Que",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "Y02"
+      ],
+      "requiredCoverage": "Que som relativpronomen och konjunktion på spanska, skillnaden mot qué med accent samt rak och omvänd bisatsordföljd.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "E01",
+      "section": "mer",
+      "slug": "/ser-och-estar",
+      "href": "/mer/ser-och-estar",
+      "title": "Ser och estar",
+      "suggestedLevel": "A2",
+      "prerequisites": [],
+      "requiredCoverage": "Spanskan har två verb för att vara. Så väljer du rätt mellan ser och estar, med de adjektiv som byter betydelse beroende på vilket du använder.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "E02",
+      "section": "mer",
+      "slug": "/por-och-para",
+      "href": "/mer/por-och-para",
+      "title": "Por och para",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "E01"
+      ],
+      "requiredCoverage": "Båda betyder ofta för på svenska. Så skiljer du på por och para – orsak mot mål, väg mot destination, med exempel och fasta uttryck.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "E03",
+      "section": "mer",
+      "slug": "/si-satser",
+      "href": "/mer/si-satser",
+      "title": "Si-satser",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "E02"
+      ],
+      "requiredCoverage": "Villkorssatser på spanska: de tre typerna, vilket tempus som hör till vilken, och regeln om vad som aldrig får stå efter si.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "E04",
+      "section": "mer",
+      "slug": "/negation",
+      "href": "/mer/negation",
+      "title": "Negation",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "E03"
+      ],
+      "requiredCoverage": "Så nekar man på spanska: no framför verbet, den obligatoriska dubbelnegationen och de negativa orden nada, nadie, nunca och tampoco.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "E05",
+      "section": "mer",
+      "slug": "/apokopering",
+      "href": "/mer/apokopering",
+      "title": "Apokopering",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "E04"
+      ],
+      "requiredCoverage": "Vissa spanska ord tappar sin sista stavelse framför ett substantiv: bueno blir buen, grande blir gran och ciento blir cien.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "E06",
+      "section": "mer",
+      "slug": "/opersonligt-se",
+      "href": "/mer/opersonligt-se",
+      "title": "Opersonligt se",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "E05"
+      ],
+      "requiredCoverage": "Se habla español betyder man talar spanska. Så fungerar spanskans opersonliga se, passiv med se, och de andra sätten att säga man.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "E07",
+      "section": "mer",
+      "slug": "/ordbildning",
+      "href": "/mer/ordbildning",
+      "title": "Ordbildning på spanska",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "E06"
+      ],
+      "requiredCoverage": "Hur spanska ord bildas: sammansättningar, prefix, suffix för substantiv, verb och adjektiv samt diminutiv- och augmentativändelser.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "E08",
+      "section": "mer",
+      "slug": "/spanskamerikansk-spanska",
+      "href": "/mer/spanskamerikansk-spanska",
+      "title": "Språket i Spanskamerika",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "E07"
+      ],
+      "requiredCoverage": "Spanskan i Latinamerika: uttal (seseo, yeísmo, aspiration), ordförråd, amerikanismer, voseo, ustedes och grammatiska särdrag.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "E09",
+      "section": "mer",
+      "slug": "/grammatiska-termer",
+      "href": "/mer/grammatiska-termer",
+      "title": "Grammatiska termer och ordlista",
+      "suggestedLevel": "A1",
+      "prerequisites": [
+        "E08"
+      ],
+      "requiredCoverage": "Alfabetisk uppslagsbok och svensk–spansk ordlista över alla grammatiska termer med enkla förklaringar, spanska motsvarigheter och exempel.",
+      "status": "ready",
+      "sources": [
+        "RAE – Nueva gramática de la lengua española",
+        "Diccionario panhispánico de dudas"
+      ],
+      "languageReview": "passed",
+      "learningPathStep": null,
+      "minimumExamples": 8,
+      "minimumQuizItems": 3
+    },
+    {
+      "id": "G06",
+      "section": "docs",
+      "slug": "/grunder/vokaler-diftonger-och-hiatus",
+      "href": "/docs/grunder/vokaler-diftonger-och-hiatus",
+      "title": "Vokaler, diftonger och hiatus",
+      "suggestedLevel": "A1",
+      "prerequisites": [
+        "G01",
+        "G02"
+      ],
+      "requiredCoverage": "Spanskans rena vokaler (a, e, i, o, u), diftonger, triftonger, stigande/fallande diftonger och när accent löser upp en diftong till hiatus.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 50,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Grunder & uttal/Vokaler, diftonger och hiatus.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "G07",
+      "section": "docs",
+      "slug": "/grunder/konsonanter-och-assimilation",
+      "href": "/docs/grunder/konsonanter-och-assimilation",
+      "title": "Konsonanter och assimilation",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "G02"
+      ],
+      "requiredCoverage": "Artikulationsställen, oklusiver mot frikativer, nasalassimilation före labialer och velarer samt s-ljudets anpassning före tonande konsonanter.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 51,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Grunder & uttal/Konsonanter och assimilation.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "G08",
+      "section": "docs",
+      "slug": "/grunder/satsmelodi-och-rytm",
+      "href": "/docs/grunder/satsmelodi-och-rytm",
+      "title": "Satsmelodi och talrytm",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "G04"
+      ],
+      "requiredCoverage": "Fallande tonkurva vid påståenden och wh-frågor; stigande ton vid ja/nej-frågor; stavelsebaserad rytm kontra svenskans betoningsbaserade rytm.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 52,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Grunder & uttal/Satsmelodi och rytm.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "S05",
+      "section": "docs",
+      "slug": "/substantiv/nollartikel",
+      "href": "/docs/substantiv/nollartikel",
+      "title": "Nollartikel och artikelbortfall",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "S02"
+      ],
+      "requiredCoverage": "När bestämd och obestämd artikel utelämnas: yrken efter ser, obestämda oräkneliga mängder, fasta prepositionsfraser och rubrikspråk.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 53,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Substantiv/Nollartikel och artikelbortfall.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "S06",
+      "section": "docs",
+      "slug": "/substantiv/neutrala-lo",
+      "href": "/docs/substantiv/neutrala-lo",
+      "title": "Det neutrala artikelsystemet: lo",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "S02",
+        "A01"
+      ],
+      "requiredCoverage": "Lo + adjektiv (lo bueno), lo + adverb (lo antes posible), lo que (det som), samt graduellt lo (no sabes lo difícil que es).",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 54,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Substantiv/Det neutrala artikelsystemet lo.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "S07",
+      "section": "docs",
+      "slug": "/substantiv/kollektivsubstantiv-och-partitiver",
+      "href": "/docs/substantiv/kollektivsubstantiv-och-partitiver",
+      "title": "Kollektivsubstantiv och partitiva uttryck",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "S01",
+        "S03"
+      ],
+      "requiredCoverage": "Kollektiva ord som gente, familia, equipo, grupo, mayoría; regler för verbböjning i singular kontra semantisk plural.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 55,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Substantiv/Kollektivsubstantiv och partitiva uttryck.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "S08",
+      "section": "docs",
+      "slug": "/substantiv/sammansattningar-och-apposition",
+      "href": "/docs/substantiv/sammansattningar-och-apposition",
+      "title": "Sammansatta substantiv och apposition",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "S01",
+        "S03"
+      ],
+      "requiredCoverage": "Sammansättningar som rascacielos, paraguas; flerordsappositioner som hombre rana, coche bomba; regler för genus och pluralbildning.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 56,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Substantiv/Sammansatta substantiv och apposition.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "A04",
+      "section": "docs",
+      "slug": "/adjektiv/placering",
+      "href": "/docs/adjektiv/placering",
+      "title": "Adjektivets placering: före eller efter substantivet",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "A01"
+      ],
+      "requiredCoverage": "Restriktiv (efterställd, särskiljande) kontra icke-restriktiv / förklarande (förställd, poetisk) adjektivplacering i modern spanska.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 57,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Adjektiv/Adjektivets placering.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "A05",
+      "section": "docs",
+      "slug": "/adjektiv/dubbel-betydelse",
+      "href": "/docs/adjektiv/dubbel-betydelse",
+      "title": "Adjektiv med dubbel betydelse med ser och estar",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "A01",
+        "A04"
+      ],
+      "requiredCoverage": "Betydelseskillnader vid ser kontra estar: ser/estar listo, bueno, malo, rico, verde, aburrido.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 58,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Adjektiv/Adjektiv med dubbel betydelse.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "A06",
+      "section": "docs",
+      "slug": "/adjektiv/substantivering",
+      "href": "/docs/adjektiv/substantivering",
+      "title": "Substantiverade adjektiv och nominal ellips",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "A01",
+        "S02"
+      ],
+      "requiredCoverage": "Hur adjektiv blir substantiv med bestämd artikel: el rojo, la pequeña, los jóvenes, samt nominal ellips utan stödord.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 59,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Adjektiv/Substantiverade adjektiv och nominal ellips.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "A07",
+      "section": "docs",
+      "slug": "/adjektiv/rektion",
+      "href": "/docs/adjektiv/rektion",
+      "title": "Adjektivens prepositionsrektion",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "A01",
+        "P01"
+      ],
+      "requiredCoverage": "Adjektiv som styr fasta prepositioner: contento de/con, dispuesto a, capaz de, propenso a, culpable de, apasionado por.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 60,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Adjektiv/Adjektivens prepositionsrektion.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "R09",
+      "section": "docs",
+      "slug": "/pronomen/subjektspronomen-och-tilltal",
+      "href": "/docs/pronomen/subjektspronomen-och-tilltal",
+      "title": "Subjektspronomen, pro-drop och tilltal",
+      "suggestedLevel": "A1",
+      "prerequisites": [
+        "R01"
+      ],
+      "requiredCoverage": "När subjekt utelämnas (pro-drop), när subjekt sätts ut för kontrast/emfas; tilltalssystemet tú, usted, vosotros, ustedes och vos.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 61,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Pronomen/Subjektspronomen och tilltal.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "R10",
+      "section": "docs",
+      "slug": "/pronomen/kvantifierare",
+      "href": "/docs/pronomen/kvantifierare",
+      "title": "Kvantifierande pronomen och artikelord",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "R06"
+      ],
+      "requiredCoverage": "Todo, cada, cada uno, ambos, sendos, cualquiera, demasiado, bastante; kongruens och syntaktisk distribution.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 62,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Pronomen/Kvantifierande pronomen och artikelord.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "R11",
+      "section": "docs",
+      "slug": "/pronomen/neutrala-demonstrativer",
+      "href": "/docs/pronomen/neutrala-demonstrativer",
+      "title": "Det neutrala pronomenet ello och demonstrativer (esto, eso, aquello)",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "R05"
+      ],
+      "requiredCoverage": "Referens till hela satser och abstrakta sakförhållanden med esto, eso, aquello och prepositionsstyrt ello (por ello, a ello).",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 63,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Pronomen/Det neutrala pronomenet ello och demonstrativer.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "V11",
+      "section": "docs",
+      "slug": "/verb/participio",
+      "href": "/docs/verb/participio",
+      "title": "Perfekt particip (participio): bildning och dubbla former",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "V01",
+        "T05"
+      ],
+      "requiredCoverage": "Regelbunden bildning på -ado/-ido; oregelbundna particip (abierto, dicho, escrito, hecho, puesto, visto, vuelto); dubbla former (impreso/imprimido).",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 64,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Verb/Perfekt particip.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "V12",
+      "section": "docs",
+      "slug": "/verb/forandringsverb",
+      "href": "/docs/verb/forandringsverb",
+      "title": "Förändringsverb: att bli på spanska",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "E01",
+        "V08"
+      ],
+      "requiredCoverage": "Hur spanskan uttrycker svenskans 'bli': ponerse (tillfälligt), hacerse (aktiv insats), volverse (djup/ofrivillig), quedarse (resultat), convertirse en.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 65,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Verb/Kopulaverb och forandringsverb.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "V13",
+      "section": "docs",
+      "slug": "/verb/betydelseskiftande-reflexiver",
+      "href": "/docs/verb/betydelseskiftande-reflexiver",
+      "title": "Betydelseskiftande reflexiva verb",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "V08"
+      ],
+      "requiredCoverage": "Verb som ändrar betydelse i pronominell form: ir/irse, dormir/dormirse, acordar/acordarse, llevar/llevarse, poner/ponerse, despedir/despedirse.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 66,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Verb/Betydelseskiftande reflexiva verb.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "V14",
+      "section": "docs",
+      "slug": "/verb/rektion",
+      "href": "/docs/verb/rektion",
+      "title": "Verbrektion: verb med fasta prepositioner (a, de, en, con, por)",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "V10",
+        "P01"
+      ],
+      "requiredCoverage": "Verb som kräver fast preposition: pensar en, soñar con, acordarse de, aprender a, negarse a, depender de, empeñarse en.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 67,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Verb/Verbrektion med fasta prepositioner.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "T11",
+      "section": "docs",
+      "slug": "/verb/tempus/preterito-anterior",
+      "href": "/docs/verb/tempus/preterito-anterior",
+      "title": "Pretérito anterior och litterära dåtidsformer",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "T02",
+        "T06"
+      ],
+      "requiredCoverage": "Hube hablado, apenas hubo salido; tidsbisatser i historisk och skönlitterär narrativ; skillnaden mot pluskvamperfekt (había hablado).",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 68,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Verb/Tempus/Preterito anterior och litterara tempus.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "T12",
+      "section": "docs",
+      "slug": "/verb/tempus/tempusfoljd",
+      "href": "/docs/verb/tempus/tempusfoljd",
+      "title": "Tempusföljd i bisatser (concordancia de tiempos)",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "T01",
+        "V04"
+      ],
+      "requiredCoverage": "Harmonireglerna mellan huvudsatsens och bisatsens tempus i indikativ och konjunktiv; direkta vs. förskjutna tidslinjer.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 69,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Verb/Tempus/Tempusfoljd i bisatser.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "T13",
+      "section": "docs",
+      "slug": "/verb/tempus/indirekt-tal",
+      "href": "/docs/verb/tempus/indirekt-tal",
+      "title": "Indirekt tal och anföring (estilo indirecto)",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "T01",
+        "T02"
+      ],
+      "requiredCoverage": "Tidsförskjutning (backshift), pronominella skiften och rums-/tidsdeiktiska justeringar (hoy -> aquel día, aquí -> allí) vid referat.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 70,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Verb/Tempus/Indirekt tal och anforing.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "M01",
+      "section": "docs",
+      "slug": "/modus/indikativ-kontra-konjunktiv",
+      "href": "/docs/modus/indikativ-kontra-konjunktiv",
+      "title": "Indikativ kontra konjunktiv: grundprinciper",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "V04"
+      ],
+      "requiredCoverage": "Skillnaden mellan faktisk verklighet (indikativ) och subjektiv attityd, vilja, osäkerhet, värdering och hypotetisk framtid (konjunktiv).",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 71,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Modus/Indikativ kontra konjunktiv.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "M02",
+      "section": "docs",
+      "slug": "/modus/presens-konjunktiv",
+      "href": "/docs/modus/presens-konjunktiv",
+      "title": "Presens konjunktiv: böjningsmönster och oregelbundenheter",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "V04"
+      ],
+      "requiredCoverage": "Korsade vokaländelser (-ar -> -e, -er/-ir -> -a); stammen från yo-formen i presens; de sex helt oregelbundna verben (sea, haya, vaya, sepa, dé, esté).",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 72,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Modus/Presens konjunktiv i detalj.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "M03",
+      "section": "docs",
+      "slug": "/modus/imperfekt-konjunktiv",
+      "href": "/docs/modus/imperfekt-konjunktiv",
+      "title": "Imperfekt konjunktiv (-ra och -se)",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "V05",
+        "T02"
+      ],
+      "requiredCoverage": "Härledning ur 3:e person plural i preteritum (hablaron -> hablara/hablase); fullständigt böjningsmönster och stilistiska skillnader.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 73,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Modus/Imperfekt konjunktiv ra och se.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "M04",
+      "section": "docs",
+      "slug": "/modus/sammansatt-konjunktiv",
+      "href": "/docs/modus/sammansatt-konjunktiv",
+      "title": "Perfekt och pluskvamperfekt konjunktiv",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "M02",
+        "M03"
+      ],
+      "requiredCoverage": "Haya hablado (avslutad händelse med koppling till nuet) och hubiera/hubiese hablado (hypotetisk dåtid och irreala villkor).",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 74,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Modus/Perfekt och pluskvamperfekt konjunktiv.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "M05",
+      "section": "docs",
+      "slug": "/modus/substantiviska-bisatser",
+      "href": "/docs/modus/substantiviska-bisatser",
+      "title": "Konjunktiv i substantiviska bisatser (vilja, känsla, tvivel)",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "M01",
+        "M02"
+      ],
+      "requiredCoverage": "WEIRDO-kriterierna: viljeyttring (querer), känsla (alegrarse), opersonliga värderingar (es importante), tvivel/förnekelse (dudar, no creer).",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 75,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Modus/Konjunktiv i substantiviska bisatser.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "M06",
+      "section": "docs",
+      "slug": "/modus/relativsatser-och-adverbial",
+      "href": "/docs/modus/relativsatser-och-adverbial",
+      "title": "Konjunktiv i relativsatser och adverbiala bisatser",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "M01",
+        "R08"
+      ],
+      "requiredCoverage": "Icke-identifierade korrelat i relativsatser (busco un hotel que tenga piscina); avsikt (para que), villkor (con tal de que) och framtid (cuando llegue).",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 76,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Modus/Konjunktiv i relativsatser och adverbial.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "M07",
+      "section": "docs",
+      "slug": "/modus/passiv-med-ser-och-estar",
+      "href": "/docs/modus/passiv-med-ser-och-estar",
+      "title": "Händelsepassiv med ser och tillståndspassiv med estar",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "E01",
+        "V11"
+      ],
+      "requiredCoverage": "Ser + participio (pågående process/handling med agent por) kontra estar + participio (uppnått tillstånd och resultat).",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 77,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Modus/Handelsepassiv och tillstandspassiv.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "M08",
+      "section": "docs",
+      "slug": "/modus/passiv-reflexiv",
+      "href": "/docs/modus/passiv-reflexiv",
+      "title": "Passiv reflexiv (se venden casas) kontra opersonligt se",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "E07"
+      ],
+      "requiredCoverage": "Kongruerande passiv reflexiv med icke-mänskligt subjekt (se venden pisos) kontra opersonligt se i 3:e sg. med personligt a (se busca a los culpables).",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 78,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Modus/Passiv reflexiv kontra opersonligt se.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "M09",
+      "section": "docs",
+      "slug": "/modus/oforutsedda-handelser",
+      "href": "/docs/modus/oforutsedda-handelser",
+      "title": "Medeldiates och oförutsedda händelser: se me olvidó",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "R03",
+        "V08"
+      ],
+      "requiredCoverage": "Oavsiktliga handlingar uttryckta med dativ + se: se me cayó el vaso, se nos perdieron las llaves, se le olvidó la cartera.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 79,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Modus/Medeldiates och oforutsedda handelser.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "P03",
+      "section": "docs",
+      "slug": "/prepositioner/rum-och-riktning",
+      "href": "/docs/prepositioner/rum-och-riktning",
+      "title": "Rums- och riktningsprepositioner: en, a, hacia, hasta, desde",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "P01"
+      ],
+      "requiredCoverage": "Plats (en), målriktning (a), approximativ riktning (hacia), slutgräns (hasta), startpunkt (desde) och mellanläge (entre).",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 80,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Prepositioner/Rums- och riktningsprepositioner.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "P04",
+      "section": "docs",
+      "slug": "/prepositioner/tid",
+      "href": "/docs/prepositioner/tid",
+      "title": "Tidsprepositioner: en, a, por, durante, desde hace, dentro de",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "P01"
+      ],
+      "requiredCoverage": "Klockslag (a las tres), månader/år (en mayo), tidsrymd (por la tarde), varaktighet (durante), pågående tid (desde hace) och framtid (dentro de).",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 81,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Prepositioner/Tidsprepositioner.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "P05",
+      "section": "docs",
+      "slug": "/prepositioner/de-och-con",
+      "href": "/docs/prepositioner/de-och-con",
+      "title": "De och con: ursprung, material, innehåll och medel",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "P01"
+      ],
+      "requiredCoverage": "Ursprung (soy de Madrid), material (vaso de vidrio), innehåll (taza de café), sällskap (con mis amigos) och verktyg/medel (escribir con lápiz).",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 82,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Prepositioner/De och con ursprung material och instrument.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "P06",
+      "section": "docs",
+      "slug": "/prepositioner/sammansatta-uttryck",
+      "href": "/docs/prepositioner/sammansatta-uttryck",
+      "title": "Sammansatta prepositionsuttryck (locuciones preposicionales)",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "P01"
+      ],
+      "requiredCoverage": "Flerordsuttryck: a través de, gracias a, debido a, a pesar de, en cuanto a, respecto a, alrededor de, cerca de, lejos de.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 83,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Prepositioner/Sammansatta prepositionsuttryck.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "P07",
+      "section": "docs",
+      "slug": "/prepositioner/dubbla-prepositioner",
+      "href": "/docs/prepositioner/dubbla-prepositioner",
+      "title": "Dubbla prepositioner (de entre, por entre, para con)",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "P01",
+        "P03"
+      ],
+      "requiredCoverage": "Kombinationer som de entre los árboles, por entre las rocas, para con los demás, hasta en el trabajo; semantisk precision.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 84,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Prepositioner/Dubbla prepositioner.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "Y04",
+      "section": "docs",
+      "slug": "/syntax/subjektets-placering",
+      "href": "/docs/syntax/subjektets-placering",
+      "title": "Subjektets placering och inversion (SVO, VSO, VOS)",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "Y01"
+      ],
+      "requiredCoverage": "Varför spanskt subjekt ofta placeras sist (inversion); oackusativa verb (llegó el tren); informationsstruktur och fokaliserat subjekt.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 85,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Syntax/Subjektets placering och inversion.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "Y05",
+      "section": "docs",
+      "slug": "/syntax/klitisk-fordubbling",
+      "href": "/docs/syntax/klitisk-fordubbling",
+      "title": "Klitisk fördubbling och vänsterutställning (A María le di el libro)",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "R01",
+        "Y01"
+      ],
+      "requiredCoverage": "Obligatorisk dubblering av dativobjekt (A Juan le gusta); valfri och emfatiskt tematismerad dubblering av ackusativobjekt (A este chico lo conozco).",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 86,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Syntax/Klitisk fordubbling och vansterutstallning.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "Y06",
+      "section": "docs",
+      "slug": "/syntax/utbrytningssatser",
+      "href": "/docs/syntax/utbrytningssatser",
+      "title": "Emfas och utbrytningssatser (oraciones hendidas)",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "Y01",
+        "E01"
+      ],
+      "requiredCoverage": "Fue entonces cuando lo supe; Es a ti a quien busco; Lo que más me molesta es el ruido; fokusering med hjälp av kopulaverbet ser.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 87,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Syntax/Emfas och utbrytningssatser.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "Y07",
+      "section": "docs",
+      "slug": "/syntax/impersonella-verb",
+      "href": "/docs/syntax/impersonella-verb",
+      "title": "Impersonella verbkonstruktioner (haber, hacer, bastar, sobrar)",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "Y01"
+      ],
+      "requiredCoverage": "Haber i 3:e sg. (hay, había, hubo); tidsuttryck med hacer (hace dos años); bastar con, sobrar med dativ (nos sobra tiempo).",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 88,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Syntax/Impersonella verbkonstruktioner.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "B01",
+      "section": "docs",
+      "slug": "/satser/samordning",
+      "href": "/docs/satser/samordning",
+      "title": "Samordnande konjunktioner: y/e, ni, o/u, pero, sino",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "G03",
+        "Y01"
+      ],
+      "requiredCoverage": "Kopplande (y/e), negerande (ni), disjunktiva (o/u) och adversativa (pero, sino, sino que) konjunktioner; skillnaden mellan pero och sino.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 89,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Satser/Samordnande konjunktioner.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "B02",
+      "section": "docs",
+      "slug": "/satser/tidssatser",
+      "href": "/docs/satser/tidssatser",
+      "title": "Tidssatser och temporala konnektorer",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "T01",
+        "M01"
+      ],
+      "requiredCoverage": "Cuando, mientras, en cuanto, tan pronto como, antes de que, después de que, hasta que; regler för indikativ kontra konjunktiv.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 90,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Satser/Tidssatser och temporala konnektorer.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "B03",
+      "section": "docs",
+      "slug": "/satser/orsak-och-foljd",
+      "href": "/docs/satser/orsak-och-foljd",
+      "title": "Orsaks- och följdsatser (porque, como, ya que, por tanto)",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "Y03"
+      ],
+      "requiredCoverage": "Porque (orsak i efterfältet), como (orsak i förfältet), ya que, puesto que, dado que; följduttryck: por lo tanto, así que, de modo que.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 91,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Satser/Orsaks- och foljdsatser.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "B04",
+      "section": "docs",
+      "slug": "/satser/avsikt-och-villkor",
+      "href": "/docs/satser/avsikt-och-villkor",
+      "title": "Avsikts- och villkorssatser (para que, a fin de que, a condicion de)",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "M05",
+        "E03"
+      ],
+      "requiredCoverage": "Para + infinitiv vid samma subjekt vs. para que + konjunktiv vid olika subjekt; alternativa villkor: con tal de que, siempre que, a menos que.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 92,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Satser/Avsikts- och villkorssatser.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "B05",
+      "section": "docs",
+      "slug": "/satser/medgivande",
+      "href": "/docs/satser/medgivande",
+      "title": "Medgivandesatser: aunque, a pesar de que och por más que",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "M01"
+      ],
+      "requiredCoverage": "Aunque med indikativ (faktiskt medgivande) kontra konjunktiv (hypotetiskt eller redan känt faktum); a pesar de que; por más que.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 93,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Satser/Medgivandesatser aunque och a pesar de que.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "B06",
+      "section": "docs",
+      "slug": "/satser/relativsatser",
+      "href": "/docs/satser/relativsatser",
+      "title": "Relativsatser i fullständig översikt (que, quien, el que, cuyo)",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "R08"
+      ],
+      "requiredCoverage": "Inskränkande kontra icke-inskränkande satser; relativpronomen efter korta och långa prepositioner; det genitiva cujo.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 94,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Satser/Relativsatser i fullstandig oversikt.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "B07",
+      "section": "docs",
+      "slug": "/satser/jamforelsesatser",
+      "href": "/docs/satser/jamforelsesatser",
+      "title": "Jämförelsesatser och korrelat (más... que/de, tanto... como)",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "A03",
+        "D04"
+      ],
+      "requiredCoverage": "Komparation av egenskaper och satser: más de lo que crees, menos de lo que esperaba, tan pronto como sea posible.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 95,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Satser/Jamforelsesatser och korrelat.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "B08",
+      "section": "docs",
+      "slug": "/satser/satsforkortningar",
+      "href": "/docs/satser/satsforkortningar",
+      "title": "Satsförkortningar med infinitiv, gerundium och particip",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "V09",
+        "T07",
+        "V11"
+      ],
+      "requiredCoverage": "Al llegar a casa (= cuando llegó); habiendo terminado la tarea; terminada la reunión; hur spanskan komprimerar bisatser till nominala och verbala fraser.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 96,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Satser/Satsforkortningar med infinitiv gerundium och particip.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "E10",
+      "section": "mer",
+      "slug": "/saber-och-conocer",
+      "href": "/mer/saber-och-conocer",
+      "title": "Saber och conocer: att veta, känna till och kunna",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "V02"
+      ],
+      "requiredCoverage": "Saber (fakta, information, färdigheter + infinitiv) kontra conocer (bekantskap med personer, platser, konstverk); skillnaden i preteritum (supe vs. conocí).",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 97,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/mer/Saber och conocer.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "E11",
+      "section": "mer",
+      "slug": "/pedir-och-preguntar",
+      "href": "/mer/pedir-och-preguntar",
+      "title": "Pedir och preguntar: att be om, beställa och fråga",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "V01"
+      ],
+      "requiredCoverage": "Preguntar (ställa en fråga, vilja veta något) kontra pedir (be om ett föremål, beställa mat, be om hjälp eller tjänst); pedir que + konjunktiv.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 98,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/mer/Pedir och preguntar.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "E12",
+      "section": "mer",
+      "slug": "/rorelseverb-llevar-traer-tomar",
+      "href": "/mer/rorelseverb-llevar-traer-tomar",
+      "title": "Rörelseverb: llevar, traer, tomar, coger och sacar",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "P03"
+      ],
+      "requiredCoverage": "Deiktisk riktning: llevar (bort från talaren) vs. traer (mot talaren); regionala tabun kring coger i Latinamerika och valet av tomar/agarrar.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 99,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/mer/Rorelseverb llevar traer tomar coger.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "E13",
+      "section": "mer",
+      "slug": "/deber-och-maste-uttryck",
+      "href": "/mer/deber-och-maste-uttryck",
+      "title": "Deber, deber de och måste-uttryck (tener que, hay que)",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "V06"
+      ],
+      "requiredCoverage": "Deontisk plikt: tener que + inf. och deber + inf.; opersonlig plikt: hay que + inf.; epistemiskt antagande: deber de + inf. (debe de estar enfermo).",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 100,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/mer/Deber deber de och maste-uttryck.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "E14",
+      "section": "mer",
+      "slug": "/sino-kontra-pero",
+      "href": "/mer/sino-kontra-pero",
+      "title": "Sino kontra pero och no solo... sino también",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "B01"
+      ],
+      "requiredCoverage": "Pero (men, inskränkning) kontra sino (utan, ersättande motsats efter negation); sino que (framför finit verb); korrelativet no solo... sino también.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 101,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/mer/Sino kontra pero.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "E15",
+      "section": "mer",
+      "slug": "/tampoco-och-bekraftelser",
+      "href": "/mer/tampoco-och-bekraftelser",
+      "title": "Tampoco, también, ni och siquiera: bekräftelser och uteslutningar",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "E06"
+      ],
+      "requiredCoverage": "Jakande vs. negerade tillägg: yo también vs. yo tampoco; a mí också vs. a mí tampoco; ni siquiera (inte ens) och ni... ni.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 102,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/mer/Tampoco tambien ni och siquiera.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "E16",
+      "section": "mer",
+      "slug": "/tidsuttryck-med-hace-och-desde",
+      "href": "/mer/tidsuttryck-med-hace-och-desde",
+      "title": "Tidsuttryck med hace, desde, desde hace och llevar + gerundium",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "T01",
+        "P04"
+      ],
+      "requiredCoverage": "Hace dos años (för två år sedan); desde mayo (sedan maj); desde hace dos años / llevo dos años viviendo aquí (jag har bott här i två år).",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 103,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/mer/Tidsuttryck med hace desde och llevar.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "E17",
+      "section": "mer",
+      "slug": "/affektiva-suffix",
+      "href": "/mer/affektiva-suffix",
+      "title": "Affektiva suffix: diminutiver och augmentativer (-ito, -ón, -azo)",
+      "suggestedLevel": "B1",
+      "prerequisites": [
+        "E08"
+      ],
+      "requiredCoverage": "Känslobaserade suffix i talspråk: -ito/-ita (cafecito, ahorita), -ón (comilón), -azo (golpazo, partidazo), -ucho (casucha); pragmatisk artighet och ironi.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 104,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/mer/Affektiva suffix diminutiver och augmentativer.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "E18",
+      "section": "mer",
+      "slug": "/falska-vanner-spanska",
+      "href": "/mer/falska-vanner-spanska",
+      "title": "Svenska fallgropar och falska vänner (falsos amigos)",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "G03"
+      ],
+      "requiredCoverage": "Klassiska förväxlingar: embarazada (inte generad), constipado (inte förstoppad), largo (inte lång), carta (inte karta), asistir (inte assistera), molestar (inte ofreda).",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 105,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/mer/Svenska fallgropar och falska vanner.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "E19",
+      "section": "mer",
+      "slug": "/tilltal-och-artighet",
+      "href": "/mer/tilltal-och-artighet",
+      "title": "Tilltal, artighet och pragmatik i Spanien och Latinamerika",
+      "suggestedLevel": "A2",
+      "prerequisites": [
+        "R01",
+        "E09"
+      ],
+      "requiredCoverage": "Tú vs. usted; vosotros vs. ustedes; voseo; imperativ mjukad med por favor eller konjunktiv/konditionalis; indirekta artighetsformler.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 106,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/mer/Tilltal artighet och pragmatik.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "E20",
+      "section": "mer",
+      "slug": "/nominalstil-spanska",
+      "href": "/mer/nominalstil-spanska",
+      "title": "Nominalstil kontra verbalstil i spansk sakprosa",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "E08",
+        "Y01"
+      ],
+      "requiredCoverage": "Tät nominalisering i journalistik, vetenskap och juridik (tras la aprobación de la ley...) kontra verbalstil i skönlitteratur och muntlig framställning.",
+      "status": "ready",
+      "sources": [
+        "RAE Nueva gramática de la lengua española",
+        "Instituto Cervantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 107,
+      "minimumExamples": 6,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/mer/Nominalstil kontra verbalstil i spansk sakprosa.mdx",
+      "reviewEvidence": "ngle-approved"
+    },
+    {
+      "id": "X001",
+      "section": "docs",
+      "slug": "/fordjupning/ljudochprosodi/foneminventarium-och-allofonisk-distribution",
+      "href": "/docs/fordjupning/ljudochprosodi/foneminventarium-och-allofonisk-distribution",
+      "title": "Foneminventarium, artikulation och allofonisk distribution",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "G01",
+        "G02"
+      ],
+      "requiredCoverage": "Spanskans 5 vokalfonem och 17–19 konsonantfonem; komplementär distribution av [b]/[β], [d]/[ð], [g]/[ɣ]; rhotiska konsonanter (/ɾ/ vs. /r/).",
+      "status": "ready",
+      "sources": [
+        "RAE NGLE Fonética y fonología",
+        "Tomás Navarro Navarro"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 101,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/LjudOchProsodi/foneminventarium-och-allofonisk-distribution.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X002",
+      "section": "docs",
+      "slug": "/fordjupning/ljudochprosodi/stavelsestruktur-diftongering-och-hiatus",
+      "href": "/docs/fordjupning/ljudochprosodi/stavelsestruktur-diftongering-och-hiatus",
+      "title": "Stavelsestruktur, diftongering, hiatus och sinéresis",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "G01",
+        "G04"
+      ],
+      "requiredCoverage": "Onset, kärna och koda; starka (a, e, o) vs. svaga (i, u) vokaler; lexikal hiatus kontra prosodisk upplösning och metrisk sinéresis.",
+      "status": "ready",
+      "sources": [
+        "RAE NGLE Fonética",
+        "Hualde The Sounds of Spanish"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 102,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/LjudOchProsodi/stavelsestruktur-diftongering-och-hiatus.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X003",
+      "section": "docs",
+      "slug": "/fordjupning/ljudochprosodi/sammanhangande-tal-sinalefa-och-koda-forsvagning",
+      "href": "/docs/fordjupning/ljudochprosodi/sammanhangande-tal-sinalefa-och-koda-forsvagning",
+      "title": "Sammanhängande tal: sinalefa, assimilation och koda-försvagning",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "G02",
+        "X001"
+      ],
+      "requiredCoverage": "Fonologiska processer över ordgränser; aspiration och elision av /s/ i koda ([ehˈpaɲa]); velarisering av nasaler (/n/ -> [ŋ]); glidvokaler i sinalefa.",
+      "status": "ready",
+      "sources": [
+        "RAE NGLE Fonética",
+        "Quilis Tratado de fonología y fonética españolas"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 103,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/LjudOchProsodi/sammanhangande-tal-sinalefa-och-koda-forsvagning.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X004",
+      "section": "docs",
+      "slug": "/fordjupning/ljudochprosodi/ordaccentens-morfofonologi-och-sekundarbetoning",
+      "href": "/docs/fordjupning/ljudochprosodi/ordaccentens-morfofonologi-och-sekundarbetoning",
+      "title": "Ordaccentens morfofonologi och sekundärbetoning",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "G04"
+      ],
+      "requiredCoverage": "Prosodisk analys av oxítonas, paroxítonas, proparoxítonas och sobreesdrújulas; rytmiska fötter och dubbelbetoning i adverb på -mente.",
+      "status": "ready",
+      "sources": [
+        "RAE Ortografía 2010",
+        "Hualde The Sounds of Spanish"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 104,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/LjudOchProsodi/ordaccentens-morfofonologi-och-sekundarbetoning.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X005",
+      "section": "docs",
+      "slug": "/fordjupning/ljudochprosodi/seseo-ceceo-distincion-och-yeismo",
+      "href": "/docs/fordjupning/ljudochprosodi/seseo-ceceo-distincion-och-yeismo",
+      "title": "Seseo, ceceo, distinción och yeísmo i fonologisk belysning",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "G01",
+        "G02"
+      ],
+      "requiredCoverage": "Historisk uppkomst under guldåldern och synkron geografi för /θ/ och /s/; lateralen /ʎ/ kontra /ʝ/, samt rioplatensiskt zheísmo/sheísmo ([ʒ]/[ʃ]).",
+      "status": "ready",
+      "sources": [
+        "Cano Aguilar El español a través de los tiempos",
+        "Penny A History of the Spanish Language"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 105,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/LjudOchProsodi/seseo-ceceo-distincion-och-yeismo.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X006",
+      "section": "docs",
+      "slug": "/fordjupning/ljudochprosodi/intonation-tonkurvor-och-informationsstruktur",
+      "href": "/docs/fordjupning/ljudochprosodi/intonation-tonkurvor-och-informationsstruktur",
+      "title": "Intonation, tonkurvor och informationsstruktur",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "G02",
+        "Y02"
+      ],
+      "requiredCoverage": "Autosegmentell-metrisk analys (Sp_ToBI) av deklarativer, absoluta ja/nej-frågor, pronominella wh-frågor och kontrastivt fokus.",
+      "status": "ready",
+      "sources": [
+        "Prieto & Roseano Transcription of Intonation of the Spanish Language",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 106,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/LjudOchProsodi/intonation-tonkurvor-och-informationsstruktur.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X007",
+      "section": "docs",
+      "slug": "/fordjupning/morfologi/morfem-allomorfi-och-produktivitet",
+      "href": "/docs/fordjupning/morfologi/morfem-allomorfi-och-produktivitet",
+      "title": "Morfem, allomorfi och produktivitet i spanskan",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "S01",
+        "V01"
+      ],
+      "requiredCoverage": "Rot, temavokal (-a-, -e-, -i-), böjningsmorfem och allomorfiska stamväxlingar; synkron analys kontra etymologi.",
+      "status": "ready",
+      "sources": [
+        "RAE NGLE Morfología",
+        "Varela Ortega Morfología léxica"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 107,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Morfologi/morfem-allomorfi-och-produktivitet.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X008",
+      "section": "docs",
+      "slug": "/fordjupning/morfologi/vokalskifte-och-diftongeringens-morfofonologi",
+      "href": "/docs/fordjupning/morfologi/vokalskifte-och-diftongeringens-morfofonologi",
+      "title": "Vokalskifte och diftongeringens morfofonologi (e→ie, o→ue, e→i)",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "V02",
+        "G04"
+      ],
+      "requiredCoverage": "Härledning ur vulgärlatinets öppna vokaler under tryck; rizotoniska vs. arrizotoniska former och spridning till nominala baser (puerta/portal).",
+      "status": "ready",
+      "sources": [
+        "RAE NGLE Morfología",
+        "Alcina & Blecua Gramática española"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 108,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Morfologi/vokalskifte-och-diftongeringens-morfofonologi.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X009",
+      "section": "docs",
+      "slug": "/fordjupning/morfologi/epentes-velara-och-starka-preteritumstammar",
+      "href": "/docs/fordjupning/morfologi/epentes-velara-och-starka-preteritumstammar",
+      "title": "Epentes, velara verbstammar och starka preteritumstammar",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "V02",
+        "T02"
+      ],
+      "requiredCoverage": "Konsonantinskott i 1:a person presens (tengo, salgo, pongo, conozco); rotbetonade starka preterita (tuve, supe, pude, puse, quise, vine, hice, dije, traje).",
+      "status": "ready",
+      "sources": [
+        "RAE NGLE Morfología",
+        "Penny A History of the Spanish Language"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 109,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Morfologi/epentes-velara-och-starka-preteritumstammar.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X010",
+      "section": "docs",
+      "slug": "/fordjupning/morfologi/genusvariation-genuskonflikt-och-ambigua-substantiv",
+      "href": "/docs/fordjupning/morfologi/genusvariation-genuskonflikt-och-ambigua-substantiv",
+      "title": "Genusvariation, genuskonflikt och sustantivos ambiguos/epicenos",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "S01"
+      ],
+      "requiredCoverage": "Taxonomi över sustantivos comunes en cuanto al género (el/la testigo), epicenos (la víctima), ambiguos (el/la mar) och semantiska par (el/la orden, el/la cometa).",
+      "status": "ready",
+      "sources": [
+        "RAE NGLE",
+        "Bosque Las categorías gramaticales"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 110,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Morfologi/genusvariation-genuskonflikt-och-ambigua-substantiv.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X011",
+      "section": "docs",
+      "slug": "/fordjupning/morfologi/pluralbildningens-gransfall-och-pluralia-tantum",
+      "href": "/docs/fordjupning/morfologi/pluralbildningens-gransfall-och-pluralia-tantum",
+      "title": "Pluralbildningens gränsfall, sammansättningar och pluralia tantum",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "S03"
+      ],
+      "requiredCoverage": "Plural på betonade vokaler (-í, -ú), invariabla ord (el/los tórax, la/las crisis), flerordssammansättningar (coches cama) och lexikala symmetrier (las gafas, los víveres).",
+      "status": "ready",
+      "sources": [
+        "RAE NGLE Morfología",
+        "DPD"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 111,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Morfologi/pluralbildningens-gransfall-och-pluralia-tantum.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X012",
+      "section": "docs",
+      "slug": "/fordjupning/morfologi/produktiva-nominala-och-adjektiviska-avledningssuffix",
+      "href": "/docs/fordjupning/morfologi/produktiva-nominala-och-adjektiviska-avledningssuffix",
+      "title": "Produktiva nominala och adjektiviska avledningssuffix",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "E08",
+        "A01"
+      ],
+      "requiredCoverage": "Deverbala nominaliseringar (-ción, -miento, -aje, -dura, -anza); deadjektiviska (-eza, -idad, -ura); adjektivsuffix (-oso, -al, -ario, -ivo, -ble, gentilicier).",
+      "status": "ready",
+      "sources": [
+        "RAE NGLE Morfología",
+        "Rainer Spanish Word Formation"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 112,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Morfologi/produktiva-nominala-och-adjektiviska-avledningssuffix.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X013",
+      "section": "docs",
+      "slug": "/fordjupning/morfologi/appreciativ-morfologi-diminutiver-och-augmentativer",
+      "href": "/docs/fordjupning/morfologi/appreciativ-morfologi-diminutiver-och-augmentativer",
+      "title": "Appreciativ morfologi: diminutiver, augmentativer och pejorativer",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "E08"
+      ],
+      "requiredCoverage": "Morfofonologi för -ito/-cito/-ecito; pragmatiska funktioner (mildring, intimitet, intensifiering); regional variation (-ico, -illo, -ín); augmentativer (-ón, -azo).",
+      "status": "ready",
+      "sources": [
+        "RAE NGLE Morfología",
+        "Company Company Morfología histórica"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 113,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Morfologi/appreciativ-morfologi-diminutiver-och-augmentativer.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X014",
+      "section": "docs",
+      "slug": "/fordjupning/morfologi/verbavledning-och-parasynetiska-verb",
+      "href": "/docs/fordjupning/morfologi/verbavledning-och-parasynetiska-verb",
+      "title": "Verbavledning och parasyntetiska verb (a-...-ar, en-...-ecer)",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "V01",
+        "E08"
+      ],
+      "requiredCoverage": "Simultan prefix- och suffixavledning (aterrizar, enloquecer, amordazar, anochecer); inkoativa verb på -ecer; iterativa verb på -ear och -otear.",
+      "status": "ready",
+      "sources": [
+        "RAE NGLE Morfología",
+        "Varela Ortega"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 114,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Morfologi/verbavledning-och-parasynetiska-verb.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X015",
+      "section": "docs",
+      "slug": "/fordjupning/morfologi/kompositionens-syntax-och-morfologi",
+      "href": "/docs/fordjupning/morfologi/kompositionens-syntax-och-morfologi",
+      "title": "Kompositionens syntax och morfologi: verb+substantiv och bindevokaler",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "S01",
+        "E08"
+      ],
+      "requiredCoverage": "Syntaktisk struktur i V+N (abrelatas, rascacielos), N+Adj (pelirrojo, manirroto med binde-i-), N+N (hombre rana) och förhållandet till genus och plural.",
+      "status": "ready",
+      "sources": [
+        "RAE NGLE Morfología",
+        "Val Álvaro La composición"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 115,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Morfologi/kompositionens-syntax-och-morfologi.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X016",
+      "section": "docs",
+      "slug": "/fordjupning/nominalfras/nominalfrasens-fullstandiga-arkitektur-dp-hypotesen",
+      "href": "/docs/fordjupning/nominalfras/nominalfrasens-fullstandiga-arkitektur-dp-hypotesen",
+      "title": "Nominalfrasens fullständiga arkitektur (DP-hypotesen i spanskan)",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "S02",
+        "A01"
+      ],
+      "requiredCoverage": "Strukturell analys av DP: Determinerarposition, kvantifierare, förställda vs. efterställda adjektivfraser, prepositionella komplement och relativsatser.",
+      "status": "ready",
+      "sources": [
+        "Bosque & Gutiérrez-Rexach Fundamentos de sintaxis formal",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 116,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Nominalfras/nominalfrasens-fullstandiga-arkitektur-dp-hypotesen.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X017",
+      "section": "docs",
+      "slug": "/fordjupning/nominalfras/det-neutrala-lo-syntaktiska-och-semantiska-funktioner",
+      "href": "/docs/fordjupning/nominalfras/det-neutrala-lo-syntaktiska-och-semantiska-funktioner",
+      "title": "Det neutrala lo: syntaktiska och semantiska funktioner",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "S02",
+        "R01"
+      ],
+      "requiredCoverage": "Lo som referentiell nominaliserare (lo importante), kvantitativt/graduellt lo (lo difíciles que son), lo de + NP/infinitiv och predikativ proform.",
+      "status": "ready",
+      "sources": [
+        "Bosque & Moreno El artículo neutro",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 117,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Nominalfras/det-neutrala-lo-syntaktiska-och-semantiska-funktioner.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X018",
+      "section": "docs",
+      "slug": "/fordjupning/nominalfras/definithet-specificitet-och-generisk-referens",
+      "href": "/docs/fordjupning/nominalfras/definithet-specificitet-och-generisk-referens",
+      "title": "Definithet, specificitet och generisk referens",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "S02",
+        "P02"
+      ],
+      "requiredCoverage": "Generiska subjekt kräver bestämd artikel; specificitetens roll för differentiell objektsmarkering (personligt a) och modus i relativsatser.",
+      "status": "ready",
+      "sources": [
+        "RAE NGLE Sintaxis",
+        "Leonetti Los determinantes"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 118,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Nominalfras/definithet-specificitet-och-generisk-referens.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X019",
+      "section": "docs",
+      "slug": "/fordjupning/nominalfras/adjektivets-position-restriktivitet-och-semantik",
+      "href": "/docs/fordjupning/nominalfras/adjektivets-position-restriktivitet-och-semantik",
+      "title": "Adjektivets position i nominalfrasen: restriktivitet och semantik",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "A01",
+        "A02"
+      ],
+      "requiredCoverage": "Intensional (förställd, icke-restriktiv) kontra extensional (efterställd, restriktiv) tolkning; relationsadjektivs placering och adjektiv som byter betydelse.",
+      "status": "ready",
+      "sources": [
+        "Demonte El adjetivo: clases y usos",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 119,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Nominalfras/adjektivets-position-restriktivitet-och-semantik.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X020",
+      "section": "docs",
+      "slug": "/fordjupning/nominalfras/substantivering-nominal-ellips-och-el-que",
+      "href": "/docs/fordjupning/nominalfras/substantivering-nominal-ellips-och-el-que",
+      "title": "Substantivering, nominal ellips och el de / el que",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "S02",
+        "R08"
+      ],
+      "requiredCoverage": "Hur spanskan undviker stödord som eng. one/ones genom ren determinerarellips (el rojo, la de mi hermano, los que vinieron); syntaktisk struktur.",
+      "status": "ready",
+      "sources": [
+        "Brucart La elipsis nominal",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 120,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Nominalfras/substantivering-nominal-ellips-och-el-que.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X021",
+      "section": "docs",
+      "slug": "/fordjupning/nominalfras/prepositionsattribut-med-de-och-deras-tolkningar",
+      "href": "/docs/fordjupning/nominalfras/prepositionsattribut-med-de-och-deras-tolkningar",
+      "title": "Prepositionsattribut med de och deras semantiska tolkningar",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "S04",
+        "P01"
+      ],
+      "requiredCoverage": "Subjektiv genitiv, objektiv genitiv, definitiv apposition (la ciudad de Madrid), partitiv och kvalitativ genitiv (un hombre de palabra).",
+      "status": "ready",
+      "sources": [
+        "RAE NGLE Sintaxis",
+        "Bosque"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 121,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Nominalfras/prepositionsattribut-med-de-och-deras-tolkningar.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X022",
+      "section": "docs",
+      "slug": "/fordjupning/nominalfras/matt-mangd-kollektiv-och-partitivfraser",
+      "href": "/docs/fordjupning/nominalfras/matt-mangd-kollektiv-och-partitivfraser",
+      "title": "Mått-, mängd-, kollektiv- och partitivfraser",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "S03",
+        "N03"
+      ],
+      "requiredCoverage": "Konstruktionen un grupo de / la mayoría de / un tercio de + plural; regler för grammatisk kontra semantisk kongruens (concordancia ad sensum).",
+      "status": "ready",
+      "sources": [
+        "RAE NGLE Sintaxis",
+        "DPD"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 122,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Nominalfras/matt-mangd-kollektiv-och-partitivfraser.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X023",
+      "section": "docs",
+      "slug": "/fordjupning/nominalfras/kvantifierarnas-syntax-todo-cada-cualquiera-sendos",
+      "href": "/docs/fordjupning/nominalfras/kvantifierarnas-syntax-todo-cada-cualquiera-sendos",
+      "title": "Kvantifierarnas syntax: todo, cada, cualquiera, ambos, sendos",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "R06",
+        "A01"
+      ],
+      "requiredCoverage": "Flytande kvantifierare (Los invitados llegaron todos), skillnaden mellan cualquier hombre och un hombre cualquiera, distributiva sendos.",
+      "status": "ready",
+      "sources": [
+        "Sánchez López Los cuantificadores",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 123,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Nominalfras/kvantifierarnas-syntax-todo-cada-cualquiera-sendos.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X024",
+      "section": "docs",
+      "slug": "/fordjupning/nominalfras/egennamn-titlar-och-geografiska-namn",
+      "href": "/docs/fordjupning/nominalfras/egennamn-titlar-och-geografiska-namn",
+      "title": "Egennamn, titlar och geografiska namn med och utan artikel",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "S02"
+      ],
+      "requiredCoverage": "El señor García vs. vokativ Señor García; länder och städer med valfri eller obligatorisk artikel (la India, el Perú); artikelbortfall efter preposition.",
+      "status": "ready",
+      "sources": [
+        "RAE NGLE Sintaxis",
+        "DPD"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 124,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Nominalfras/egennamn-titlar-och-geografiska-namn.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X025",
+      "section": "docs",
+      "slug": "/fordjupning/verbochvalens/valensteori-och-konstruktionens-argument",
+      "href": "/docs/fordjupning/verbochvalens/valensteori-och-konstruktionens-argument",
+      "title": "Valensteori och konstruktionens argument i spanskan",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "V01",
+        "V10"
+      ],
+      "requiredCoverage": "Aktanter kontra cirkumstanter; transitiva, ditransitiva och prepositionsstyrande verb (complemento de régimen preposicional / suplemento).",
+      "status": "ready",
+      "sources": [
+        "Cano Aguilar Estructuras sintácticas transitivas",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 125,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/VerbOchValens/valensteori-och-konstruktionens-argument.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X026",
+      "section": "docs",
+      "slug": "/fordjupning/verbochvalens/leismo-laismo-och-loismo-i-norm-och-bruk",
+      "href": "/docs/fordjupning/verbochvalens/leismo-laismo-och-loismo-i-norm-och-bruk",
+      "title": "Leísmo, laísmo och loísmo i RAE:s norm och panhispanskt bruk",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "R01",
+        "R02"
+      ],
+      "requiredCoverage": "Accepterat leísmo de persona masculino singular; leísmo de cortesía; normstridigt leísmo de cosa/plural, laísmo och loísmo med etymologisk bakgrund.",
+      "status": "ready",
+      "sources": [
+        "Fernández-Ordóñez Leísmo, laísmo y loísmo",
+        "RAE NGLE",
+        "DPD"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 126,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/VerbOchValens/leismo-laismo-och-loismo-i-norm-och-bruk.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X027",
+      "section": "docs",
+      "slug": "/fordjupning/verbochvalens/dativens-semantiska-roller-bortom-mottagaren",
+      "href": "/docs/fordjupning/verbochvalens/dativens-semantiska-roller-bortom-mottagaren",
+      "title": "Dativens semantiska roller bortom mottagaren",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "R01",
+        "V03"
+      ],
+      "requiredCoverage": "Dativo posesivo/simpatético (Se lavó las manos), dativo ético (No me come nada), dativo aspectual/concordado (Se bebió el café) och dativo de interés.",
+      "status": "ready",
+      "sources": [
+        "Company Company El dativo en español",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 127,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/VerbOchValens/dativens-semantiska-roller-bortom-mottagaren.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X028",
+      "section": "docs",
+      "slug": "/fordjupning/verbochvalens/de-sju-funktionerna-hos-se-enhetlig-analys",
+      "href": "/docs/fordjupning/verbochvalens/de-sju-funktionerna-hos-se-enhetlig-analys",
+      "title": "De sju funktionerna hos se: en enhetlig morfosyntaktisk analys",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "R04",
+        "E07",
+        "R03"
+      ],
+      "requiredCoverage": "1) Reflexivt, 2) Reciprokt, 3) Dativallomorf före lo (se lo), 4) Dekausativt/antikausativt, 5) Lexikalt pronominellt, 6) Passiv reflexiv, 7) Opersonligt se.",
+      "status": "ready",
+      "sources": [
+        "Mendikoetxea Construcciones con se",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 128,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/VerbOchValens/de-sju-funktionerna-hos-se-enhetlig-analys.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X029",
+      "section": "docs",
+      "slug": "/fordjupning/verbochvalens/psykologiska-verb-och-kausativitetsvaxling",
+      "href": "/docs/fordjupning/verbochvalens/psykologiska-verb-och-kausativitetsvaxling",
+      "title": "Psykologiska verb och kausativitetsväxling (verbos de afección)",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "V03",
+        "R01"
+      ],
+      "requiredCoverage": "Verb som molestar, asustar, preocupar; växling mellan agentivt ackusativobjekt (la molestó a propósito) och icke-agentivt upplevardativ (le molesta el ruido).",
+      "status": "ready",
+      "sources": [
+        "Gutiérrez Ordóñez Los predicados psicológicos",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 129,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/VerbOchValens/psykologiska-verb-och-kausativitetsvaxling.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X030",
+      "section": "docs",
+      "slug": "/fordjupning/verbochvalens/sekundar-predikation-och-predikativa-attribut",
+      "href": "/docs/fordjupning/verbochvalens/sekundar-predikation-och-predikativa-attribut",
+      "title": "Sekundär predikation och predikativa attribut (complemento predicativo)",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "A01",
+        "V01"
+      ],
+      "requiredCoverage": "Subjekts- och objektsorienterade predikativ (Llegaron cansados, La eligieron presidenta, Lleva rotos los zapatos); skillnaden mot adverb och satsadverbial.",
+      "status": "ready",
+      "sources": [
+        "Demont Predicación secundaria",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 130,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/VerbOchValens/sekundar-predikation-och-predikativa-attribut.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X031",
+      "section": "docs",
+      "slug": "/fordjupning/verbochvalens/kopulativa-och-semikopulativa-verb-utover-ser-och-estar",
+      "href": "/docs/fordjupning/verbochvalens/kopulativa-och-semikopulativa-verb-utover-ser-och-estar",
+      "title": "Kopulativa och semikopulativa verb utöver ser och estar",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "E01"
+      ],
+      "requiredCoverage": "Förändrings- och tillståndsverb: parecer, resultar, permanecer, seguir, quedarse, ponerse, volverse, hacerse, llegar a ser, convertirse en.",
+      "status": "ready",
+      "sources": [
+        "Morimoto & Pavón Verbos pseudo-copulativos",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 131,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/VerbOchValens/kopulativa-och-semikopulativa-verb-utover-ser-och-estar.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X032",
+      "section": "docs",
+      "slug": "/fordjupning/verbochvalens/passiverbarhet-ser-passiv-estar-passiv-och-pasiva-refleja",
+      "href": "/docs/fordjupning/verbochvalens/passiverbarhet-ser-passiv-estar-passiv-och-pasiva-refleja",
+      "title": "Passiverbarhet: ser-passiv, estar-passiv och pasiva refleja",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "E01",
+        "E07"
+      ],
+      "requiredCoverage": "Aspektuella restriktioner för händelsepassiv med ser; tillståndspassiv med estar; reflexiv passivs dominans i modernt språkbruk; agent med por vs. de.",
+      "status": "ready",
+      "sources": [
+        "Mendikoetxea Construcciones pasivas",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 132,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/VerbOchValens/passiverbarhet-ser-passiv-estar-passiv-och-pasiva-refleja.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X033",
+      "section": "docs",
+      "slug": "/fordjupning/verbochvalens/verbala-perifraser-syntaktiska-kriterier-och-taxonomi",
+      "href": "/docs/fordjupning/verbochvalens/verbala-perifraser-syntaktiska-kriterier-och-taxonomi",
+      "title": "Verbala perifraser: syntaktiska kriterier och fullständig taxonomi",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "V07"
+      ],
+      "requiredCoverage": "Formella test (klitisk klättring, passiv, pronominalisering); fullständig klassificering av modal-, aspekt-, fas- och frekventativa perifraser.",
+      "status": "ready",
+      "sources": [
+        "Gómez Torrego Perífrasis verbales",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 133,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/VerbOchValens/verbala-perifraser-syntaktiska-kriterier-och-taxonomi.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X034",
+      "section": "docs",
+      "slug": "/fordjupning/verbochvalens/modalitetens-semantik-och-skopus",
+      "href": "/docs/fordjupning/verbochvalens/modalitetens-semantik-och-skopus",
+      "title": "Modalitetens semantik och skopus: deontisk, epistemisk och dynamisk",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "V06"
+      ],
+      "requiredCoverage": "Interaktion mellan modalverb (poder, deber, tener que, haber de), negation och tempus; epistemisk vs. deontisk tolkning (No debe hacerlo vs. Debe de no saberlo).",
+      "status": "ready",
+      "sources": [
+        "Bosque Tiempo y aspecto",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 134,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/VerbOchValens/modalitetens-semantik-och-skopus.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X035",
+      "section": "docs",
+      "slug": "/fordjupning/verbochvalens/aspekt-aktionsart-och-referenstid-reichenbach",
+      "href": "/docs/fordjupning/verbochvalens/aspekt-aktionsart-och-referenstid-reichenbach",
+      "title": "Aspekt, aktionsart (Aktionsart) och referenstid (Reichenbach)",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "T01",
+        "T04"
+      ],
+      "requiredCoverage": "Vendlers fyra aktionsarter (states, activities, achievements, accomplishments); grammatisk aspekt (perfektiv/imperfektiv) och Reichenbachs S, E, R-modell.",
+      "status": "ready",
+      "sources": [
+        "García Fernández Diccionario de perífrasis verbales y tiempo",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 135,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/VerbOchValens/aspekt-aktionsart-och-referenstid-reichenbach.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X036",
+      "section": "docs",
+      "slug": "/fordjupning/verbochvalens/perfekt-kontra-preteritum-i-den-spansktalande-varlden",
+      "href": "/docs/fordjupning/verbochvalens/perfekt-kontra-preteritum-i-den-spansktalande-varlden",
+      "title": "Pretérito perfecto compuesto kontra simple i den spansktalande världen",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "T02",
+        "T05"
+      ],
+      "requiredCoverage": "Hodiernalitetsregeln i Spanien (hoy he visto vs. ayer vi); aoristiskt perfekt; perfektbruket i Mexiko, Argentina, Kanarieöarna och nordvästra Spanien.",
+      "status": "ready",
+      "sources": [
+        "Schwenter & Torres Cacoullos Aspectual marking",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 136,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/VerbOchValens/perfekt-kontra-preteritum-i-den-spansktalande-varlden.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X037",
+      "section": "docs",
+      "slug": "/fordjupning/verbochvalens/tempus-i-indirekt-och-inbaddat-tal-consecutio-temporum",
+      "href": "/docs/fordjupning/verbochvalens/tempus-i-indirekt-och-inbaddat-tal-consecutio-temporum",
+      "title": "Tempus i indirekt och inbäddat tal: consecutio temporum och undantag",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "T01",
+        "V04"
+      ],
+      "requiredCoverage": "Klassisk tempusföljd; när backshift är obligatoriskt; när dåtid i huvudsats kan behålla presens i bisats vid allmängiltig sanning eller framtida händelse.",
+      "status": "ready",
+      "sources": [
+        "RAE NGLE Sintaxis",
+        "García Fernández"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 137,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/VerbOchValens/tempus-i-indirekt-och-inbaddat-tal-consecutio-temporum.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X038",
+      "section": "docs",
+      "slug": "/fordjupning/verbochvalens/konjunktivens-gransfall-och-modal-vaxling",
+      "href": "/docs/fordjupning/verbochvalens/konjunktivens-gransfall-och-modal-vaxling",
+      "title": "Konjunktivens gränsfall och modal växling (alternancia modal)",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "V04",
+        "V05"
+      ],
+      "requiredCoverage": "Kontexter där både indikativ och konjunktiv är grammatiska med subtil nyans: el hecho de que, admitir que, no creer que i frågor, quizá/tal vez, depende de si/que.",
+      "status": "ready",
+      "sources": [
+        "Bosque El modo en las subordinadas",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 138,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/VerbOchValens/konjunktivens-gransfall-och-modal-vaxling.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X039",
+      "section": "docs",
+      "slug": "/fordjupning/verbochvalens/imperfekt-konjunktiv-ra-kontra-se-samt-futuro-de-subjuntivo",
+      "href": "/docs/fordjupning/verbochvalens/imperfekt-konjunktiv-ra-kontra-se-samt-futuro-de-subjuntivo",
+      "title": "Imperfekt konjunktiv (-ra kontra -se) samt futuro de subjuntivo (-re)",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "V05"
+      ],
+      "requiredCoverage": "Historisk bakgrund (latinets pluskvamperfekt indikativ -averam -> -ara); när -ra och -se är ekvivalenta; -ra i artighetsapodosis; relikter av -re i juridik och ordspråk.",
+      "status": "ready",
+      "sources": [
+        "RAE NGLE Sintaxis",
+        "Penny A History of the Spanish Language"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 139,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/VerbOchValens/imperfekt-konjunktiv-ra-kontra-se-samt-futuro-de-subjuntivo.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X040",
+      "section": "docs",
+      "slug": "/fordjupning/verbochvalens/perceptionsverb-och-kausativa-konstruktioner",
+      "href": "/docs/fordjupning/verbochvalens/perceptionsverb-och-kausativa-konstruktioner",
+      "title": "Perceptionsverb och kausativa konstruktioner (ver, oír, hacer, dejar)",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "V09",
+        "R01"
+      ],
+      "requiredCoverage": "Placering av subjekt och klitiska pronomen i infinitivkonstruktioner (La vi salir, Se lo hice firmar a Juan, Hice que saliera); ackusativ med infinitiv.",
+      "status": "ready",
+      "sources": [
+        "Treviño Kausativa verb i spanskan",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 140,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/VerbOchValens/perceptionsverb-och-kausativa-konstruktioner.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X041",
+      "section": "docs",
+      "slug": "/fordjupning/verbochvalens/funktionsverb-och-kollokationer-med-dar-hacer-poner-tener",
+      "href": "/docs/fordjupning/verbochvalens/funktionsverb-och-kollokationer-med-dar-hacer-poner-tener",
+      "title": "Funktionsverb och verbala kollokationer (dar, hacer, poner, tener, tomar)",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "V01",
+        "V10"
+      ],
+      "requiredCoverage": "Konstruktioner med funktionsverb (dar un paseo, dar a conocer, echar de menos, poner en marcha, tener en cuenta); nominalisering och valens.",
+      "status": "ready",
+      "sources": [
+        "Koike Verbos de apoyo",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 141,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/VerbOchValens/funktionsverb-och-kollokationer-med-dar-hacer-poner-tener.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X042",
+      "section": "docs",
+      "slug": "/fordjupning/verbochvalens/gerundium-tillatna-funktioner-och-felaktigt-efterfoljande-bruk",
+      "href": "/docs/fordjupning/verbochvalens/gerundium-tillatna-funktioner-och-felaktigt-efterfoljande-bruk",
+      "title": "Gerundium: tillåtna funktioner och felaktigt efterföljande bruk",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "T07"
+      ],
+      "requiredCoverage": "Samtidighet, sätt och orsak; felaktigt gerundio de posterioridad (*Salió muriendo); gerundio del BOE (*ley regulando); de två undantagen hirviendo och ardiendo.",
+      "status": "ready",
+      "sources": [
+        "RAE NGLE Morfosintaxis",
+        "DPD"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 142,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/VerbOchValens/gerundium-tillatna-funktioner-och-felaktigt-efterfoljande-bruk.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X043",
+      "section": "docs",
+      "slug": "/fordjupning/syntax/konstituentfoljd-i-spanskan-svo-vso-vos",
+      "href": "/docs/fordjupning/syntax/konstituentfoljd-i-spanskan-svo-vso-vos",
+      "title": "Konstituentföljd i spanskan: SVO, VSO, VOS och informationsfokus",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "Y01",
+        "Y02"
+      ],
+      "requiredCoverage": "Flexibel ordföljd styrd av informationsstruktur (tema/rema); varför nytt fokus söker sig till satsens slut; inversion vid initiala adverbial.",
+      "status": "ready",
+      "sources": [
+        "Zubizarreta Prosody, Focus, and Word Order",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 143,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Syntax/konstituentfoljd-i-spanskan-svo-vso-vos.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X044",
+      "section": "docs",
+      "slug": "/fordjupning/syntax/oackusativa-kontra-oergativa-intransitiva-verb",
+      "href": "/docs/fordjupning/syntax/oackusativa-kontra-oergativa-intransitiva-verb",
+      "title": "Oackusativa kontra oergativa verb och nakna efterställda subjekt",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "Y01",
+        "S02"
+      ],
+      "requiredCoverage": "Varför Llegaron estudiantes och Faltan recursos är grammatiska utan artikel efter oackusativa verb, medan *Trabajaron estudiantes är ogrammatiskt.",
+      "status": "ready",
+      "sources": [
+        "Mendikoetxea Verbos inacusativos",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 144,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Syntax/oackusativa-kontra-oergativa-intransitiva-verb.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X045",
+      "section": "docs",
+      "slug": "/fordjupning/syntax/differentiell-objektsmarkering-personligt-a-i-alla-gransfall",
+      "href": "/docs/fordjupning/syntax/differentiell-objektsmarkering-personligt-a-i-alla-gransfall",
+      "title": "Differentiell objektsmarkering: personligt a i alla gränsfall",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "P02"
+      ],
+      "requiredCoverage": "Animacitets- och specificitetshierarkin; personifiering; undantag för att undvika dativkollision (Presenté mi marido a mi jefe); verb med selektionsrestriktioner.",
+      "status": "ready",
+      "sources": [
+        "Aissen Differential Object Marking",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 145,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Syntax/differentiell-objektsmarkering-personligt-a-i-alla-gransfall.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X046",
+      "section": "docs",
+      "slug": "/fordjupning/syntax/klitisk-vanster-och-hogerdislokation-clld-clrd",
+      "href": "/docs/fordjupning/syntax/klitisk-vanster-och-hogerdislokation-clld-clrd",
+      "title": "Klitisk vänster- och högerdislokation (CLLD / CLRD) och kontrastivt fokus",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "R01",
+        "Y01"
+      ],
+      "requiredCoverage": "El libro lo compré ayer (tematisering med obligatoriskt återupptagande pronomen) kontra UN LIBRO compré ayer (kontrastivt fokus utan klitika).",
+      "status": "ready",
+      "sources": [
+        "Cinque CLLD in Romance",
+        "RAE NGLE Sintaxis"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 146,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Syntax/klitisk-vanster-och-hogerdislokation-clld-clrd.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X047",
+      "section": "docs",
+      "slug": "/fordjupning/syntax/klitisk-klattring-subida-de-cliticos-och-barriarer",
+      "href": "/docs/fordjupning/syntax/klitisk-klattring-subida-de-cliticos-och-barriarer",
+      "title": "Klitisk klättring (subida de clíticos) och syntaktiska barriärer",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "R03",
+        "V07"
+      ],
+      "requiredCoverage": "När pronomen kan klättra (Lo quiero ver / Quiero verlo); blockerande faktorer (negation, koordination, vissa verb); förbud mot splittring (*Te quiero darlo).",
+      "status": "ready",
+      "sources": [
+        "Bleam Clitic climbing",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 147,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Syntax/klitisk-klattring-subida-de-cliticos-och-barriarer.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X048",
+      "section": "docs",
+      "slug": "/fordjupning/syntax/queismo-och-dequeismo-diagnostik-och-analys",
+      "href": "/docs/fordjupning/syntax/queismo-och-dequeismo-diagnostik-och-analys",
+      "title": "Queísmo och dequeísmo: syntaktisk diagnostik och analys",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "Y03",
+        "P01"
+      ],
+      "requiredCoverage": "Substantiviska bisatsers inledare; utbytestestet med eso/de eso; varför Pienso de que är fel medan Me alegro de que är obligatoriskt.",
+      "status": "ready",
+      "sources": [
+        "Bentivoglio El dequeísmo en el español",
+        "RAE NGLE",
+        "DPD"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 148,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Syntax/queismo-och-dequeismo-diagnostik-och-analys.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X049",
+      "section": "docs",
+      "slug": "/fordjupning/syntax/kontroll-och-hojningskonstruktioner",
+      "href": "/docs/fordjupning/syntax/kontroll-och-hojningskonstruktioner",
+      "title": "Kontroll- och höjningskonstruktioner (verbos de control y de ascenso)",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "V09",
+        "Y01"
+      ],
+      "requiredCoverage": "Subjektskontroll (Juan promete venir), objektskontroll (Juan obligó a María a venir) och subjektshöjning (Juan parece estar cansado <- Parece que Juan está cansado).",
+      "status": "ready",
+      "sources": [
+        "Bosque & Gutiérrez-Rexach",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 149,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Syntax/kontroll-och-hojningskonstruktioner.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X050",
+      "section": "docs",
+      "slug": "/fordjupning/syntax/opersonliga-och-subjektlosa-satser",
+      "href": "/docs/fordjupning/syntax/opersonliga-och-subjektlosa-satser",
+      "title": "Opersonliga och subjektlösa satser: haber, hacer, se och 3:e person",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "E07",
+        "Y01"
+      ],
+      "requiredCoverage": "Meteorologiska verb; existentiellt haber (había muchas personas, felaktig plural *habían); tids-hacer; se impersonal; generiskt 3:e plural.",
+      "status": "ready",
+      "sources": [
+        "Gómez Torrego Gramática didáctica",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 150,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Syntax/opersonliga-och-subjektlosa-satser.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X051",
+      "section": "docs",
+      "slug": "/fordjupning/syntax/kongruensens-gransfall-kollektiva-subjekt-och-samordning",
+      "href": "/docs/fordjupning/syntax/kongruensens-gransfall-kollektiva-subjekt-och-samordning",
+      "title": "Kongruensens gränsfall: kollektiva subjekt och samordning",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "S03",
+        "A01"
+      ],
+      "requiredCoverage": "Kongruens vid la mayoría de + plural; samordnade subjekt med olika genus och numerus; inkluderande kongruens i 1:a/2:a person plural (Los españoles somos).",
+      "status": "ready",
+      "sources": [
+        "RAE NGLE Sintaxis",
+        "DPD"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 151,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Syntax/kongruensens-gransfall-kollektiva-subjekt-och-samordning.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X052",
+      "section": "docs",
+      "slug": "/fordjupning/syntax/koordination-pa-fras-och-satsniva-samt-asymmetri",
+      "href": "/docs/fordjupning/syntax/koordination-pa-fras-och-satsniva-samt-asymmetri",
+      "title": "Koordination på fras- och satsnivå samt asymmetrisk samordning",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "Y01"
+      ],
+      "requiredCoverage": "Kopplande (y/e, ni), disjunktiva (o/u), distributiva (bien... bien) och adversativa (pero, mas, sino, sino que) konjunktioner; ordföljd och ellips.",
+      "status": "ready",
+      "sources": [
+        "Camacho La coordinación",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 152,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Syntax/koordination-pa-fras-och-satsniva-samt-asymmetri.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X053",
+      "section": "docs",
+      "slug": "/fordjupning/syntax/ellips-gapping-stripping-och-verbfrasproformer",
+      "href": "/docs/fordjupning/syntax/ellips-gapping-stripping-och-verbfrasproformer",
+      "title": "Ellips, gapping, stripping och verbfras-proformer (hacerlo, sí/no)",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "Y01"
+      ],
+      "requiredCoverage": "Satsledsellips vid samordning; svar med polaritetspartiklar (Juan vino y María también / María sí, pero Pedro no); ersättning med hacerlo.",
+      "status": "ready",
+      "sources": [
+        "Brucart La elipsis",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 153,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Syntax/ellips-gapping-stripping-och-verbfrasproformer.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X054",
+      "section": "docs",
+      "slug": "/fordjupning/syntax/satsflator-wh-flyttning-och-inversion-i-fragor",
+      "href": "/docs/fordjupning/syntax/satsflator-wh-flyttning-och-inversion-i-fragor",
+      "title": "Satsflätor, wh-flyttning och obligatorisk inversion i frågor",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "Y02",
+        "R07"
+      ],
+      "requiredCoverage": "Frågeordens flyttning till spec-CP; obligatorisk subjekt-verb-inversion (¿Qué compró María?, *¿Qué María compró?); karibisk icke-inversion som dialektal norm.",
+      "status": "ready",
+      "sources": [
+        "Toribio Setting parametric limits on wh-movement",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 154,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Syntax/satsflator-wh-flyttning-och-inversion-i-fragor.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X055",
+      "section": "docs",
+      "slug": "/fordjupning/satstyper/substantiviska-bisatser-que-el-que-och-infinitiv",
+      "href": "/docs/fordjupning/satstyper/substantiviska-bisatser-que-el-que-och-infinitiv",
+      "title": "Substantiviska bisatser: que, el que, de que och infinitivval",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "Y03",
+        "V04"
+      ],
+      "requiredCoverage": "Valet mellan att-sats och infinitiv vid korreferens; faktiva predikat med artikel framför que (El que no hayas venido me sorprende); modusregler.",
+      "status": "ready",
+      "sources": [
+        "Alarcos Llorach Gramática de la lengua española",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 155,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Satstyper/substantiviska-bisatser-que-el-que-och-infinitiv.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X056",
+      "section": "docs",
+      "slug": "/fordjupning/satstyper/relativsatsernas-arkitektur-que-quien-el-cual-cuyo",
+      "href": "/docs/fordjupning/satstyper/relativsatsernas-arkitektur-que-quien-el-cual-cuyo",
+      "title": "Relativsatsernas arkitektur: que, quien, el que, el cual och cuyo",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "R08"
+      ],
+      "requiredCoverage": "Restriktiva kontra icke-restriktiva relativsatser; preposition + que vs. sammansatt relativ (en el que / en el cual); genitivrelativet cuyo med kongruens.",
+      "status": "ready",
+      "sources": [
+        "Porto Dapena Las oraciones de relativo",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 156,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Satstyper/relativsatsernas-arkitektur-que-quien-el-cual-cuyo.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X057",
+      "section": "docs",
+      "slug": "/fordjupning/satstyper/fria-och-halvfria-relativsatser",
+      "href": "/docs/fordjupning/satstyper/fria-och-halvfria-relativsatser",
+      "title": "Fria och halvfria relativsatser (quien, el que, cuanto)",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "R08",
+        "X056"
+      ],
+      "requiredCoverage": "Relativsatser utan uttryckt korrelat (Quien bien te quiere te hará llorar, Los que quieran venir); generaliserande fria satser.",
+      "status": "ready",
+      "sources": [
+        "Bosque & Gutiérrez-Rexach",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 157,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Satstyper/fria-och-halvfria-relativsatser.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X058",
+      "section": "docs",
+      "slug": "/fordjupning/satstyper/komparativa-och-proportionella-konstruktioner",
+      "href": "/docs/fordjupning/satstyper/komparativa-och-proportionella-konstruktioner",
+      "title": "Komparativa och proportionella konstruktioner (más que/de, cuanto más)",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "A03",
+        "D04"
+      ],
+      "requiredCoverage": "Skillnaden mellan más que och más de; más de lo que före sats; korrelativa proportionalsatser (cuanto más estudia, tanto menos aprende).",
+      "status": "ready",
+      "sources": [
+        "Sánchez López La comparación",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 158,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Satstyper/komparativa-och-proportionella-konstruktioner.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X059",
+      "section": "docs",
+      "slug": "/fordjupning/satstyper/konsekutiva-och-intensifierande-konstruktioner",
+      "href": "/docs/fordjupning/satstyper/konsekutiva-och-intensifierande-konstruktioner",
+      "title": "Konsekutiva och intensifierande konstruktioner (tan... que, de ahí que)",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "D04",
+        "V04"
+      ],
+      "requiredCoverage": "Följdsatser med tan/tanto... que; icke-intensifierande konnektorer (por lo tanto, por consiguiente); de ahí que med obligatorisk konjunktiv.",
+      "status": "ready",
+      "sources": [
+        "Alvarez Oraciones consecutivas",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 159,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Satstyper/konsekutiva-och-intensifierande-konstruktioner.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X060",
+      "section": "docs",
+      "slug": "/fordjupning/satstyper/konditionalitet-och-irrelevansvillkor-bortom-si",
+      "href": "/docs/fordjupning/satstyper/konditionalitet-och-irrelevansvillkor-bortom-si",
+      "title": "Konditionalitet och irrelevansvillkor bortom si",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "E03",
+        "V05"
+      ],
+      "requiredCoverage": "Villkorsuttryck utan si: como + konjunktiv vid hot/varning (Como no vengas...); siempre que, con tal de que, a menos que; de + infinitiv (De haberlo sabido...).",
+      "status": "ready",
+      "sources": [
+        "Montolío Las oraciones condicionales",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 160,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Satstyper/konditionalitet-och-irrelevansvillkor-bortom-si.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X061",
+      "section": "docs",
+      "slug": "/fordjupning/satstyper/kausala-finala-och-koncessiva-bisatser-modus-och-fokus",
+      "href": "/docs/fordjupning/satstyper/kausala-finala-och-koncessiva-bisatser-modus-och-fokus",
+      "title": "Kausala, finala och koncessiva bisatser: modus och fokus",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "V04",
+        "Y03"
+      ],
+      "requiredCoverage": "Porque vs. como vs. ya que/puesto que; negerad orsak med konjunktiv (No porque sea rico...); aunque med indikativ vs. konjunktiv.",
+      "status": "ready",
+      "sources": [
+        "Flamenco García Las oraciones concesivas",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 161,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Satstyper/kausala-finala-och-koncessiva-bisatser-modus-och-fokus.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X062",
+      "section": "docs",
+      "slug": "/fordjupning/satstyper/temporala-och-modala-bisatser-framtidskravet-pa-konjunktiv",
+      "href": "/docs/fordjupning/satstyper/temporala-och-modala-bisatser-framtidskravet-pa-konjunktiv",
+      "title": "Temporala bisatser: framtidskravet på konjunktiv (cuando, en cuanto)",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "T01",
+        "V04"
+      ],
+      "requiredCoverage": "Cuando, mientras, en cuanto, tan pronto como, hasta que, antes de que; varför framtid strikt utlöser konjunktiv medan vana och dåtid tar indikativ.",
+      "status": "ready",
+      "sources": [
+        "García Fernández Las oraciones temporales",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 162,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Satstyper/temporala-och-modala-bisatser-framtidskravet-pa-konjunktiv.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X063",
+      "section": "docs",
+      "slug": "/fordjupning/satstyper/indirekta-fragor-och-inbaddade-utropssatser",
+      "href": "/docs/fordjupning/satstyper/indirekta-fragor-och-inbaddade-utropssatser",
+      "title": "Indirekta frågor och inbäddade utropssatser",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "R07",
+        "Y02"
+      ],
+      "requiredCoverage": "Totala (si) och partiella (qué, quién, dónde...) indirekta frågor; diakritisk tilde; dubbelt que i talspråk (Me preguntó que dónde estaba); utropssatser.",
+      "status": "ready",
+      "sources": [
+        "Plann Las oraciones interrogativas indirectas",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 163,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Satstyper/indirekta-fragor-och-inbaddade-utropssatser.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X064",
+      "section": "docs",
+      "slug": "/fordjupning/semantik/negation-negationskonkordans-och-npi",
+      "href": "/docs/fordjupning/semantik/negation-negationskonkordans-och-npi",
+      "title": "Negation, negationskonkordans och negativa polaritetsuttryck (NPI)",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "E06",
+        "R06"
+      ],
+      "requiredCoverage": "Negationskonkordans (No vino nadie / Nadie vino); postnominalt alguno med negativ kraft (sin duda alguna); starka NPI:er (en absoluto, en mi vida).",
+      "status": "ready",
+      "sources": [
+        "Bosque Sobre la negación",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 164,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Semantik/negation-negationskonkordans-och-npi.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X065",
+      "section": "docs",
+      "slug": "/fordjupning/semantik/fokuspartiklar-och-skalara-operatorer",
+      "href": "/docs/fordjupning/semantik/fokuspartiklar-och-skalara-operatorer",
+      "title": "Fokuspartiklar och skalära operatörer (incluso, hasta, ni siquiera, solo)",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "D01"
+      ],
+      "requiredCoverage": "Fokuspartiklarnas räckvidd, presupposition och skalära ordning (incluso Juan, hasta los niños, ni siquiera ellos, solo nosotros).",
+      "status": "ready",
+      "sources": [
+        "Kovacci El adverbio",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 165,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Semantik/fokuspartiklar-och-skalara-operatorer.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X066",
+      "section": "docs",
+      "slug": "/fordjupning/semantik/epistemisk-och-evidential-modalitet-i-tempussystemet",
+      "href": "/docs/fordjupning/semantik/epistemisk-och-evidential-modalitet-i-tempussystemet",
+      "title": "Epistemisk och evidential modalitet i tempussystemet",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "T03",
+        "T06"
+      ],
+      "requiredCoverage": "Presensantagande med futurum (Tendrá 20 años); dåtidsantagande med futurum exaktum (Habrá salido); rykte och sannolikhet i förfluten tid med konditionalis.",
+      "status": "ready",
+      "sources": [
+        "García Fernández El tiempo gramatical",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 166,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Semantik/epistemisk-och-evidential-modalitet-i-tempussystemet.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X067",
+      "section": "docs",
+      "slug": "/fordjupning/semantik/presupposition-faktivitet-och-informationsbakgrund",
+      "href": "/docs/fordjupning/semantik/presupposition-faktivitet-och-informationsbakgrund",
+      "title": "Presupposition, faktivitet och informationsbakgrund",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "V04"
+      ],
+      "requiredCoverage": "Faktiva predikat (lamentar, alegrarse de, ignorar) och hur de bevarar bisatsens sanningshalt under negation; relationen till konjunktiv.",
+      "status": "ready",
+      "sources": [
+        "Bosque El modo en las subordinadas",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 167,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Semantik/presupposition-faktivitet-och-informationsbakgrund.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X068",
+      "section": "docs",
+      "slug": "/fordjupning/semantik/tema-rema-kontrastivt-fokus-och-utbrytning",
+      "href": "/docs/fordjupning/semantik/tema-rema-kontrastivt-fokus-och-utbrytning",
+      "title": "Tema, rema, kontrastivt fokus och utbrytning (hendidas)",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "Y01",
+        "X043"
+      ],
+      "requiredCoverage": "Utbrytningssatser med ser (Fue Juan quien lo dijo, Lo que quiero es dormir); pseudo-hendidas och fokuspartiklar.",
+      "status": "ready",
+      "sources": [
+        "Moreno Cabrera Las perífrasis de relativo",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 168,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Semantik/tema-rema-kontrastivt-fokus-och-utbrytning.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X069",
+      "section": "docs",
+      "slug": "/fordjupning/semantik/tids-och-rumsdeixis-tregradig-orientering",
+      "href": "/docs/fordjupning/semantik/tids-och-rumsdeixis-tregradig-orientering",
+      "title": "Tids- och rumsdeixis: tregradig demonstrativ och adverbiell orientering",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "D03",
+        "R05"
+      ],
+      "requiredCoverage": "Samordning mellan demonstrativa pronomen (este/ese/aquel) och rumsadverb (aquí-acá / ahí / allí-allá); textdeixis och tidsdeixis.",
+      "status": "ready",
+      "sources": [
+        "Eguren Los deícticos",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 169,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Semantik/tids-och-rumsdeixis-tregradig-orientering.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X070",
+      "section": "docs",
+      "slug": "/fordjupning/semantik/aspektuell-koercion-och-absoluta-satser",
+      "href": "/docs/fordjupning/semantik/aspektuell-koercion-och-absoluta-satser",
+      "title": "Aspektuell koercion och absoluta konstruktioner (cláusulas absolutas)",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "T05",
+        "X035"
+      ],
+      "requiredCoverage": "Dicho esto, terminada la reunión, muerto el perro se acabó la rabia; deltagande i predikation och temporal/kausal tolkning utan konjunktion.",
+      "status": "ready",
+      "sources": [
+        "Hernanz Las construcciones absolutas",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 170,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Semantik/aspektuell-koercion-och-absoluta-satser.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X071",
+      "section": "docs",
+      "slug": "/fordjupning/semantik/semantiska-roller-och-animacitetshierarkin",
+      "href": "/docs/fordjupning/semantik/semantiska-roller-och-animacitetshierarkin",
+      "title": "Semantiska roller, agentivitet och animacitetshierarkin",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "P02",
+        "X025"
+      ],
+      "requiredCoverage": "Hur animacitet (människa > djur > konkret ting > abstraktion) styr personligt a, klitisk dubblering, leísmo och ordföljd.",
+      "status": "ready",
+      "sources": [
+        "Comrie Language Universals and Linguistic Typology",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 171,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Semantik/semantiska-roller-och-animacitetshierarkin.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X072",
+      "section": "docs",
+      "slug": "/fordjupning/textochsamtal/diskursmarkorer-i-fullstandig-taxonomi",
+      "href": "/docs/fordjupning/textochsamtal/diskursmarkorer-i-fullstandig-taxonomi",
+      "title": "Diskursmarkörer (marcadores del discurso) i fullständig taxonomi",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "Y03"
+      ],
+      "requiredCoverage": "Klassificering enligt Martín Zorraquino & Portolés / NGLE: estructuradores (en primer lugar), conectores (sin embargo, por tanto), reformuladores (es decir, o sea).",
+      "status": "ready",
+      "sources": [
+        "Martín Zorraquino & Portolés Los marcadores del discurso",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 172,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/TextOchSamtal/diskursmarkorer-i-fullstandig-taxonomi.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X073",
+      "section": "docs",
+      "slug": "/fordjupning/textochsamtal/samtalsmarkorer-modalpartiklar-och-interjektioner",
+      "href": "/docs/fordjupning/textochsamtal/samtalsmarkorer-modalpartiklar-och-interjektioner",
+      "title": "Samtalsmarkörer, modalpartiklar och interjektioner",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "D01"
+      ],
+      "requiredCoverage": "Interaktionella funktioner hos pues, bueno, bien, claro, desde luego, hombre, mujer, vamos, vaya, mira, oye, ¿eh?, ¿verdad?.",
+      "status": "ready",
+      "sources": [
+        "Briz El español coloquial",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 173,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/TextOchSamtal/samtalsmarkorer-modalpartiklar-och-interjektioner.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X074",
+      "section": "docs",
+      "slug": "/fordjupning/textochsamtal/textbindning-och-anaforiska-kedjor",
+      "href": "/docs/fordjupning/textochsamtal/textbindning-och-anaforiska-kedjor",
+      "title": "Textbindning, anaforiska kedjor och nollsubjektskontinuitet",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "R01",
+        "X018"
+      ],
+      "requiredCoverage": "Hur spansk sakprosa och narrativ text upprätthåller referens utan explicita pronomen; este/aquel; el primero/el segundo.",
+      "status": "ready",
+      "sources": [
+        "Calsamiglia & Tusón Las cosas del decir",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 174,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/TextOchSamtal/textbindning-och-anaforiska-kedjor.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X075",
+      "section": "docs",
+      "slug": "/fordjupning/textochsamtal/talad-spansk-syntax-ellips-och-anakolut",
+      "href": "/docs/fordjupning/textochsamtal/talad-spansk-syntax-ellips-och-anakolut",
+      "title": "Talad spansk syntax: ellips, anakolut och narrativ dramatisering",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "Y01"
+      ],
+      "requiredCoverage": "Presente histórico, que som inledande diskurskonnektor (¡Que te calles!, Que sí), expressiva utrop (¡Lo que hay que oír!), syntax i spontant talspråk.",
+      "status": "ready",
+      "sources": [
+        "Briz El español coloquial: situación y uso",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 175,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/TextOchSamtal/talad-spansk-syntax-ellips-och-anakolut.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X076",
+      "section": "docs",
+      "slug": "/fordjupning/textochsamtal/referat-och-fritt-indirekt-tal-estilo-indirecto-libre",
+      "href": "/docs/fordjupning/textochsamtal/referat-och-fritt-indirekt-tal-estilo-indirecto-libre",
+      "title": "Referat, citat och fritt indirekt tal (estilo indirecto libre)",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "T01",
+        "X037"
+      ],
+      "requiredCoverage": "Direkt, indirekt och fritt indirekt tal i spansk litteratur och press; deiktiska och temporala skiften utan anföringsverb.",
+      "status": "ready",
+      "sources": [
+        "Maldonado El estilo indirecto en español",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 176,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/TextOchSamtal/referat-och-fritt-indirekt-tal-estilo-indirecto-libre.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X077",
+      "section": "docs",
+      "slug": "/fordjupning/variationochnorm/den-panhispanska-sprakmodellen-och-dialektzoner",
+      "href": "/docs/fordjupning/variationochnorm/den-panhispanska-sprakmodellen-och-dialektzoner",
+      "title": "Den panhispanska språkmodellen (RAE/ASALE) och de stora dialektzonerna",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "E09"
+      ],
+      "requiredCoverage": "De 23 akademierna i ASALE; europeisk spanska vs. de fem stora amerikanska dialektzonerna (mexikansk, karibisk, andinsk, chilensk, rioplatensisk).",
+      "status": "ready",
+      "sources": [
+        "RAE & ASALE La nueva política panhispánica",
+        "Lipski El español de América"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 177,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/VariationOchNorm/den-panhispanska-sprakmodellen-och-dialektzoner.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X078",
+      "section": "docs",
+      "slug": "/fordjupning/variationochnorm/voseo-i-fullstandig-morfologisk-och-sociolingvistisk-matris",
+      "href": "/docs/fordjupning/variationochnorm/voseo-i-fullstandig-morfologisk-och-sociolingvistisk-matris",
+      "title": "Voseo i fullständig morfologisk och sociolingvistisk matris",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "E09",
+        "R01"
+      ],
+      "requiredCoverage": "Pronomenet vos (subjekt/prepositionell), te (objekt), tu/tuyo (possessiv); monoftongerad böjning (cantás, tenés, vivís), chilenskt voseo, konjunktiv.",
+      "status": "ready",
+      "sources": [
+        "RAE NGLE Morfología",
+        "Carricaburo El voseo en el español actual"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 178,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/VariationOchNorm/voseo-i-fullstandig-morfologisk-och-sociolingvistisk-matris.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X079",
+      "section": "docs",
+      "slug": "/fordjupning/variationochnorm/morfosyntaktiska-skillnader-mellan-spanien-och-latinamerika",
+      "href": "/docs/fordjupning/variationochnorm/morfosyntaktiska-skillnader-mellan-spanien-och-latinamerika",
+      "title": "Morfosyntaktiska skillnader mellan Spanien och Latinamerika",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "E09"
+      ],
+      "requiredCoverage": "Vosotros vs. ustedes; karibisk icke-inverterad frågeordföljd (¿Qué tú quieres?); dizque; andinsk ackusativdubblering; rioplatensisk dubblering (La vi a María).",
+      "status": "ready",
+      "sources": [
+        "Lipski Latin American Spanish",
+        "RAE NGLE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 179,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/VariationOchNorm/morfosyntaktiska-skillnader-mellan-spanien-och-latinamerika.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X080",
+      "section": "docs",
+      "slug": "/fordjupning/variationochnorm/historisk-grammatik-for-klassisk-textlasning",
+      "href": "/docs/fordjupning/variationochnorm/historisk-grammatik-for-klassisk-textlasning",
+      "title": "Historisk grammatik för klassisk textläsning (Siglo de Oro)",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "V01",
+        "R01"
+      ],
+      "requiredCoverage": "Enklitiska pronomen på finita verb (Díjole don Quijote); haber som ägandeverb; ser som perfekt-hjälpverb (es ido); vuestra merced -> usted; äldre konjunktiv.",
+      "status": "ready",
+      "sources": [
+        "Lapesa Historia de la lengua española",
+        "Penny"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 180,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/VariationOchNorm/historisk-grammatik-for-klassisk-textlasning.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X081",
+      "section": "docs",
+      "slug": "/fordjupning/variationochnorm/grammatik-i-juridiskt-och-akademiskt-facksprak",
+      "href": "/docs/fordjupning/variationochnorm/grammatik-i-juridiskt-och-akademiskt-facksprak",
+      "title": "Grammatik i juridiskt, administrativt och akademiskt fackspråk",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "E07",
+        "X039"
+      ],
+      "requiredCoverage": "Kanslisvenskans motsvarighet i spanskan: gerundio del BOE, futuro de subjuntivo (-re), passiva och opersonliga strukturer, nominaliseringar.",
+      "status": "ready",
+      "sources": [
+        "Montolío Manual de escritura académica y profesional",
+        "RAE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 181,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/VariationOchNorm/grammatik-i-juridiskt-och-akademiskt-facksprak.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X082",
+      "section": "docs",
+      "slug": "/fordjupning/ortografi/raes-ortografiska-system-accenter-och-diakritisk-tilde",
+      "href": "/docs/fordjupning/ortografi/raes-ortografiska-system-accenter-och-diakritisk-tilde",
+      "title": "RAE:s ortografiska system (2010): accenter, diakritisk tilde och lånord",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "G04",
+        "G05"
+      ],
+      "requiredCoverage": "Acentuación diacrítica (tú/tu, él/el, sí/si, dé/de, sé/se, té/te, más/mas, aún/aun); avskaffandet av accent på solo och demonstrativa; lånord.",
+      "status": "ready",
+      "sources": [
+        "RAE Ortografía de la lengua española 2010",
+        "DPD"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 182,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Ortografi/raes-ortografiska-system-accenter-och-diakritisk-tilde.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X083",
+      "section": "docs",
+      "slug": "/fordjupning/ortografi/interpunktion-och-satsstruktur-i-spansk-sakprosa",
+      "href": "/docs/fordjupning/ortografi/interpunktion-och-satsstruktur-i-spansk-sakprosa",
+      "title": "Interpunktion och satsstruktur i spansk sakprosa",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "G05",
+        "Y01"
+      ],
+      "requiredCoverage": "Förbudet mot komma mellan subjekt och predikat; vokativkomma; komma vid förskjutna bisatser och diskurskonnektorer; tankstreck (raya) vid dialog.",
+      "status": "ready",
+      "sources": [
+        "RAE Ortografía 2010",
+        "Montolío"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 183,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Ortografi/interpunktion-och-satsstruktur-i-spansk-sakprosa.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X084",
+      "section": "docs",
+      "slug": "/fordjupning/referensmetod/grammatisk-terminologi-och-analysmodeller-ngle-kontra-svensk-skolgrammatik",
+      "href": "/docs/fordjupning/referensmetod/grammatisk-terminologi-och-analysmodeller-ngle-kontra-svensk-skolgrammatik",
+      "title": "Grammatisk terminologi och analysmodeller (RAE NGLE vs. svensk grammatik)",
+      "suggestedLevel": "C1",
+      "prerequisites": [
+        "E04"
+      ],
+      "requiredCoverage": "Korsreferens mellan spanska termer (sujeto tácito, atributo, complemento predicativo, suplemento/régimen, pasiva refleja) och svensk grammatisk analys.",
+      "status": "ready",
+      "sources": [
+        "RAE NGLE",
+        "SAG Svenska Akademiens grammatik"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 184,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Referensmetod/grammatisk-terminologi-och-analysmodeller-ngle-kontra-svensk-skolgrammatik.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    },
+    {
+      "id": "X085",
+      "section": "docs",
+      "slug": "/fordjupning/referensmetod/spanska-grammatiska-tveksamhetsfall-a-o-dudas-frecuentes",
+      "href": "/docs/fordjupning/referensmetod/spanska-grammatiska-tveksamhetsfall-a-o-dudas-frecuentes",
+      "title": "Spanska grammatiska tveksamhetsfall A–Ö (Diccionario de dudas frecuentes)",
+      "suggestedLevel": "B2",
+      "prerequisites": [
+        "E01",
+        "E02",
+        "P02"
+      ],
+      "requiredCoverage": "Auktoritativt register med 25 frekventa tveksamhetsfall (a nivel de, el agua fría, dequeísmo, había/habían, leísmo, la mayoría de, se los dije) med DPD-beslut.",
+      "status": "ready",
+      "sources": [
+        "RAE DPD Diccionario panhispánico de dudas",
+        "FundéuRAE"
+      ],
+      "languageReview": "approved",
+      "learningPathStep": 185,
+      "minimumExamples": 8,
+      "minimumQuizItems": 4,
+      "contentExists": true,
+      "contentFile": "content/docs/Fordjupning/Referensmetod/spanska-grammatiska-tveksamhetsfall-a-o-dudas-frecuentes.mdx",
+      "reviewEvidence": "ngle-dpd-aligned"
+    }
+  ]
+}

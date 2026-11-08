@@ -1,0 +1,106 @@
+---
+id: X022
+title: 'Mått-, mängd-, kollektiv- och partitivfraser'
+description: 'Konstruktioner med un grupo de, la mayoría de, un tercio de samt kongruenskonflikten mellan singularis (grammatisk) och pluralis (semantisk).'
+slug: '/fordjupning/nominalfras/matt-mangd-kollektiv-och-partitivfraser'
+category: 'Fördjupning'
+suggestedLevels: ['B2', 'C1', 'C2']
+rigoros: true
+prerequisites: ["G01", "S01", "A01", "X016"]
+sources: ["RAE NGLE Sintaxis", "RAE DPD: Concordancia", "Manuel Seco"]
+---
+
+<LessonIntro
+  situation="Fördjupad syntaktisk kongruensanalys i Om-Spanskas rigorösa läge. Här utforskas spanskans partitiva strukturer, pseudopartitiver och kvantifierande kollektiv (la mayoría de, un grupo de, el resto de) samt reglerna för verb- och predikativkongruens."
+  goals={[
+    "Skilja mellan äkta partitiver (la mitad de los alumnos) och pseudopartitiver (un montón de libros)",
+    "Behärska RAE:s officiella norm för verbkongruens vid kollektivsubstantiv med pluralt komplement",
+    "Förstå när singularverb är obligatoriskt och när pluralverb är tillåtet eller stilistiskt föredraget",
+    "Analysera kongruens hos predikativa adjektiv och particip i partitiva fraser"
+  ]}
+  prerequisites={[
+    { href: "/docs/substantiv/genus", label: "S01: Substantiv och artiklar" },
+    { href: "/docs/rakneord/grundtal", label: "N01: Räkneord" }
+  ]}
+/>
+
+## 1. Äkta partitiver kontra Pseudopartitiver
+
+I spansk syntax skiljer man mellan två fundamentala typer av mängdfraser:
+
+```
+                            MÄNGDFRASER
+        ┌─────────────────────────┴─────────────────────────┐
+ÄKTA PARTITIVER                              PSEUDOPARTITIVER
+(Del ur en bestämd sluten mängd)             (Ren kvantifierare utan artikel)
+la mitad DE LOS estudiantes                  un grupo DE estudiantes
+tres DE MIS amigos                           un montón DE problemas
+el 20 % DE LA población                     una multitud DE personas
+```
+
+- **Äkta partitiv:** Prepositionen *de* följs av en **bestämd determinerarfras (DP med artikel eller possessiv)**: *la mayoría de **los** votos*.
+- **Pseudopartitiv:** Prepositionen *de* följs direkt av ett **naket substantiv i plural**: *un grupo de alumnos*, *un sinfín de preguntas*.
+
+---
+
+## 2. Kongruenskonflikten: Grammatisk form kontra Semantisk mening
+
+När en subjektfras har formen:
+- **Kollektivsubstantiv i singular + *de* + Pluralt substantiv**
+  *(La mayoría de los estudiantes / Un grupo de turistas)*
+
+uppstår en konflikt mellan **strikt grammatisk kongruens** (mot det singulära huvudordet *mayoría/grupo*) och **meningskongruens (*concordancia ad sensum*)** mot det semantiska kärnsubstantivet i plural (*estudiantes/turistas*).
+
+### RAE:s kodifierade norm (*NGLE* och *DPD*):
+Båda böjningsformerna är **fullt korrekta i modern standardspanska**, men lyder under följande nyanser:
+
+| Subjektsfras | Singularverb (*Concordancia gramatical*) | Pluralverb (*Concordancia ad sensum*) | RAE-anmärkning |
+| :--- | :--- | :--- | :--- |
+| **La mayoría de los alumnos...** | *La mayoría de los alumnos **aprobó** el examen.* | *La mayoría de los alumnos **aprobaron** el examen.* | Pluralformen är vanligare och mer naturlig i talspråk och sakprosa. Båda korrekta. |
+| **Un grupo de turistas...** | *Un grupo de turistas **llegó** temprano.* | *Un grupo de turistas **llegaron** temprano.* | Båda korrekta. |
+| **El resto de los documentos...** | *El resto de los documentos **está** aquí.* | *El resto de los documentos **están** aquí.* | Båda korrekta. |
+| **El 30 % de los ciudadanos...** | *El 30 % de los ciudadanos **votó**.* | *El 30 % de los ciudadanos **votaron**.* | Pluralverb är starkt dominerande när procenttalet är över 1. |
+
+---
+
+## 3. När är singularis OBLIGATORISKT?
+
+Singularverb är **tvingande** i följande två fall:
+
+1. **När kollektivsubstantivet står ENSAMT utan prepositionellt komplement:**
+   - *La mayoría **votó** a favor.* (Aldrig \**La mayoría votaron*).
+   - *El grupo **decidió** partir.* (Aldrig \**El grupo decidieron*).
+   - *La multitud **aplaudió** con fervor.* (Aldrig \**aplaudieron*).
+2. **När kollektivet inte är kvantifierande, utan betecknar en institution eller enhet:**
+   - *El gobierno **ha aprobado** la ley.* (Aldrig \**han aprobado*).
+   - *El equipo **jugó** bien.* (Aldrig \**jugaron*).
+   - *La familia **vive** en Sevilla.* (Aldrig \**viven*).
+
+---
+
+## 4. Kongruens vid predikativa adjektiv och particip
+
+Om satsen innehåller ett predikativt attribut eller ett sammansatt particip med *estar*, tvingar **pluralverbet fram plural även på adjektivet**:
+
+- *La mayoría de las casas **fueron destruidas**.* (Inte \**fue destruida* om fokus ligger på husen).
+- *Un grupo de mujeres **estaban sentadas** a la sombra.*
+
+---
+
+## 5. MiniQuiz
+
+<MiniQuiz
+  questions={[
+    {
+      prompt: "Vilken mening är OGRAMMATISK enligt RAE:s norm?",
+      options: [
+          "La familia viven en Madrid.",
+          "La mayoría de los invitados llegaron tarde.",
+          "La mayoría de los invitados llegó tarde.",
+          "Un grupo de manifestantes protestó frente al parlamento."
+        ],
+      answer: 0,
+      explanation: "Institutionella kollektiv som 'la familia', 'el equipo' eller 'el gobierno' kan aldrig konstrueras med pluralverb i standardspanska utan prepositionellt komplement (*La familia viven är grovt fel; det måste heta 'La familia vive').",
+    }
+  ]}
+/>

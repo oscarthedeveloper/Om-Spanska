@@ -33,6 +33,7 @@ function shuffle<T>(arr: T[]): T[] {
 
 function cleanWritten(s: string): string {
   return s
+    .normalize('NFC')
     .toLowerCase().trim()
     .replace(/[¿¡?!.,;:]/g, '')
     .replace(/\s+/g, ' ').trim();

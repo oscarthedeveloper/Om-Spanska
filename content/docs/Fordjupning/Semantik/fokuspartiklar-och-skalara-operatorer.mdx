@@ -1,0 +1,77 @@
+---
+id: X065
+title: 'Fokuspartiklar och skalära operatörer (incluso, hasta, ni siquiera, solo)'
+description: 'Skalära fokuspartiklar: incluso, hasta, ni siquiera, solo, apenas, al menos – presupposition, hierarkier och skopusinteraktion.'
+slug: '/fordjupning/semantik/fokuspartiklar-och-skalara-operatorer'
+category: 'Fördjupning'
+suggestedLevels: ['B2', 'C1', 'C2']
+rigoros: true
+prerequisites: ["G01", "D01", "X064"]
+sources: ["RAE NGLE Sintaxis", "Manuel Leonetti: Los operadores de foco", "Ignacio Bosque"]
+---
+
+<LessonIntro
+  situation="Fördjupad semantisk och pragmatisk analys i Om-Spanskas rigorösa läge. Här kartläggs de skalära fokuspartiklarna: incluso, hasta, ni siquiera, solo, apenas och hur de projicerar implicaturer, förutsättningar och hierarkiska skalor över satsens konstituenter."
+  goals={[
+    "Identifiera fokuspartiklarnas räckvidd (skopus) över nominalfraser och verbfraser",
+    "Förstå den skalära presuppositionen hos incluso och hasta (att referenten är det minst sannolika elementet)",
+    "Hantera den negativa motpolen ni siquiera",
+    "Skilja mellan restriktivt solo/solamente och exkluderande apenas"
+  ]}
+  prerequisites={[
+    { href: "/docs/adverb/anvandning", label: "D01: Adverb" },
+    { href: "/docs/fordjupning/semantik/negation-negationskonkordans-och-npi", label: "X064: Negation och NPI" }
+  ]}
+/>
+
+## 1. Vad är en skalär fokuspartikel?
+
+Fokuspartiklar (*operadores focales*) modifierar en satsdel genom att **ordna möjliga alternativ längs en skala av sannolikhet eller förväntan**:
+
+```
+                              INCLUSO / HASTA
+    [ Låg sannolikhet / Extremfall ]  ──>  Projicerar: Om även detta mest
+     Incluso Juan vino a la fiesta.        osannolika inträffade, så gäller
+                                           påståendet garanterat alla andra!
+```
+
+---
+
+## 2. Analys av de centrala operatörerna
+
+| Partikel | Semantisk skala | Presupposition | Autentiskt exempel | Svensk översättning |
+| :--- | :--- | :--- | :--- | :--- |
+| **incluso / hasta** | Inkluderande / Skalär topp | Det påstådda elementet är det mest extrema eller oväntade. | *Hasta los niños comprendieron la lección.* | Till och med barnen förstod läxan. |
+| **ni siquiera** | Negativ skalär topp | Även det mest minimala eller självklara uteblev. | *Ni siquiera me miró a los ojos.* | Han såg mig inte ens i ögonen. |
+| **solo / solamente** | Exkluderande / Restriktiv | Alla andra alternativ i referensmängden utesluts. | *Solo Juan entregó el informe.* | Endast Juan lämnade in rapporten. |
+| **apenas** | Negativ kvantifierare / Gränsfall | Minimal marginal mot icke-existens (”knappt”). | *Apenas tiene diez años.* | Han är knappt tio år. |
+| **al menos / por lo menos**| Minimal koncession | Uppfyller ett absolut minimikrav. | *Al menos avísame si no vienes.* | Säg åtminstone till om du inte kommer. |
+
+---
+
+## 3. Skopus och Placering
+
+Fokuspartiklar binder sig till det **element som omedelbart följer dem**:
+- ***Incluso María** leyó el libro.* (Fokus på María: Till och med María läste boken).
+- *María **incluso leyó** el libro.* (Fokus på handlingen: María gick så långt som att faktiskt läsa boken).
+- *María leyó **incluso el prólogo**.* (Fokus på objektet: María läste till och med förordet).
+
+---
+
+## 4. MiniQuiz
+
+<MiniQuiz
+  questions={[
+    {
+      prompt: "Vad är presuppositionen bakom meningen 'Hasta Pedro aprobó el examen'?",
+      options: [
+          "Att Pedro var den minst sannolika personen att klara provet (om han klarade det, klarade det förmodligen alla)",
+          "Att Pedro fuskade",
+          "Att endast Pedro blev godkänd",
+          "Att provet var extremt svårt för alla utom Pedro"
+        ],
+      answer: 0,
+      explanation: "Den skalära partikeln 'hasta' (synonym till incluso) projicerar att det fokuserade ledet befinner sig i ytterkanten av sannolikhetsskalan: Pedro var den som man minst trodde skulle klara provet.",
+    }
+  ]}
+/>

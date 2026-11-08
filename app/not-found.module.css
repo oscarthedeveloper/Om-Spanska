@@ -1,23 +1,36 @@
 .page {
-  max-width: 60rem;
+  max-width: 64rem;
   margin: 0 auto;
-  padding: clamp(3rem, 10vw, 7rem) var(--s-lg) var(--s-section);
+  padding: 56px 56px 84px;
 }
 
 .title {
-  font-size: clamp(2.25rem, 6vw, 3.5rem);
-  font-weight: 340;
-  line-height: 1.04;
-  letter-spacing: -0.022em;
-  margin: var(--s-md) 0;
+  font-family: var(--font-mono);
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  font-weight: 400;
+  line-height: 1.06;
+  letter-spacing: -0.04em;
+  margin: 18px 0;
+  color: #242620;
 }
 
 .lead {
-  font-size: 1.25rem;
-  font-weight: 330;
-  line-height: 1.4;
-  max-width: 46ch;
-  margin: 0 0 var(--s-xl);
+  font-family: var(--font-mono);
+  font-size: 1rem;
+  line-height: 28px;
+  max-width: 52ch;
+  margin: 0 0 28px;
+  color: #3e4138;
 }
 
-.actions { display: flex; flex-wrap: wrap; gap: var(--s-sm); }
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+@media (max-width: 640px) {
+  .page {
+    padding: 28px 16px 56px;
+  }
+}

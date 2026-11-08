@@ -4,9 +4,9 @@ import styles from './docs.module.css';
 
 export default function DocsLayout({children}: {children: React.ReactNode}) {
   return (
-    <div className={styles.shell}>
+    <main className={styles.shell}>
       <Sidebar nodes={getSidebar('docs')} />
       {children}
-    </div>
+    </main>
   );
 }

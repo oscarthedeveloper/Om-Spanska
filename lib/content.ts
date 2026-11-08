@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import matter from 'gray-matter';
 import GithubSlugger from 'github-slugger';
+import registry from '../data/registry.json';
 import type {
   Doc,
   DocMeta,
@@ -9,6 +10,8 @@ import type {
   SidebarNode,
   BlogPost,
   BlogPostMeta,
+  RegistryLesson,
+  Category,
 } from './types';
 
 /** Sajten har två läsande sektioner. Grammatik är ren formlära;
@@ -26,12 +29,30 @@ const sectionDir = (section: SectionKey) =>
 
 const BLOG_DIR = path.join(process.cwd(), 'content', 'blog');
 
+/* ── Registeråtkomst ─────────────────────────────────────────────── */
+
+export function getRegistryCategories(): Category[] {
+  return registry.categories as Category[];
+}
+
+export function getRegistryLessons(): RegistryLesson[] {
+  return registry.lessons as RegistryLesson[];
+}
+
+export function getRegistryLessonById(id: string): RegistryLesson | undefined {
+  return (registry.lessons as RegistryLesson[]).find(l => l.id === id);
+}
+
+export function getRegistryLessonByHref(href: string): RegistryLesson | undefined {
+  return (registry.lessons as RegistryLesson[]).find(l => l.href === href);
+}
+
 /* ── Slugjämförelse ──────────────────────────────────────────────── */
 
 /** URL-segment kan komma procentkodade och med å/ä/ö i olika
  *  unicodeformer (macOS skriver NFD, editorer NFC). Jämför alltid
  *  avkodat och normaliserat. */
-function sameSlug(a: string, b: string): boolean {
+export function sameSlug(a: string, b: string): boolean {
   const clean = (s: string) => {
     let out = s;
     try {
@@ -127,6 +148,10 @@ function readDocsDir(dir: string, categoryPath: string[], base: string): DocMeta
       throw new Error(`Saknar slug i frontmatter: ${full}`);
     }
     const segments = slug.replace(/^\/+/, '').split('/').filter(Boolean);
+    const href = `${base}/${segments.join('/')}`;
+    const regItem = (registry.lessons as RegistryLesson[]).find(
+      l => l.id === data.id || l.href === href || sameSlug(l.slug, slug)
+    );
 
     const lattsamRel = full.replace(path.join(process.cwd(), 'content'), path.join(process.cwd(), 'content_lattsam'));
     let titleLattsam: string | undefined;
@@ -142,17 +167,21 @@ function readDocsDir(dir: string, categoryPath: string[], base: string): DocMeta
     }
 
     out.push({
-      title: String(data.title ?? segments[segments.length - 1]),
-      description: String(data.description ?? ''),
+      id: String(data.id ?? regItem?.id ?? entry.name.replace(/\.mdx$/, '')),
+      title: String(data.title ?? regItem?.title ?? segments[segments.length - 1]),
+      description: String(data.description ?? regItem?.requiredCoverage ?? ''),
+      category: String(data.category ?? categoryPath[0] ?? 'Grammatik'),
       slug,
       sidebar_position: Number(data.sidebar_position ?? 999),
       rigoros: Boolean(data.rigoros),
       file: path.relative(process.cwd(), full),
       segments,
-      href: `${base}/${segments.join('/')}`,
+      href,
       categoryPath,
       titleLattsam,
       descriptionLattsam,
+      suggestedLevels: regItem?.suggestedLevel ? [regItem.suggestedLevel] : undefined,
+      prerequisites: regItem?.prerequisites,
       seoTitle: data.seoTitle ? String(data.seoTitle) : undefined,
       seoDescription: data.seoDescription ? String(data.seoDescription) : undefined,
     });
@@ -221,6 +250,7 @@ function buildSidebarFor(dir: string, base: string): SidebarNode[] {
       const items = buildSidebarFor(full, base);
       nodes.push({
         kind: 'category',
+        id: path.basename(full),
         label: meta.label,
         position: meta.position,
         rigoros: Boolean(meta.rigoros || (items.length > 0 && items.every(i => i.rigoros))),
@@ -232,6 +262,8 @@ function buildSidebarFor(dir: string, base: string): SidebarNode[] {
 
     const {data} = matter(fs.readFileSync(full, 'utf8'));
     const segments = String(data.slug ?? '').replace(/^\/+/, '').split('/').filter(Boolean);
+    const href = `${base}/${segments.join('/')}`;
+    const regItem = getRegistryLessonByHref(href);
 
     const lattsamRel = full.replace(path.join(process.cwd(), 'content'), path.join(process.cwd(), 'content_lattsam'));
     let labelLattsam: string | undefined;
@@ -244,11 +276,13 @@ function buildSidebarFor(dir: string, base: string): SidebarNode[] {
 
     nodes.push({
       kind: 'link',
+      id: String(data.id ?? regItem?.id ?? entry.name.replace(/\.mdx$/, '')),
       label: String(data.title ?? entry.name.replace(/\.mdx$/, '')),
       labelLattsam,
-      href: `${base}/${segments.join('/')}`,
+      href,
       position: Number(data.sidebar_position ?? 999),
       rigoros: Boolean(data.rigoros),
+      suggestedLevel: regItem?.suggestedLevel,
     });
   }
 
@@ -268,7 +302,7 @@ export function getSidebar(section: SectionKey = 'docs'): SidebarNode[] {
   return nodes;
 }
 
-export type OrderedDoc = {label: string; href: string; rigoros?: boolean};
+export type OrderedDoc = {id?: string; label: string; href: string; rigoros?: boolean};
 
 /** Sidorna i sidomenyns ordning — grunden för föregående/nästa. */
 export function getOrderedDocs(section: SectionKey = 'docs', mode?: 'lattsam' | 'rigoros'): OrderedDoc[] {
@@ -278,7 +312,7 @@ export function getOrderedDocs(section: SectionKey = 'docs', mode?: 'lattsam' | 
       if (mode === 'lattsam' && n.rigoros) continue;
       if (n.kind === 'link') {
         const label = mode === 'lattsam' && n.labelLattsam ? n.labelLattsam : n.label;
-        flat.push({label, href: n.href, rigoros: Boolean(n.rigoros)});
+        flat.push({id: n.id, label, href: n.href, rigoros: Boolean(n.rigoros)});
       } else {
         walk(n.items);
       }
@@ -309,6 +343,16 @@ export function getDocNeighbours(section: SectionKey, href: string) {
 
 /* ── Blogg ───────────────────────────────────────────────────────── */
 
+const BLOG_MAIN_LESSON_MAP: Record<string, string> = {
+  'me-gusta-me-gustan': 'V03',
+  'verbsomgustar': 'V03',
+  'ser-permanent': 'E01',
+  'varfor-se-lo': 'R03',
+  'sambandsord': 'Y03',
+  'attbli': 'V08',
+  'attfå': 'V02',
+};
+
 let blogCache: BlogPostMeta[] | null = null;
 
 export function getAllPosts(): BlogPostMeta[] {
@@ -330,6 +374,7 @@ export function getAllPosts(): BlogPostMeta[] {
       tags: Array.isArray(data.tags) ? data.tags.map(String) : [],
       href: `/blog/${slug}`,
       file: path.relative(process.cwd(), full),
+      mainLessonId: data.mainLessonId ? String(data.mainLessonId) : BLOG_MAIN_LESSON_MAP[slug],
     });
   }
 

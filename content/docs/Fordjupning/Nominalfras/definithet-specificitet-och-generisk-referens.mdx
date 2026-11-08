@@ -1,0 +1,106 @@
+---
+id: X018
+title: 'Definithet, specificitet och generisk referens'
+description: 'Samspelet mellan definithet, specificitet och modalitet: personligt a vid specifika objekt, generiska subjekt och konjunktiv i relativsatser.'
+slug: '/fordjupning/nominalfras/definithet-specificitet-och-generisk-referens'
+category: 'Fördjupning'
+suggestedLevels: ['B2', 'C1', 'C2']
+rigoros: true
+prerequisites: ["G01", "S01", "P01", "X016"]
+sources: ["RAE NGLE Sintaxis", "Ignacio Bosque: El sustantivo sin determinación", "Leonetti: Los determinantes"]
+---
+
+<LessonIntro
+  situation="Fördjupad semantisk och syntaktisk analys i Om-Spanskas rigorösa läge. Här granskas de tre fundamentala parametrarna för nominal referens: definithet (kändhet), specificitet (existens i talarens medvetande) och generiskhet, samt hur dessa styr spanskans grammatik."
+  goals={[
+    "Skilja mellan de semantiska kategorierna definithet (bestämdhet) och specificitet",
+    "Förstå varför generiska subjekt obligatoriskt kräver bestämd artikel i spanskan (till skillnad från svenska och engelska)",
+    "Analysera hur specificitet styr differentiell objektsmarkering (personligt a)",
+    "Tillämpa sambandet mellan ospecificerad referens och konjunktiv i relativsatser"
+  ]}
+  prerequisites={[
+    { href: "/docs/substantiv/genus", label: "S01: Substantiv och artiklar" },
+    { href: "/docs/prepositioner/introduktion", label: "P01: Prepositionen a" }
+  ]}
+/>
+
+## 1. De tre referentiella dimensionerna
+
+I spansk semantik räcker det inte att skilja mellan bestämd form (*el libro*) och obestämd form (*un libro*). Tre skilda dimensioner samverkar:
+
+1. **Definithet (Definitud / Determinación):** Referenten antas vara unik och identifierbar för både talare och lyssnare (*el coche de María*).
+2. **Specificitet (Especificidad):** Referenten är en bestämd individ i talarens värld, oavsett om lyssnaren känner till den:
+   - *Specifik obestämd:* ”Jag letar efter en sekreterare (Maria, som jag känner).”
+   - *Icke-specifik obestämd:* ”Jag letar efter en sekreterare (vilken som helst som behärskar bokföring).”
+3. **Generisk referens (Referencia genérica):** Nominalfrasen refererar inte till en enskild individ, utan till hela klassen eller arten som abstrakt kategori.
+
+---
+
+## 2. Generiska nominaler: Obligatorisk artikel i spanskan
+
+En av de mest genomgående kontrastiva skillnaderna mellan spanska och germanska språk rör **generiska påståenden**. I svenskan och engelskan används nakna substantiv i plural eller singular för att tala om arter och klasser. I spanskan är **den bestämda artikeln strikt obligatorisk**:
+
+| Språk | Svensk konstruktion | Spansk obligatorisk norm | RAE-kommentar |
+| :--- | :--- | :--- | :--- |
+| **Generisk art** | *Hundar skäller.* / *Dogs bark.* | **Los perros ladran.** | *\*Perros ladran* är ogrammatiskt i standardspanska. |
+| **Abstrakta begrepp** | *Tiden är pengar.* / *Time is money.* | **El tiempo es oro.** | Substantivet kräver *el*. |
+| **Massord / Ämnesord** | *Guld är dyrt.* / *Gold is expensive.* | **El oro es caro.** | Kräver bestämd artikel som subjekt. |
+| **Allmänna preferenser** | *Jag gillar kaffe.* / *I like coffee.* | **Me gusta el café.** | Det som omtycks tar alltid bestämd artikel. |
+
+> [!IMPORTANT]
+> **Undantag vid postverbal position:** Ett naket substantiv kan i spanskan stå som subjekt om det står **efter ett oackusativt verb** (*verbo inacusativo*), men då är betydelsen existentiell, inte generisk:
+> - *Falta café.* (Det saknas kaffe).
+> - *Llegaron cartas.* (Det anlände brev).
+
+---
+
+## 3. Specificitet och Personligt *a* (Differentiell objektsmarkering)
+
+När det direkta objektet är en människa styr **specificiteten** om prepositionen *a* ska sättas ut eller inte:
+
+```
+                    BUSCO UNA SECRETARIA
+    ┌─────────────────────────┴─────────────────────────┐
+SPECIFIK REFERENS                           ICKE-SPECIFIK REFERENS
+Talaren har en bestämd person i åtanke      Vilken person som helst med kompetensen
+      │                                           │
+      ▼                                           ▼
+Busco A una secretaria.                    Busco una secretaria.
+(Kräver personligt a)                      (Inget a vid icke-specifik roll)
+```
+
+### Ytterligare kontrastiva exempel:
+- *Necesito **a un médico** (al doctor García).* (Specifik person).
+- *Necesito **un médico** urgentemente.* (Icke-specifik: vem som helst med läkarlegitimation).
+
+---
+
+## 4. Specificitet och Modusval i relativsatser
+
+Specificiteten hos nominalfrasens korrelat är den absoluta huvudregeln för valet mellan **indikativ** och **konjunktiv** i restriktiva relativsatser:
+
+| Korrelatets status | Exempel | Modus i bisatsen | Semantisk tolkning |
+| :--- | :--- | :--- | :--- |
+| **Specifik / Existerande entitet** | *Busco a una secretaria que **habla** ruso.* | **Indikativ** (*habla*) | Personen existerar och talaren vet att hon talar ryska. |
+| **Icke-specifik / Hypotetisk entitet** | *Busco una secretaria que **hable** ruso.* | **Konjunktiv** (*hable*) | Talaren efterlyser en potentiell profil; det är okänt om någon sådan finns tillgänglig. |
+| **Negerat korrelat (Icke-existens)** | *No hay nadie que **sepa** la verdad.* | **Konjunktiv** (*sepa*) | Korrelatet *nadie* saknar all referens i verkligheten. |
+
+---
+
+## 5. MiniQuiz
+
+<MiniQuiz
+  questions={[
+    {
+      prompt: "Varför tar relativsatsen konjunktiv i meningen 'Queremos contratar a un guía que conozca bien la selva'?",
+      options: [
+          "Eftersom korrelatet är icke-specifikt och hypotetiskt; man söker en profil utan att veta vem det blir",
+          "Eftersom ordet guía alltid styr konjunktiv",
+          "För att verbet contratar står i presens",
+          "Det är ett grammatiskt fel av talaren"
+        ],
+      answer: 0,
+      explanation: "När korrelatet till en relativsats betecknar en icke-specifik eller hypotetisk entitet (en guide som uppfyller vissa krav, vem det än må vara), kräver spansk syntax obligatoriskt konjunktiv (subjuntivo) i bisatsen.",
+    }
+  ]}
+/>
