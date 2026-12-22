@@ -1,18 +1,18 @@
 .window {
-  border: 1.5px solid #292b25;
+  border: 1.5px solid var(--line-strong);
   border-left: 5px solid #6b9ab0;
   border-radius: 0;
   overflow: hidden;
   margin: var(--s-lg) 0;
-  background: rgba(241, 239, 225, 0.8);
+  background: var(--surface-soft);
 }
 
 .header {
   display: flex;
   align-items: center;
   gap: var(--s-sm);
-  background: rgba(210, 227, 234, 0.78);
-  border-bottom: 1.5px solid #292b25;
+  background: var(--surface-soft);
+  border-bottom: 1.5px solid var(--line-strong);
   padding: 6px 14px;
 }
 
@@ -26,7 +26,7 @@
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.05em;
-  color: #242620;
+  color: var(--ink);
   text-transform: uppercase;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -45,3 +45,8 @@
 .content > :last-child {
   margin-bottom: 0;
 }
+
+:global(.readerTheme) .window { margin: 16px 0; border: 1px solid var(--hairline); border-radius: 4px; background: var(--surface-soft); }
+:global(.readerTheme) .header { border-color: var(--hairline); padding: 7px 12px; }
+:global(.readerTheme) .title { color: var(--ink-soft); font-size: 9px; }
+:global(.readerTheme) .content { padding: 12px; font-size: 12px; }

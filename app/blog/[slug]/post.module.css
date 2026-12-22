@@ -196,3 +196,6 @@
     padding-bottom: 20px;
   }
 }
+.running {border-color:var(--hairline);}.spread{border-color:var(--hairline);}.titlePage h1{font-family:var(--font-display);font-weight:500;}.bluePage{background:var(--brand-dark);color:var(--on-brand);border:0;border-radius:8px;}.bluePage p,.bluePage h2,.blueMeta,.blueFoot{color:inherit;}
+.bluePage > div > span { color: #fff7ed; }
+.bluePage i { color: var(--tube-yellow); }

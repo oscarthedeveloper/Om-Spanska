@@ -4,7 +4,7 @@
   border: 1.5px solid var(--line-strong);
   border-left: 4px solid var(--tube-pink-core);
   border-right: 4px solid var(--tube-yellow);
-  background: rgba(210, 227, 234, 0.32);
+  background: var(--surface-soft);
   color: var(--ink);
 }
 

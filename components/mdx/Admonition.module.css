@@ -20,7 +20,11 @@
 .body > :last-child  { margin-bottom: 0; }
 
 .note    { border-left-color: var(--ink);            background: var(--surface-soft); }
-.tip     { border-left-color: var(--success);        background: #f2faf5; }
-.info    { border-left-color: #6b4fd8;               background: #f6f3ff; }
-.caution { border-left-color: #c2571f;               background: #fff6f0; }
-.danger  { border-left-color: var(--accent-magenta); background: #fff4f8; }
+.tip     { border-left-color: var(--success);        background: var(--success-soft); }
+.info    { border-left-color: #6b4fd8;               background: var(--info-soft); }
+.caution { border-left-color: #c2571f;               background: var(--warning-soft); }
+.danger  { border-left-color: var(--accent-magenta); background: var(--error-soft); }
+
+:global(.readerTheme) .box { padding: 12px 14px; margin: 16px 0; background: var(--surface-soft); border: 1px solid var(--hairline); border-left: 2px solid var(--g-objekt); border-radius: 3px; }
+:global(.readerTheme) .info { background: var(--info-soft); border-left-color: var(--info); }
+:global(.readerTheme) .caution,:global(.readerTheme) .danger { background: var(--warning-soft); border-left-color: #d6aa8e; }

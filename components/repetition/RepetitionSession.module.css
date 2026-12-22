@@ -65,7 +65,7 @@
   line-height: 1.15;
 }
 
-.hint { color: rgba(0, 0, 0, 0.68); }
+.hint { color: var(--ink-soft); }
 
 .options {
   width: 100%;
@@ -76,7 +76,7 @@
 
 .option {
   min-height: 60px;
-  border: 1px solid rgba(0, 0, 0, 0.14);
+  border: 1px solid var(--line-strong);
   border-radius: var(--r-md);
   background: var(--canvas);
   color: var(--ink);
@@ -118,7 +118,7 @@
 .answerForm input {
   width: 100%;
   min-height: 62px;
-  border: 1px solid rgba(0, 0, 0, 0.18);
+  border: 1px solid var(--line-strong);
   border-radius: var(--r-md);
   background: var(--canvas);
   color: var(--ink);
@@ -141,7 +141,7 @@
 .accents button {
   width: 38px;
   height: 34px;
-  border: 1px solid rgba(0, 0, 0, 0.14);
+  border: 1px solid var(--line-strong);
   border-radius: var(--r-sm);
   background: var(--canvas);
   color: var(--ink);
@@ -200,68 +200,68 @@
 }
 
 .hero h1 {
-  font-family: var(--font-mono);
+  font-family: var(--font-display);
   font-weight: 400;
   letter-spacing: -0.045em;
-  color: #242620;
+  color: var(--ink);
 }
 
 .progress {
-  border: 1px solid #292b25;
+  border: 1px solid var(--line-strong);
   border-radius: 0;
-  background: rgba(210, 227, 234, 0.55);
+  background: var(--surface-soft);
 }
 
 .progress span {
   border-radius: 0;
-  background: #d86b7c;
+  background: var(--tube-pink-core);
 }
 
 .session {
-  border: 1.5px solid #292b25;
-  border-left: 6px solid #d86b7c;
+  border: 1.5px solid var(--line-strong);
+  border-left: 6px solid var(--tube-pink-core);
   border-radius: 0;
-  background-color: rgba(241, 239, 225, 0.78);
+  background-color: var(--surface-soft);
 }
 
 .session h2 {
-  font-family: var(--font-mono);
+  font-family: var(--font-display);
   font-weight: 700;
-  background: rgba(210, 227, 234, 0.75);
-  border: 1px solid #292b25;
+  background: var(--surface-soft);
+  border: 1px solid var(--line-strong);
   padding: 10px 14px;
-  color: #242620;
+  color: var(--ink);
 }
 
 .option {
-  border: 1px solid #292b25;
-  border-left: 4px solid #ede63b;
+  border: 1px solid var(--line-strong);
+  border-left: 4px solid var(--tube-yellow);
   border-radius: 0;
-  background: rgba(241, 239, 225, 0.85);
+  background: var(--surface-soft);
   font-family: var(--font-mono);
 }
 
 .option:hover {
-  background: rgba(237, 230, 59, 0.58);
+  background: var(--surface-soft);
 }
 
 .option > span {
   border-radius: 0;
-  border: 1px solid #292b25;
-  background: rgba(210, 227, 234, 0.8);
+  border: 1px solid var(--line-strong);
+  background: var(--surface-soft);
 }
 
 .answerForm input {
-  border: 1.5px solid #292b25;
+  border: 1.5px solid var(--line-strong);
   border-radius: 0;
-  background: #faf8ef;
+  background: var(--surface);
   font-family: var(--font-mono);
 }
 
 .accents button {
-  border: 1px solid #292b25;
+  border: 1px solid var(--line-strong);
   border-radius: 0;
-  background: rgba(210, 227, 234, 0.75);
+  background: var(--surface-soft);
   font-family: var(--font-mono);
 }
 

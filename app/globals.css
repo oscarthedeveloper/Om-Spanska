@@ -1,82 +1,82 @@
 /* ═══════════════════════════════════════════════════════════════════
    Om Spanska — designsystem
-   Ett digitalt referensverk: papper, trycksvärta och marginalanteckningar.
+   Modern spansk färgpalett, digital struktur och luftig typografi.
    ═══════════════════════════════════════════════════════════════════ */
 
 /* ─── 1. TOKENS ─────────────────────────────────────────────────── */
 
 :root {
-  --ink:            #2b2d27;
-  --canvas:         #f2f0e4;
-  --inverse-canvas: #2b2d27;
-  --inverse-ink:    #f2f0e4;
-  --hairline:       #9dbba3;
-  --hairline-soft:  #c6d8c9;
-  --surface-soft:   #e9e7d9;
-  --muted:          #5a5d52;
+  --ink: #24281f;
+  --canvas: #fefefb;
+  --inverse-canvas: #21191b;
+  --inverse-ink: #fffdf9;
+  --hairline: #292f2115;
+  --hairline-soft: #292f210c;
+  --surface-soft: #f1f2ea;
+  --muted: #7c836f;
 
-  --flavin-blue:    #d3e4eb;
-  --flavin-pink:    #d96c7d;
-  --flavin-yellow:  #eee73e;
-  --grid-green:     rgba(110, 152, 122, 0.36);
+  --flavin-blue: #f8eee8;
+  --flavin-pink: #e35846;
+  --flavin-yellow: #f3bf43;
+  --grid-green: transparent;
 
-  /* Flavin coordinate-paper aliases used across pages and tools */
-  --tube-daylight:      #d3e4eb;
-  --bar-blue:           #d3e4eb;
-  --blue:               #d3e4eb;
-  --tube-pink:          #d96c7d;
-  --tube-pink-core:     #d96c7d;
-  --tube-pink-deep:     #b83d52;
-  --tube-pink-soft:     rgba(217, 108, 125, 0.16);
-  --tube-yellow:        #eee73e;
-  --tube-yellow-soft:   rgba(238, 231, 62, 0.38);
-  --rule-blueprint:     #2b2d27;
-  --line-strong:        #2b2d27;
-  --navy:               #2b2d27;
-  --rule:               rgba(43, 45, 39, 0.28);
-  --line:               rgba(43, 45, 39, 0.28);
+  /* Compatibility aliases for existing pages and exercise components. */
+  --tube-daylight: #f8eee8;
+  --bar-blue: #f8eee8;
+  --blue: #f8eee8;
+  --tube-pink: #e35846;
+  --tube-pink-core: #e35846;
+  --tube-pink-deep: #a93135;
+  --tube-pink-soft: #d7b4a52e;
+  --tube-yellow: #f3bf43;
+  --tube-yellow-soft: #e7d59b52;
+  --rule-blueprint: #e6dedd;
+  --line-strong: #292f2133;
+  --navy:               #21191b;
+  --rule: #e6dedd;
+  --line: #e6dedd;
   --grid-celadon-strong: #6e987a;
-  --paper:              rgba(242, 240, 228, 0.52);
-  --paper-elevated:     rgba(247, 245, 234, 0.72);
-  --ink-soft:           #3c3f36;
-  --ink-muted:          #5a5d52;
-  --font-display:       'Courier New', Courier, monospace;
+  --paper: #fffdf9;
+  --paper-elevated: #ffffff;
+  --ink-soft: #62685b;
+  --ink-muted: #7c836f;
+  --font-display: 'IBM Plex Sans', sans-serif;
 
-  --block-lime:     #e6ecd8;
-  --block-lilac:    #d3e4eb;
-  --block-cream:    #ebe8d6;
-  --block-pink:     #f2d8dc;
-  --block-mint:     #dce9df;
-  --block-coral:    #f2d8dc;
-  --block-navy:     #2b2d27;
+  --block-lime: #edf1e8;
+  --block-lilac: #f3eeee;
+  --block-cream: #fff1ce;
+  --block-pink: #f9e8e4;
+  --block-mint: #e7f0e9;
+  --block-coral: #f9e8e4;
+  --block-navy: #35131c;
 
-  --accent-magenta: #c44b5e;
+  --accent-magenta: #a93135;
   --success:        #346f4a;
 
   /* Pedagogiska markörer — mörka varianter av blockfärgerna, valda för
      att klara kontrastkravet mot vitt. Bär grammatisk betydelse och är
      medvetet skilda från gränssnittets palett. */
-  --g-subjekt:    #264b73;
+  --g-subjekt:    #6a45a1;
   --g-verb:       #b03048;
   --g-objekt:     #1e6650;
   --g-bindeord:   #6c3a7a;
   --g-konjunktiv: #2d633b;
 
-  /* Systemtypsnitt: inga externa fontanrop eller layoutskiften vid fontladdning. */
-  --font-sans: 'Courier New', Courier, monospace;
+  /* IBM Plex Sans is self-hosted; serif and monospace keep their distinct roles. */
+  --font-sans: 'IBM Plex Sans', sans-serif;
   --font-serif: Georgia, 'Times New Roman', serif;
-  --accent: #c44b5e;
-  --archive-green: #3c5c47;
-  --grid-line: rgba(110, 152, 122, 0.36);
-  --marker: #eee73e;
+  --accent: #927348;
+  --archive-green: #6b393b;
+  --grid-line: transparent;
+  --marker: #f3bf43;
   --font-mono: 'Courier New', Courier, monospace;
 
   --r-xs: 2px;
-  --r-sm: 2px;
-  --r-md: 2px;
-  --r-lg: 2px;
-  --r-xl: 2px;
-  --r-pill: 2px;
+  --r-sm: 4px;
+  --r-md: 8px;
+  --r-lg: 12px;
+  --r-xl: 16px;
+  --r-pill: 4px;
   --r-full: 9999px;
 
   --s-xxs: 4px;
@@ -88,8 +88,9 @@
   --s-xxl: 48px;
   --s-section: 96px;
 
-  --navbar-height: 64px;
+  --navbar-height: 74px;
   --content-width: 1280px;
+  --brand-dark: #292f24;
 }
 
 /* ─── 2. BAS ────────────────────────────────────────────────────── */
@@ -107,9 +108,7 @@ html {
 body {
   margin: 0;
   background-color: var(--canvas);
-  background-image:
-    linear-gradient(var(--grid-green) 1px, transparent 1px),
-    linear-gradient(90deg, var(--grid-green) 1px, transparent 1px);
+  background-image: none;
   background-size: 28px 28px;
   color: var(--ink);
   font-family: var(--font-sans);
@@ -685,149 +684,36 @@ html[data-grammar-mode="rigoros"] .lattsam-only {
   display: none !important;
 }
 
-/* ─── 9. DET GEMENSAMMA KOORDINAT- OCH LYSKÄLLESPRÅKET ──────────── */
-#innehall {
-  position: relative;
-  min-height: calc(100vh - 300px);
-  padding-inline: 68px;
-}
 
-#innehall::before,
-#innehall::after {
-  content: '';
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  width: 68px;
-  pointer-events: none;
-  z-index: 10;
-}
+/* Contemporary Spain: warm white, oxblood, coral and saffron. */
 
-#innehall::before {
-  left: 0;
-  background: linear-gradient(
-    90deg,
-    var(--flavin-yellow) 0px,
-    var(--flavin-yellow) 6px,
-    #292b25 6px,
-    #292b25 7.5px,
-    rgba(237, 230, 59, 0.14) 7.5px,
-    rgba(237, 230, 59, 0.14) 34px,
-    #292b25 34px,
-    #292b25 35.5px,
-    transparent 35.5px,
-    transparent 61px,
-    rgba(41, 43, 37, 0.65) 61px,
-    rgba(41, 43, 37, 0.65) 62px,
-    var(--flavin-pink) 62px,
-    var(--flavin-pink) 68px
-  );
-}
+body { background:#fffdf9; background-image:none; font-family:var(--font-sans); font-size:17px; line-height:1.65; }
+h1,h2 { font-family:var(--font-display); font-weight:500; letter-spacing:-.05em; }
+h3,h4 { letter-spacing:-.025em; }
+#innehall { max-width:1600px; margin:auto; padding:24px 40px 0; min-height:65vh; }
+#innehall::before,#innehall::after { display:none; }
+.pillButton { font:600 .88rem/1.3 var(--font-sans); padding:13px 20px; min-height:46px; border-radius:4px; border:1px solid var(--hairline); box-shadow:none; }
+.pillButton--primary { background:var(--accent); color:#fff; border-color:var(--accent); }
+.pillButton--primary:hover { background:#84242b; color:#fff; }
+.pillButton--secondary,.pillButton--onColor { background:#fff; color:var(--ink); }
+.eyebrow { font-size:.78rem; }
+.mdxContent { font-family:var(--font-sans); font-size:1.05rem; line-height:1.85; }
+.mdxContent h2 { font-family:var(--font-display); font-size:1.7rem; font-weight:500; background:transparent; border-bottom:0; border-top:1px solid var(--hairline); padding:24px 0 0; margin-top:48px; }
+.mdxContent h3 { font-family:var(--font-display); font-size:1.2rem; }
+.mdxContent table { font-size:.95rem; }
+.mdxContent th { background:var(--surface-soft); font:600 .8rem/1.5 var(--font-sans); }
+.mdxContent td { border-bottom:1px solid var(--hairline-soft); }
+.tableScroll { border:1px solid var(--hairline); background:var(--surface); border-radius:8px; }
+.custom-quote { border:0; border-left:3px solid var(--tube-yellow); background:var(--surface-soft); border-radius:0 6px 6px 0; }
+.regelruta { border:1px solid var(--hairline); border-left:3px solid var(--accent); background:var(--tube-pink-soft); }
+.mdxHighlight { background:linear-gradient(transparent 60%,#f3bf4370 60%); }
+input,textarea,select { accent-color:var(--accent); }
+:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+::selection { background:#f3bf4370; color:var(--ink); }
+@media(max-width:720px) { #innehall { padding:16px 16px 0; } body {font-size:16px;} }
+@media print { body {background:white;} body > header,body > footer {display:none;} }
 
-#innehall::after {
-  right: 0;
-  background: linear-gradient(
-    270deg,
-    var(--flavin-yellow) 0px,
-    var(--flavin-yellow) 6px,
-    #292b25 6px,
-    #292b25 7.5px,
-    rgba(237, 230, 59, 0.14) 7.5px,
-    rgba(237, 230, 59, 0.14) 34px,
-    #292b25 34px,
-    #292b25 35.5px,
-    transparent 35.5px,
-    transparent 61px,
-    rgba(41, 43, 37, 0.65) 61px,
-    rgba(41, 43, 37, 0.65) 62px,
-    var(--flavin-pink) 62px,
-    var(--flavin-pink) 68px
-  );
-}
+/* Landscape edition: quiet surfaces, transparent controls, editorial headlines. */
 
-@media (max-width: 720px) {
-  #innehall {
-    padding-inline: 16px;
-  }
-  #innehall::before,
-  #innehall::after {
-    width: 16px;
-  }
-  #innehall::before {
-    background: linear-gradient(
-      90deg,
-      var(--flavin-yellow) 0px,
-      var(--flavin-yellow) 5px,
-      #292b25 5px,
-      #292b25 6px,
-      transparent 6px,
-      transparent 11px,
-      var(--flavin-pink) 11px,
-      var(--flavin-pink) 16px
-    );
-  }
-  #innehall::after {
-    background: linear-gradient(
-      270deg,
-      var(--flavin-yellow) 0px,
-      var(--flavin-yellow) 5px,
-      #292b25 5px,
-      #292b25 6px,
-      transparent 6px,
-      transparent 11px,
-      var(--flavin-pink) 11px,
-      var(--flavin-pink) 16px
-    );
-  }
-}
-
-button, input, select, textarea { font: inherit; }
-button, a, input { -webkit-tap-highlight-color: transparent; }
-.pillButton {
-  font-family: var(--font-mono);
-  font-size: 0.82rem;
-  border: 1.5px solid var(--ink);
-  border-radius: 0;
-  letter-spacing: 0;
-  min-height: 38px;
-  padding: 6px 16px;
-}
-.pillButton--primary {
-  background: rgba(237, 230, 59, 0.85);
-  color: var(--ink);
-  border-left: 6px solid var(--flavin-pink);
-  font-weight: 700;
-}
-.pillButton--primary:hover {
-  background: var(--flavin-yellow);
-  color: var(--ink);
-}
-.pillButton--secondary {
-  background: rgba(210, 227, 234, 0.82);
-  color: var(--ink);
-  border-left: 5px solid var(--ink);
-  box-shadow: none;
-}
-.pillButton--secondary:hover {
-  background: var(--flavin-yellow);
-  color: var(--ink);
-}
-.eyebrow { font-size: .72rem; letter-spacing: .06em; }
-.mdxContent { line-height: 1.75; }
-.mdxContent h2 { font-family: var(--font-mono); font-weight: 700; letter-spacing: -0.02em; }
-.mdxContent h3 { font-family: var(--font-mono); font-size: 1.15rem; }
-.tableScroll { border: 1px solid var(--ink); border-left: 5px solid var(--flavin-pink); border-radius: 0; background: rgba(241, 239, 225, 0.65); }
-.mdxContent table { border-block: 0; }
-.mdxContent th { background: rgba(210, 227, 234, 0.68); font-family: var(--font-mono); font-size: .76rem; text-transform: uppercase; border-bottom: 1px solid var(--ink); }
-.mdxContent td { border-bottom: 1px dotted rgba(41, 43, 37, 0.38); }
-.mdxHighlight { background: linear-gradient(transparent 45%, var(--flavin-yellow) 45%, var(--flavin-yellow) 92%, transparent 92%); padding: 0 .1em; border-radius: 0; }
-.regelruta { border: 1.5px solid var(--ink); border-left: 5px solid var(--flavin-pink); text-align: left; background: rgba(211, 228, 235, 0.45); font-family: var(--font-mono); border-radius: 0; }
-.custom-quote { border-left: 4px solid var(--flavin-yellow); border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); background: rgba(242, 240, 228, 0.72); border-radius: 0; }
-.custom-quote [lang="es"] { font-weight: 700; }
-.subject-box { border: 1px solid var(--ink); border-left: 4px solid var(--flavin-blue); background: rgba(210, 227, 234, 0.48); border-radius: 0; }
-@media print {
-  body { background: white; color: black; }
-  header, footer, .skipLink { display: none !important; }
-  a { text-decoration: none; }
-  .mdxContent { font-size: 11pt; }
-}
+body { background: var(--canvas); }
+#innehall:has(.landscapeHero) { max-width: none; padding: 16px 0 0; }

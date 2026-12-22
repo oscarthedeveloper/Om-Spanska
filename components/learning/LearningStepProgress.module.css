@@ -39,3 +39,9 @@
   .nextLink { text-align: left; }
 }
 
+
+:global(.readerTheme) .card { margin-top: 32px; padding: 16px; border: 1px solid var(--hairline); border-radius: 5px; background: var(--surface-soft); grid-template-columns: minmax(0, 1fr); gap: 14px; }
+:global(.readerTheme) .copy h2 { font-size: 14px; color: var(--accent); }
+:global(.readerTheme) .copy p:last-child { font-size: 12px; color: var(--ink-soft); }
+:global(.readerTheme) .actions { align-items: flex-start; }
+:global(.readerTheme) .nextLink { font-size: 11px; color: var(--ink-soft); }

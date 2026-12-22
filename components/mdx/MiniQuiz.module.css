@@ -27,7 +27,7 @@
 }
 
 .counter {
-  color: rgba(0, 0, 0, 0.62);
+  color: var(--ink-soft);
   font-variant-numeric: tabular-nums;
 }
 
@@ -51,7 +51,7 @@
   gap: var(--s-sm);
   min-height: 56px;
   padding: 12px 14px;
-  border: 1px solid rgba(0, 0, 0, 0.14);
+  border: 1px solid var(--line-strong);
   border-radius: var(--r-md);
   background: var(--canvas);
   color: var(--ink);
@@ -152,46 +152,46 @@
 }
 /* Flavin Coordinate-Grid MiniQuiz */
 .quiz {
-  border: 1.5px solid #292b25;
-  border-left: 6px solid #d86b7c;
+  border: 1.5px solid var(--line-strong);
+  border-left: 6px solid var(--tube-pink-core);
   border-radius: 0;
-  background-color: rgba(241, 239, 225, 0.8);
+  background-color: var(--surface-soft);
 }
 
 .topline {
-  background: rgba(210, 227, 234, 0.78);
+  background: var(--surface-soft);
   padding: 6px 12px;
-  border: 1px solid #292b25;
+  border: 1px solid var(--line-strong);
 }
 
 .eyebrow {
-  color: #b5485a;
+  color: var(--tube-pink-deep);
   font-weight: 700;
 }
 
 .prompt {
   font-family: var(--font-mono);
   font-weight: 700;
-  color: #242620;
+  color: var(--ink);
 }
 
 .option {
-  border: 1px solid #292b25;
-  border-left: 4px solid #ede63b;
+  border: 1px solid var(--line-strong);
+  border-left: 4px solid var(--tube-yellow);
   border-radius: 0;
-  background: rgba(241, 239, 225, 0.9);
+  background: var(--surface-soft);
   font-family: var(--font-mono);
 }
 
 .option:hover:not(:disabled) {
-  background: rgba(237, 230, 59, 0.62);
+  background: var(--surface-soft);
   transform: none;
 }
 
 .optionLetter {
   border-radius: 0;
-  border: 1px solid #292b25;
-  background: rgba(210, 227, 234, 0.8);
+  border: 1px solid var(--line-strong);
+  background: var(--surface-soft);
 }
 
 @media (max-width: 640px) {
@@ -207,3 +207,17 @@
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
   }
 }
+
+/* Compact reading-room presentation; answer logic and semantic states are shared. */
+:global(.readerTheme) .quiz { margin: 26px 0 18px; padding: 16px; gap: 14px; border: 1px solid var(--hairline); border-left: 2px solid var(--accent); border-radius: 5px; background: var(--surface-soft); }
+:global(.readerTheme) .topline { border: 0; padding: 0; gap: 10px; }
+:global(.readerTheme) .eyebrow,:global(.readerTheme) .counter { color: var(--ink-soft); font-size: 9px; }
+:global(.readerTheme) .prompt { font: 600 14px/1.5 var(--font-sans); color: var(--ink); }
+:global(.readerTheme) .options { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+:global(.readerTheme) .option { min-height: 40px; padding: 9px 10px; border: 1px solid var(--hairline); border-radius: 4px; background: var(--surface-inset); color: var(--ink); font: 12px/1.5 var(--font-sans); }
+:global(.readerTheme) .optionLetter { width: 22px; height: 22px; border: 0; background: var(--surface-active); }
+:global(.readerTheme) .optionCorrect { border-color: var(--success); box-shadow: none; background: var(--success-soft); }
+:global(.readerTheme) .optionWrong { border-color: var(--error); box-shadow: none; background: var(--error-soft); }
+:global(.readerTheme) .feedback { font-size: 12px; padding: 12px; color: var(--ink); }
+:global(.readerTheme) .feedbackCorrect { background: var(--success-soft); }
+:global(.readerTheme) .feedbackWrong { background: var(--error-soft); }

@@ -12,6 +12,7 @@ import {
 import {GRAMMAR_LINKS, PRACTICE_LINKS} from '@/lib/navigation';
 import SearchDialog from './SearchDialog';
 import GrammarModeToggle from './GrammarModeToggle';
+import ThemeToggle from './theme/ThemeToggle';
 import styles from './Navbar.module.css';
 
 type OpenMenu = 'grammar' | 'practice' | null;
@@ -100,6 +101,10 @@ export default function Navbar() {
                 )}
               </li>
 
+              <li>
+                <Link href="/larstig" className={pathname.startsWith('/larstig') ? styles.linkActive : styles.link}>Lärstigen</Link>
+              </li>
+
               <li className={styles.dropdown} data-nav-dropdown>
                 <button
                   type="button"
@@ -130,6 +135,7 @@ export default function Navbar() {
 
           <div className={styles.actions}>
             <GrammarModeToggle />
+            <ThemeToggle />
             <button
               type="button"
               className={styles.searchBtn}

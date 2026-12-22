@@ -2,9 +2,9 @@
   margin: var(--s-md) 0 var(--s-lg);
   padding: 14px 18px;
   border-radius: 0;
-  background: rgba(210, 227, 234, 0.72);
-  border: 1.5px solid #292b25;
-  border-left: 5px solid #d86b7c;
+  background: var(--surface-soft);
+  border: 1.5px solid var(--line-strong);
+  border-left: 5px solid var(--tube-pink-core);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -24,10 +24,10 @@
   font-size: 0.72rem;
   font-weight: 700;
   padding: 3px 8px;
-  background: #ede63b;
-  border: 1px solid #292b25;
+  background: var(--tube-yellow-soft);
+  border: 1px solid var(--line-strong);
   border-radius: 0;
-  color: #242620;
+  color: var(--ink);
   white-space: nowrap;
 }
 
@@ -35,15 +35,15 @@
   margin: 0;
   font-family: var(--font-mono);
   font-size: 0.84rem;
-  color: #2f312a;
+  color: var(--ink);
   line-height: 1.45;
 }
 
 .button {
-  border: 1px solid #292b25;
-  border-left: 4px solid #ede63b;
-  background: #292b25;
-  color: #f1efe1;
+  border: 1px solid var(--line-strong);
+  border-left: 4px solid var(--tube-yellow);
+  background: var(--button-bg);
+  color: var(--on-brand);
   font-family: var(--font-mono);
   font-size: 0.78rem;
   font-weight: 700;
@@ -55,6 +55,11 @@
 }
 
 .button:hover {
-  background: #ede63b;
-  color: #242620;
+  background: var(--tube-yellow-soft);
+  color: var(--ink);
 }
+
+:global(.readerTheme) .banner { margin: 16px 0; padding: 10px 12px; gap: 10px; border: 1px solid var(--hairline); border-radius: 4px; background: var(--surface-soft); }
+:global(.readerTheme) .text { color: var(--ink-soft); font: 11px/1.5 var(--font-sans); }
+:global(.readerTheme) .badge { border: 0; border-radius: 3px; font-size: 9px; background: var(--mark-bg); color: var(--mark-text); }
+:global(.readerTheme) .button { border: 1px solid var(--hairline); background: transparent; color: var(--ink); border-radius: 4px; font: 10px var(--font-sans); }

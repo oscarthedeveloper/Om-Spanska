@@ -1,0 +1,1170 @@
+[
+  {
+    "number": 1,
+    "title": "Livet på bondestenåldern",
+    "category": "Forntiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-001.jpg",
+    "url": "https://app.begreppa.se/videos/historia/forntiden/livet-pa-bondestenaldern",
+    "image_hash": "968b39b2f83fc02392beedfb670400910385a3718b7c7ec76a6c7636358e80c6"
+  },
+  {
+    "number": 2,
+    "title": "Vad hände under istiden?",
+    "category": "Forntiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-002.jpg",
+    "url": "https://app.begreppa.se/videos/historia/forntiden/vad-hande-under-istiden",
+    "image_hash": "88ce6e6b9174c57684c70d550b8ccaff1b70189c507852c5ee7defc89f23955c"
+  },
+  {
+    "number": 3,
+    "title": "Var kommer vi människor ifrån?",
+    "category": "Forntiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-003.jpg",
+    "url": "https://app.begreppa.se/videos/historia/forntiden/var-kommer-vi-manniskor-ifran",
+    "image_hash": "7fa1248ad87924e711671643a7ecbd44d634c90f244266c7e6486598cda7dda6"
+  },
+  {
+    "number": 4,
+    "title": "Livet på jägarstenåldern",
+    "category": "Forntiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-004.jpg",
+    "url": "https://app.begreppa.se/videos/historia/forntiden/livet-pa-jagarstenaldern",
+    "image_hash": "52b86de3e4c2bb47e8e8e7b9b455ef80447129054ef8108b29a9165558c248d1"
+  },
+  {
+    "number": 5,
+    "title": "Livet på bronsåldern",
+    "category": "Forntiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-005.jpg",
+    "url": "https://app.begreppa.se/videos/historia/forntiden/livet-pa-bronsaldern",
+    "image_hash": "3dc95238f9afbb372ef92d7e74923d1674a944881d9d64b4fd7361f7c2a422f2"
+  },
+  {
+    "number": 6,
+    "title": "Livet på järnåldern",
+    "category": "Forntiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-006.jpg",
+    "url": "https://app.begreppa.se/videos/historia/forntiden/livet-pa-jarnaldern",
+    "image_hash": "7b83569e69e3b17467f7453c96f95fcc8623cf8dfbe9d85b67552a0306ba54e6"
+  },
+  {
+    "number": 7,
+    "title": "Flodkulturerna",
+    "category": "Högkulturer",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-007.jpg",
+    "url": "https://app.begreppa.se/videos/historia/h%C3%B6gkulturer/flodkulturerna",
+    "image_hash": "f0cd2c88b4bbc83ffd249c6a1946248059d1d275cacbea794f19e953d566656a"
+  },
+  {
+    "number": 8,
+    "title": "Mayafolket",
+    "category": "Högkulturer",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-008.jpg",
+    "url": "https://app.begreppa.se/videos/historia/h%C3%B6gkulturer/maya",
+    "image_hash": "9426bee2e9b227c722256701f6932a698cb7d329ccca001f7fcd02ca42113eba"
+  },
+  {
+    "number": 9,
+    "title": "Aztekerna",
+    "category": "Högkulturer",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-009.jpg",
+    "url": "https://app.begreppa.se/videos/historia/h%C3%B6gkulturer/Aztekerna",
+    "image_hash": "f8b749381fdf02913a55ce874dcdfffb0ce9439cbb4aa8040a84d70047b2f310"
+  },
+  {
+    "number": 10,
+    "title": "Inkariket",
+    "category": "Högkulturer",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-010.jpg",
+    "url": "https://app.begreppa.se/videos/historia/h%C3%B6gkulturer/inkariket",
+    "image_hash": "51c80c9d4083b101e5b038d2aacae44060995bf27427fcd11a0101206fe34ded"
+  },
+  {
+    "number": 11,
+    "title": "Machu Picchu",
+    "category": "Högkulturer",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-011.jpg",
+    "url": "https://app.begreppa.se/videos/historia/h%C3%B6gkulturer/machu-picchu",
+    "image_hash": "8c415e36479b9adbd4e9809d7ea0addc8f38ebbd208c1f12851e2d2ae17e4675"
+  },
+  {
+    "number": 12,
+    "title": "Högkultur",
+    "category": "Högkulturer",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-012.jpg",
+    "url": "https://app.begreppa.se/videos/historia/h%C3%B6gkulturer/hogkultur",
+    "image_hash": "4c1c69affba771b2252f2072d62c60c0aade3d4fb046a431c8fecbe92c8a9521"
+  },
+  {
+    "number": 13,
+    "title": "Circus Maximus",
+    "category": "Antiken",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-013.jpg",
+    "url": "https://app.begreppa.se/videos/historia/antiken/circus-maximus",
+    "image_hash": "850e4cfc235c4801c7addcbe5a15f75d5fdf9240a4376dc88ae9c0bef8f77ce0"
+  },
+  {
+    "number": 14,
+    "title": "Pnyx",
+    "category": "Antiken",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-014.jpg",
+    "url": "https://app.begreppa.se/videos/historia/antiken/pnyx",
+    "image_hash": "575ae8f989bfb1581bf3b84d5dec5799b40e924dbe38cc75235dc4d8dcb58815"
+  },
+  {
+    "number": 15,
+    "title": "Antikens Grekland",
+    "category": "Antiken",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-015.jpg",
+    "url": "https://app.begreppa.se/videos/historia/antiken/antikens-grekland",
+    "image_hash": "964b119cab7093e40d33c84f70f400242debc1e1b007d0597a25fa813e0937f4"
+  },
+  {
+    "number": 16,
+    "title": "Parthenon",
+    "category": "Antiken",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-016.jpg",
+    "url": "https://app.begreppa.se/videos/historia/antiken/parthenon",
+    "image_hash": "e8555d2bb34f6063d22787579347490654efcf091f31fec62d21d6767304ace5"
+  },
+  {
+    "number": 17,
+    "title": "Romarriket",
+    "category": "Antiken",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-017.jpg",
+    "url": "https://app.begreppa.se/videos/historia/antiken/romarriket",
+    "image_hash": "2ac89ddc64b0eef1260a000fd460012091a1bc2fe7d325ecd367db7b45ff64de"
+  },
+  {
+    "number": 18,
+    "title": "Colosseum",
+    "category": "Antiken",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-018.jpg",
+    "url": "https://app.begreppa.se/videos/historia/antiken/colosseum",
+    "image_hash": "97f0f5dbd53581867f0521938a5a6e45cc8c4cc39f85ee9fc6bcb9eac7c2c722"
+  },
+  {
+    "number": 19,
+    "title": "Pompeji",
+    "category": "Antiken",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-019.jpg",
+    "url": "https://app.begreppa.se/videos/historia/antiken/pompeii",
+    "image_hash": "3a6a6c6893f6d1d5f582a374f0bf4fd30ba4ebcaa02e184e1a9c0fee20a00189"
+  },
+  {
+    "number": 20,
+    "title": "Vad hände i Norden under vikingatiden?",
+    "category": "Vikingatiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-020.jpg",
+    "url": "https://app.begreppa.se/videos/historia/vikingatiden/vad-hande-i-norden-under-vikingatiden",
+    "image_hash": "4c79476c019e99c352a6e63f64331cd4b0d62826d7debd93aee164af84d450ab"
+  },
+  {
+    "number": 21,
+    "title": "Livet i vikingabyn",
+    "category": "Vikingatiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-021.jpg",
+    "url": "https://app.begreppa.se/videos/historia/vikingatiden/livet-i-vikingabyn",
+    "image_hash": "9abd6b4ebf0d67e2e173f3a092425a9026361568814cd3a4ea51e8d4f0fdbbdb"
+  },
+  {
+    "number": 22,
+    "title": "Vikingafärden",
+    "category": "Vikingatiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-022.jpg",
+    "url": "https://app.begreppa.se/videos/historia/vikingatiden/vikingafarden",
+    "image_hash": "73f1849760c71290ce645b75862a9d28a4baf063c4903b95a55ff8dd158d6a12"
+  },
+  {
+    "number": 23,
+    "title": "Källor från vikingatiden",
+    "category": "Vikingatiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-023.jpg",
+    "url": "https://app.begreppa.se/videos/historia/vikingatiden/kallor-fran-vikingatiden",
+    "image_hash": "f315d009b3bbf728a2a71b5665b63f547aa2aca81f73c3cbb5c28f88581a271e"
+  },
+  {
+    "number": 24,
+    "title": "Vad hände i Sverige under medeltiden?",
+    "category": "Medeltiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-024.jpg",
+    "url": "https://app.begreppa.se/videos/historia/medeltiden/vad-hande-i-sverige-under-medeltiden",
+    "image_hash": "744a72a20f72e103c2880f18354fbc037f7472528b3a90cbcc0cfa4adf6d208d"
+  },
+  {
+    "number": 25,
+    "title": "Medeltiden i Sverige - Kyrkans roll i samhället",
+    "category": "Medeltiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-025.jpg",
+    "url": "https://app.begreppa.se/videos/historia/medeltiden/medeltiden-i-sverige-kyrkans-roll-i-samhallet",
+    "image_hash": "feae3841581f5d7da6e4e84f85a410f34569c3833238e637b1968be080fdcda8"
+  },
+  {
+    "number": 26,
+    "title": "Medeltiden i Sverige - Kungarna och Drottning Margareta",
+    "category": "Medeltiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-026.jpg",
+    "url": "https://app.begreppa.se/videos/historia/medeltiden/medeltiden-i-sverige-kungarna-och-drottning-margareta",
+    "image_hash": "589bb3a6508a20063e48de47406d013eeb3bf7179055205890aef3b00a264a35"
+  },
+  {
+    "number": 27,
+    "title": "Medeltiden i Sverige - Livet i byn och staden",
+    "category": "Medeltiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-027.jpg",
+    "url": "https://app.begreppa.se/videos/historia/medeltiden/medeltiden-i-sverige-livet-i-byn-och-staden",
+    "image_hash": "3b5a7068685655af83329be5fc7018a38bf0d8df332c131c86420a7230437a4c"
+  },
+  {
+    "number": 28,
+    "title": "De första kristna kungarna",
+    "category": "Medeltiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-028.jpg",
+    "url": "https://app.begreppa.se/videos/historia/medeltiden/de-forsta-kristna-kungarna",
+    "image_hash": "c23967f39be744ee4bf1a6d23e2e7b505525895b40518dda2e3a9e296e75ff71"
+  },
+  {
+    "number": 29,
+    "title": "Vad hände i Sverige under Vasatiden?",
+    "category": "Vasatiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-029.jpg",
+    "url": "https://app.begreppa.se/videos/historia/vasatiden/vad-hande-i-sverige-under-vasatiden",
+    "image_hash": "cff0e92aa6d1fae648e41267e584efac28de47710b057a52a02da8a41ed2bcf7"
+  },
+  {
+    "number": 30,
+    "title": "Gustav Vasa",
+    "category": "Vasatiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-030.jpg",
+    "url": "https://app.begreppa.se/videos/historia/vasatiden/gustav-vasa",
+    "image_hash": "02fafe972ba14eaf7edcd8ac3d04874a678009fec6e324f48747eb4fde1f4a6c"
+  },
+  {
+    "number": 31,
+    "title": "Vasatiden - Reformationen",
+    "category": "Vasatiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-031.jpg",
+    "url": "https://app.begreppa.se/videos/historia/vasatiden/vasatiden-reformationen",
+    "image_hash": "6691a3b658dc626754a4146cc163a345eb31597eee3b42307161a88f0090cbc5"
+  },
+  {
+    "number": 32,
+    "title": "Gustav Vasas barn",
+    "category": "Vasatiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-032.jpg",
+    "url": "https://app.begreppa.se/videos/historia/vasatiden/gustav-vasas-barn",
+    "image_hash": "b09b4e8bda939f061813353fbbc9b79fffeca1633fbfdd7d44ea70b6eb734de9"
+  },
+  {
+    "number": 33,
+    "title": "Vad hände i Sverige under stormaktstiden?",
+    "category": "Stormaktstiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-033.jpg",
+    "url": "https://app.begreppa.se/videos/historia/stormaktstiden/vad-hande-i-sverige-under-stormaktstiden",
+    "image_hash": "f12e751ca977d52596cbf457489c9f0794d4c9c4f15d77d9267b9117ff3b4a37"
+  },
+  {
+    "number": 34,
+    "title": "Gustav II Adolf",
+    "category": "Stormaktstiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-034.jpg",
+    "url": "https://app.begreppa.se/videos/historia/stormaktstiden/gustav-ii-adolf",
+    "image_hash": "675ea5ee612a26a32fe28470112b43f6ae0b7481674cccdeb8433d72042469f9"
+  },
+  {
+    "number": 35,
+    "title": "Drottning Kristina",
+    "category": "Stormaktstiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-035.jpg",
+    "url": "https://app.begreppa.se/videos/historia/stormaktstiden/drottning-kristina",
+    "image_hash": "10a734d2b113a8eedbcd2cd60385300e04f7e44d32a3e8813dd678496cc0f892"
+  },
+  {
+    "number": 36,
+    "title": "Tre kungar Karl",
+    "category": "Stormaktstiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-036.jpg",
+    "url": "https://app.begreppa.se/videos/historia/stormaktstiden/tre-kungar-karl",
+    "image_hash": "09c1da1fa25c11cd4d2e285f11631a92d7f59b19e08b9158a9ee515bc1190733"
+  },
+  {
+    "number": 37,
+    "title": "Häxprocesser",
+    "category": "Stormaktstiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-037.jpg",
+    "url": "https://app.begreppa.se/videos/historia/stormaktstiden/haxprocesser",
+    "image_hash": "24402168089eb6b836202911855b09adadf93477b7cc7a0cf97fdcef05e73238"
+  },
+  {
+    "number": 38,
+    "title": "Vad hände i Sverige under 1700-talet?",
+    "category": "Frihetstiden och gustavianska tiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-038.jpg",
+    "url": "https://app.begreppa.se/videos/historia/frihetstiden-och-gustavianska-tiden/vad-hande-i-sverige-under-1700-talet",
+    "image_hash": "30e2df3d0e6f571dc83a2f03b63d9c467b1d3f6b478c484cd9a107008a2a65ec"
+  },
+  {
+    "number": 39,
+    "title": "Frihetstiden - Vilka ska bestämma?",
+    "category": "Frihetstiden och gustavianska tiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-039.jpg",
+    "url": "https://app.begreppa.se/videos/historia/frihetstiden-och-gustavianska-tiden/frihetstiden-vilka-ska-bestamma",
+    "image_hash": "6cd4b8deafa78b507c5421a77908757911fcb814c880a233c7c7b442ca4f6645"
+  },
+  {
+    "number": 40,
+    "title": "Frihetstiden - Nya idéer och uppfinningar",
+    "category": "Frihetstiden och gustavianska tiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-040.jpg",
+    "url": "https://app.begreppa.se/videos/historia/frihetstiden-och-gustavianska-tiden/frihetstiden-nya-ider-och-uppfinningar",
+    "image_hash": "741427a23cb59d43d814b31a14cd55da2308034ff9760b9cc35618dfb4c7bb2e"
+  },
+  {
+    "number": 41,
+    "title": "1700-talet i Sverige - Gustav III",
+    "category": "Frihetstiden och gustavianska tiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-041.jpg",
+    "url": "https://app.begreppa.se/videos/historia/frihetstiden-och-gustavianska-tiden/1700-talet-i-sverige-gustav-iii",
+    "image_hash": "d551bf8c49dbac97b1beac457694e3784458e56ef9fc1320d3f8e51da3ef7343"
+  },
+  {
+    "number": 42,
+    "title": "Upptäcktsresornas tid",
+    "category": "Kolonisation och handel",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-042.jpg",
+    "url": "https://app.begreppa.se/videos/historia/kolonisation-och-handel/upptacktsresornas-tid",
+    "image_hash": "35b7b7386fc30c5b1fab7912c20369072f147008f76c90ea6131c1bc905e371e"
+  },
+  {
+    "number": 43,
+    "title": "Kolonisation och handel",
+    "category": "Kolonisation och handel",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-043.jpg",
+    "url": "https://app.begreppa.se/videos/historia/kolonisation-och-handel/kolonisation-och-handel",
+    "image_hash": "99a519a9fe250aa02e9213dd954d71ca9ec087e817df566454790b40e80fd53f"
+  },
+  {
+    "number": 44,
+    "title": "Amerikanska frihetskriget",
+    "category": "1700-talet - idéer och revolutioner",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-044.jpg",
+    "url": "https://app.begreppa.se/videos/historia/1700-talet-ider-och-revolutioner/amerikanska-frihetskriget",
+    "image_hash": "45e161851c5c23e0671134e86fa4707846113a02f9751e78a3a743143f435c4f"
+  },
+  {
+    "number": 45,
+    "title": "Franska revolutionen - orsaker",
+    "category": "1700-talet - idéer och revolutioner",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-045.jpg",
+    "url": "https://app.begreppa.se/videos/historia/1700-talet-ider-och-revolutioner/franska-revolutionen-orsaker",
+    "image_hash": "4f7b8e6f87ca774e95d05874f82979a55acf6e45e9599192ab5ab60dd6c665ff"
+  },
+  {
+    "number": 46,
+    "title": "Franska revolutionen - förlopp",
+    "category": "1700-talet - idéer och revolutioner",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-046.jpg",
+    "url": "https://app.begreppa.se/videos/historia/1700-talet-ider-och-revolutioner/franska-revolutionen-forlopp",
+    "image_hash": "da41d5e77b359d0ee48adf10b843bd4a91770f6c3f78bf39b6c3a6819a199725"
+  },
+  {
+    "number": 47,
+    "title": "Franska revolutionen - följder",
+    "category": "1700-talet - idéer och revolutioner",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-047.jpg",
+    "url": "https://app.begreppa.se/videos/historia/1700-talet-ider-och-revolutioner/franska-revolutionen-foljder",
+    "image_hash": "9c5eb921f1680ff0da7e7077a15193c357f977fb30c5041c90ea85520d891f6e"
+  },
+  {
+    "number": 48,
+    "title": "Upplysningen",
+    "category": "1700-talet - idéer och revolutioner",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-048.jpg",
+    "url": "https://app.begreppa.se/videos/historia/1700-talet-ider-och-revolutioner/upplysningen",
+    "image_hash": "c29fcba62415946f12a00e6a71793a0ea7fedfee569c2d7b40fda0c4a1bdb3d8"
+  },
+  {
+    "number": 49,
+    "title": "Livet på 1800-talet",
+    "category": "1800-talet i Sverige",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-049.jpg",
+    "url": "https://app.begreppa.se/videos/historia/1800-talet-i-sverige/livet-pa-1800-talet",
+    "image_hash": "c0b4ab6ec2b5fcbb2cfe1a0e3c363ee9c362cef28d286851a85253b15b69554b"
+  },
+  {
+    "number": 50,
+    "title": "Vad hände i Sverige på 1800-talet?",
+    "category": "1800-talet i Sverige",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-050.jpg",
+    "url": "https://app.begreppa.se/videos/historia/1800-talet-i-sverige/vad-hande-i-sverige-pa-1800-talet",
+    "image_hash": "716d49c72851bac8792331a260b4a8bb9a948e16fe7e969a8d1d26a4cbfe2f8c"
+  },
+  {
+    "number": 51,
+    "title": "Jordbruket förändras och befolkningen ökar",
+    "category": "1800-talet i Sverige",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-051.jpg",
+    "url": "https://app.begreppa.se/videos/historia/1800-talet-i-sverige/jordbruket-forandras-och-befolkningen-okar",
+    "image_hash": "0c10fbddbb601b7c4ad6f005ea0ae24eb5604e2fac98c58cc65529002b7a8e47"
+  },
+  {
+    "number": 52,
+    "title": "Ny riksdag och rösträttskamp",
+    "category": "1800-talet i Sverige",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-052.jpg",
+    "url": "https://app.begreppa.se/videos/historia/1800-talet-i-sverige/ny-riksdag-och-rostrattskamp",
+    "image_hash": "12b1481d171b273ab74ab2e3bebf8b4749f9f9b5849116daf06be12d4d6d63f3"
+  },
+  {
+    "number": 53,
+    "title": "Utvandringen från Sverige",
+    "category": "1800-talet i Sverige",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-053.jpg",
+    "url": "https://app.begreppa.se/videos/historia/1800-talet-i-sverige/utvandringen-fran-sverige",
+    "image_hash": "2b4b53d3daaec871f266b95451bdcf0c372801fa94a21bf09ad106bb8db2dbd7"
+  },
+  {
+    "number": 54,
+    "title": "Källor från 1800-talet",
+    "category": "1800-talet i Sverige",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-054.jpg",
+    "url": "https://app.begreppa.se/videos/historia/1800-talet-i-sverige/kallor-fran-1800-talet",
+    "image_hash": "65a658a3c5429e84cfa1ef6542e8915723d4599b3bf52f7784587b995aa38889"
+  },
+  {
+    "number": 55,
+    "title": "Fascism",
+    "category": "Politiska ideologier",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-055.jpg",
+    "url": "https://app.begreppa.se/videos/historia/politiska-ideologier/fascism",
+    "image_hash": "c156a982887c695d5ae236f0c9c549cab94258ca6dcdc74c6ca75c025c19eb33"
+  },
+  {
+    "number": 56,
+    "title": "Ideologi",
+    "category": "Politiska ideologier",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-056.jpg",
+    "url": "https://app.begreppa.se/videos/historia/politiska-ideologier/ideologi",
+    "image_hash": "05d394f083a61c4af87b586eb417ea68ecd84e836fee2c8affeb4b637f7eec95"
+  },
+  {
+    "number": 57,
+    "title": "Konservatism",
+    "category": "Politiska ideologier",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-057.jpg",
+    "url": "https://app.begreppa.se/videos/historia/politiska-ideologier/konservatism",
+    "image_hash": "064d7db5c496e0bab426dcca1f85e8d7d6c7eb3d1b8a2bc55f01b9c149b937d4"
+  },
+  {
+    "number": 58,
+    "title": "Konservatism, socialism och liberalism",
+    "category": "Politiska ideologier",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-058.jpg",
+    "url": "https://app.begreppa.se/videos/historia/politiska-ideologier/konservatism-socialism-och-liberalism",
+    "image_hash": "22507ad650c621e370ca3d20bbfd892179988657ed638abcb88b0867d931073a"
+  },
+  {
+    "number": 59,
+    "title": "Nationalism",
+    "category": "Politiska ideologier",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-059.jpg",
+    "url": "https://app.begreppa.se/videos/historia/politiska-ideologier/nationalism",
+    "image_hash": "6125b76980d4741c3463918a830c9b93bcb7de79be165ffd07ce3565cc3385d7"
+  },
+  {
+    "number": 60,
+    "title": "Nazism",
+    "category": "Politiska ideologier",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-060.jpg",
+    "url": "https://app.begreppa.se/videos/historia/politiska-ideologier/nazism",
+    "image_hash": "ba4269a7c101cbf9599d8b3a9043310f4f22abc4cfb55d81aa27f1ad61d2e63b"
+  },
+  {
+    "number": 61,
+    "title": "Den industriella revolutionen",
+    "category": "Industrialisering och imperialism",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-061.jpg",
+    "url": "https://app.begreppa.se/videos/historia/industrialisering-och-imperialism/den-industriella-revolutionen",
+    "image_hash": "a24ab4ecdfdb5306079f87e521df82949c84b981b3a0c5e2d128cb0cf107aa99"
+  },
+  {
+    "number": 62,
+    "title": "Imperialismen",
+    "category": "Industrialisering och imperialism",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-062.jpg",
+    "url": "https://app.begreppa.se/videos/historia/industrialisering-och-imperialism/imperialismen",
+    "image_hash": "48201fb9e2990c5cde4aa961df7929b5e2c9d8f6fac3c767c3d8ab69d7f13d72"
+  },
+  {
+    "number": 63,
+    "title": "Skotten i Sarajevo",
+    "category": "Första världskriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-063.jpg",
+    "url": "https://app.begreppa.se/videos/historia/forsta-varldskriget/skotten-i-sarajevo",
+    "image_hash": "e5017f9069dd1fd9e5d5f24b613556661601ce28a2af1a88838c1fdc92d80125"
+  },
+  {
+    "number": 64,
+    "title": "Första världskrigets orsaker",
+    "category": "Första världskriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-064.jpg",
+    "url": "https://app.begreppa.se/videos/historia/forsta-varldskriget/forsta-varldskrigets-orsaker",
+    "image_hash": "51a90edb1b10a5442c72e1dcd20e19fa90e4c51c2a40d731a9a4e272f62fec36"
+  },
+  {
+    "number": 65,
+    "title": "Första världskrigets förlopp",
+    "category": "Första världskriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-065.jpg",
+    "url": "https://app.begreppa.se/videos/historia/forsta-varldskriget/forsta-varldskrigets-forlopp",
+    "image_hash": "5594f0edb089fbb29f8603437d33bd41d5d43ad7506307a76cadce69de4c30fc"
+  },
+  {
+    "number": 66,
+    "title": "Första världskrigets följder",
+    "category": "Första världskriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-066.jpg",
+    "url": "https://app.begreppa.se/videos/historia/forsta-varldskriget/forsta-varldskrigets-foljder",
+    "image_hash": "0a0af4cb53b8144d0c59ce85f1deb7a0f0018519bc536342f6535f916fd1cf45"
+  },
+  {
+    "number": 67,
+    "title": "Mellankrigstiden - börskrasch och depression",
+    "category": "Mellankrigstiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-067.jpg",
+    "url": "https://app.begreppa.se/videos/historia/mellankrigstiden/mellankrigstiden-borskrasch-och-depression",
+    "image_hash": "a9e79b480a364da5b8fc715ac2dbea89d2f9603d318ac5e933d2530874046266"
+  },
+  {
+    "number": 68,
+    "title": "Adolf Hitler",
+    "category": "Mellankrigstiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-068.jpg",
+    "url": "https://app.begreppa.se/videos/historia/mellankrigstiden/adolf-hitler",
+    "image_hash": "dbc367504f3819043f0e1a4e2bfcd56500cb2c9b0d2af19632e6257ec1d3e2fa"
+  },
+  {
+    "number": 69,
+    "title": "Benito Mussolini",
+    "category": "Mellankrigstiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-069.jpg",
+    "url": "https://app.begreppa.se/videos/historia/mellankrigstiden/benito-mussolini",
+    "image_hash": "c56f1bb6d470444513c8c6e4d02ed8fb4df63f084f35923da7d1f0c07248abac"
+  },
+  {
+    "number": 70,
+    "title": "Mellankrigstiden - uppkomst av diktaturer",
+    "category": "Mellankrigstiden",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-070.jpg",
+    "url": "https://app.begreppa.se/videos/historia/mellankrigstiden/mellankrigstiden-uppkomst-av-diktaturer",
+    "image_hash": "72471ec2b7f2e547d318c6f649abe7ecd62ca3aeee67afcb22900e1e98de5fb0"
+  },
+  {
+    "number": 71,
+    "title": "Ryska revolutionen",
+    "category": "Sovjetunionen",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-071.jpg",
+    "url": "https://app.begreppa.se/videos/historia/sovjetunionen/ryska-revolutionen",
+    "image_hash": "65b7711446afb97e2ea7a902a0ec35a8c63e05a8b451006b842985af1ed1c4ba"
+  },
+  {
+    "number": 72,
+    "title": "Josef Stalin",
+    "category": "Sovjetunionen",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-072.jpg",
+    "url": "https://app.begreppa.se/videos/historia/sovjetunionen/josef-stalin",
+    "image_hash": "b5956872c8dba60a9489ac402c3658e9aa521b3bbc260b0de1abe1b44f7ebb22"
+  },
+  {
+    "number": 73,
+    "title": "Stalins Sovjet och Gulag",
+    "category": "Sovjetunionen",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-073.jpg",
+    "url": "https://app.begreppa.se/videos/historia/sovjetunionen/stalins-sovjet-och-gulag",
+    "image_hash": "c7b30644975da2da73696c812080ef4412cb74a52b0b875ab7c7a9f8aff6ee3c"
+  },
+  {
+    "number": 74,
+    "title": "1939 - Tyskland invaderar Polen",
+    "category": "Andra världskriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-074.jpg",
+    "url": "https://app.begreppa.se/videos/historia/andra-varldskriget/1939-tyskland-invaderar-polen",
+    "image_hash": "6f46571fae4f27932f0c4da11c6595f48c3b7ddc8b512179595d23ce5caf36cf"
+  },
+  {
+    "number": 75,
+    "title": "Andra världskriget - orsaker",
+    "category": "Andra världskriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-075.jpg",
+    "url": "https://app.begreppa.se/videos/historia/andra-varldskriget/andra-varldskriget-orsaker",
+    "image_hash": "06de8f18ce1145ba482c389b35a8818eb43bb0d443c110b2452842c77fc8a39b"
+  },
+  {
+    "number": 76,
+    "title": "Andra världskriget på 6 minuter",
+    "category": "Andra världskriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-076.jpg",
+    "url": "https://app.begreppa.se/videos/historia/andra-varldskriget/andra-varldskriget-forloppet",
+    "image_hash": "c16737a70d80af499087fd7649b1baf2d752db4201360e8ba54cfd5703f942c8"
+  },
+  {
+    "number": 77,
+    "title": "Clare Hollingworth",
+    "category": "Andra världskriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-077.jpg",
+    "url": "https://app.begreppa.se/videos/historia/andra-varldskriget/clare-hollingworth",
+    "image_hash": "0b223ed963d18ec07bfa68896b9fc83c091438b46c49123f1520fc2bed98f3c7"
+  },
+  {
+    "number": 78,
+    "title": "1940 - Tyskland invaderar Danmark och Norge",
+    "category": "Andra världskriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-078.jpg",
+    "url": "https://app.begreppa.se/videos/historia/andra-varldskriget/1940-Danmark-och-Norge-invaderas",
+    "image_hash": "cd7dbc64722a1780b117b0537063807eec0f3208d5cb25865feaa1b270a88605"
+  },
+  {
+    "number": 79,
+    "title": "1940 - Tyskland invaderar Frankrike",
+    "category": "Andra världskriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-079.jpg",
+    "url": "https://app.begreppa.se/videos/historia/andra-varldskriget/Tyskland-invaderar-Frankrike",
+    "image_hash": "563972d0b9420c7d4f40283382539839ba003040ecf486eb463f8a422ab5f0cd"
+  },
+  {
+    "number": 80,
+    "title": "Blitzen",
+    "category": "Andra världskriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-080.jpg",
+    "url": "https://app.begreppa.se/videos/historia/andra-varldskriget/Blitzen",
+    "image_hash": "76e00a20ceb061c874f0215f1d3db954c46d9753b122fcbebb42efc5e3e52550"
+  },
+  {
+    "number": 81,
+    "title": "Pearl Harbor",
+    "category": "Andra världskriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-081.jpg",
+    "url": "https://app.begreppa.se/videos/historia/andra-varldskriget/Pearl-Harbor",
+    "image_hash": "aa73156d7031ee36f53ce6fe6cb59a8c8b63d9475cbd19fcd436a84d17757021"
+  },
+  {
+    "number": 82,
+    "title": "Juni 1942 - Slaget vid Midway",
+    "category": "Andra världskriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-082.jpg",
+    "url": "https://app.begreppa.se/videos/historia/andra-varldskriget/juni-1942-slaget-vid-midway",
+    "image_hash": "e0db5aa8663f235faede99bba4207b2b118a5acbf1481b8eb0062963614d0e2a"
+  },
+  {
+    "number": 83,
+    "title": "Slaget vid El Alamein",
+    "category": "Andra världskriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-083.jpg",
+    "url": "https://app.begreppa.se/videos/historia/andra-varldskriget/el-alamein",
+    "image_hash": "7450a3840d01407ea21a16d03c6d07d1db11e759491ad0d826ebabcc60b04fb8"
+  },
+  {
+    "number": 84,
+    "title": "Slaget vid Stalingrad",
+    "category": "Andra världskriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-084.jpg",
+    "url": "https://app.begreppa.se/videos/historia/andra-varldskriget/Slaget-vid-Stalingrad",
+    "image_hash": "5a5d7609b43b0752697d7f16117956d533416c31998dfc0e7c32df6fc24c3347"
+  },
+  {
+    "number": 85,
+    "title": "D-dagen",
+    "category": "Andra världskriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-085.jpg",
+    "url": "https://app.begreppa.se/videos/historia/andra-varldskriget/D-dagen",
+    "image_hash": "134672f6447e4cfe4d8c723a7866899c5b36a766ff2dc4bb199972b1b638a33a"
+  },
+  {
+    "number": 86,
+    "title": "Berlin faller - andra världskrigets slut i Europa",
+    "category": "Andra världskriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-086.jpg",
+    "url": "https://app.begreppa.se/videos/historia/andra-varldskriget/berlin-faller-andra-varldskrigets-slut-i-europa",
+    "image_hash": "b89593671c93d5faa64f176fd9e02e726c90a80492d1583472bddc1c3d6fd43e"
+  },
+  {
+    "number": 87,
+    "title": "1945 - Atombomberna, krigsslutet i Asien",
+    "category": "Andra världskriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-087.jpg",
+    "url": "https://app.begreppa.se/videos/historia/andra-varldskriget/1945-atombomberna-krigsslutet-i-asien",
+    "image_hash": "a2e8d6ce9c396cb3454decc7e26736ab0f7958e7d31a5e56348003162e64800b"
+  },
+  {
+    "number": 88,
+    "title": "Nürnbergrättegångarna",
+    "category": "Andra världskriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-088.jpg",
+    "url": "https://app.begreppa.se/videos/historia/andra-varldskriget/nurnbergrattegangarna",
+    "image_hash": "90fe5f4a158a09a12c64acb9a606e0a03ede4df528dbfeab2ea811349c7eb5e8"
+  },
+  {
+    "number": 89,
+    "title": "Winston Churchill",
+    "category": "Andra världskriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-089.jpg",
+    "url": "https://app.begreppa.se/videos/historia/andra-varldskriget/winston-churchill",
+    "image_hash": "31279e5acd38e830327b93aa20372966879d3008da1bad78e795f3f34bfea9f3"
+  },
+  {
+    "number": 90,
+    "title": "Per Albin Hansson",
+    "category": "Andra världskriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-090.jpg",
+    "url": "https://app.begreppa.se/videos/historia/andra-varldskriget/per-albin-hansson",
+    "image_hash": "53cb23940183c3352291ccae3786d60b6f96e7a444abff07af7f24a5c089e5cd"
+  },
+  {
+    "number": 91,
+    "title": "Propaganda",
+    "category": "Andra världskriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-091.jpg",
+    "url": "https://app.begreppa.se/videos/historia/andra-varldskriget/propaganda",
+    "image_hash": "4b46516295f13b15c5e0f18e6e19b7a31ae20454fb1eb305cff73865092fa088"
+  },
+  {
+    "number": 92,
+    "title": "Civilkurage",
+    "category": "Andra världskriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-092.jpg",
+    "url": "https://app.begreppa.se/videos/historia/andra-varldskriget/civilkurage",
+    "image_hash": "6c3686a95ba5ce9a69117d0fef593a87b6e982fafe479d66d1dbeffd01f06a88"
+  },
+  {
+    "number": 93,
+    "title": "Förintelsen",
+    "category": "Förintelsen",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-093.jpg",
+    "url": "https://app.begreppa.se/videos/historia/f%C3%B6rintelsen/forintelsen",
+    "image_hash": "95636260df2fdce00a99842d4e1a0b2cfa1748029a340246ff685b3b666b8c5a"
+  },
+  {
+    "number": 94,
+    "title": "Antisemitism",
+    "category": "Förintelsen",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-094.jpg",
+    "url": "https://app.begreppa.se/videos/historia/f%C3%B6rintelsen/antisemitism",
+    "image_hash": "a55a9c2a5f41b2679cb39b55746cb49d2e5437d09306382b9bf436e1e46150cc"
+  },
+  {
+    "number": 95,
+    "title": "Auschwitz",
+    "category": "Förintelsen",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-095.jpg",
+    "url": "https://app.begreppa.se/videos/historia/f%C3%B6rintelsen/Auschwitz",
+    "image_hash": "eeaf0ebfbdbbb055a11f48925524c6c3d146b13329f6b6f3d07234176f7b56bb"
+  },
+  {
+    "number": 96,
+    "title": "Anne Frank",
+    "category": "Förintelsen",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-096.jpg",
+    "url": "https://app.begreppa.se/videos/historia/f%C3%B6rintelsen/anne-frank",
+    "image_hash": "3c285014b126041eef2a8334cb1df5d1255612079f8b69763f592294045d445b"
+  },
+  {
+    "number": 97,
+    "title": "Irena Sendler",
+    "category": "Förintelsen",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-097.jpg",
+    "url": "https://app.begreppa.se/videos/historia/f%C3%B6rintelsen/irena-sendler",
+    "image_hash": "757bd2506fd4028b6ba4c8d63748fb669abfa0e72b5e0bc87d5af8b9ba4348d4"
+  },
+  {
+    "number": 98,
+    "title": "Raoul Wallenberg",
+    "category": "Förintelsen",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-098.jpg",
+    "url": "https://app.begreppa.se/videos/historia/f%C3%B6rintelsen/raoul-wallenberg",
+    "image_hash": "36ec5e0c6d99b91054b9841f7db2329a4b1d1b44ee1bfae0a88cf86780cee25d"
+  },
+  {
+    "number": 99,
+    "title": "Kampen för kvinnlig rösträtt i Sverige",
+    "category": "Folkrörelser och framväxten av det svenska välfärdssamhället",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-099.jpg",
+    "url": "https://app.begreppa.se/videos/historia/folkrorelser-och-framvaxten-av-det-svenska-valfardssamhallet/kampen-for-kvinnlig-rostratt-i-sverige",
+    "image_hash": "3801fb0efb5156dec8438fa92568a97ed21adda13413eaa08cadc7c94fca979d"
+  },
+  {
+    "number": 100,
+    "title": "Välfärdssamhället Sverige",
+    "category": "Folkrörelser och framväxten av det svenska välfärdssamhället",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-100.jpg",
+    "url": "https://app.begreppa.se/videos/historia/folkrorelser-och-framvaxten-av-det-svenska-valfardssamhallet/valfardssamhallet-sverige",
+    "image_hash": "5e885277a6710fb55ac5f124f340a9c8ed0df85a2bef65cc2a7a2cc68fd2f319"
+  },
+  {
+    "number": 101,
+    "title": "Demokratisering och folkrörelser",
+    "category": "Folkrörelser och framväxten av det svenska välfärdssamhället",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-101.jpg",
+    "url": "https://app.begreppa.se/videos/historia/folkrorelser-och-framvaxten-av-det-svenska-valfardssamhallet/demokratisering-och-folkrorelserdemokratisering-och-folkrorelser",
+    "image_hash": "55a2107fd65629685dabd74bf4162a3cc46fac12fe1b5afd01b851b9f962ecf2"
+  },
+  {
+    "number": 102,
+    "title": "Folkhemmet och avtalsrörelsen",
+    "category": "Folkrörelser och framväxten av det svenska välfärdssamhället",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-102.jpg",
+    "url": "https://app.begreppa.se/videos/historia/folkrorelser-och-framvaxten-av-det-svenska-valfardssamhallet/folkhemmet-och-avtalsrorelsen",
+    "image_hash": "64eb373fd73268e3618076375ce0d3ffb0e2336066960717f381eefbedb4aaab"
+  },
+  {
+    "number": 103,
+    "title": "Avkoloniseringen",
+    "category": "Demokratisering och efterkrigstid",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-103.jpg",
+    "url": "https://app.begreppa.se/videos/historia/demokratisering-och-efterkrigstid/avkoloniseringen",
+    "image_hash": "2bb2023b6263455ba5e572c58fa91772614e095bc46a07e2b8e61bdc8011a485"
+  },
+  {
+    "number": 104,
+    "title": "Mohandas Gandhi",
+    "category": "Demokratisering och efterkrigstid",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-104.jpg",
+    "url": "https://app.begreppa.se/videos/historia/demokratisering-och-efterkrigstid/mohandas-gandhi",
+    "image_hash": "ccdc034c290b6a86bd02b7749446cccaa9d69a30c257753c96258198f48ec328"
+  },
+  {
+    "number": 105,
+    "title": "Eleanor Roosevelt",
+    "category": "Demokratisering och efterkrigstid",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-105.jpg",
+    "url": "https://app.begreppa.se/videos/historia/demokratisering-och-efterkrigstid/eleanor-roosevelt",
+    "image_hash": "05b946be3f8b7a8a3227083c2e338e20cc7d55b0b7cae5a491a0c364ab95282f"
+  },
+  {
+    "number": 106,
+    "title": "Olof Palme",
+    "category": "Demokratisering och efterkrigstid",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-106.jpg",
+    "url": "https://app.begreppa.se/videos/historia/demokratisering-och-efterkrigstid/olof-palme",
+    "image_hash": "066b62dabfd72ba8465dc3feff631ae6d31fc5cbbc0615b33267bffcbad19ee9"
+  },
+  {
+    "number": 107,
+    "title": "Natos grundande",
+    "category": "Kalla kriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-107.jpg",
+    "url": "https://app.begreppa.se/videos/historia/kalla-kriget/natos-grundande",
+    "image_hash": "c93c91e139328bbfa8d59d0752ee51e9f7c85ccd076fe90e2afc3e8d027aeed1"
+  },
+  {
+    "number": 108,
+    "title": "Pragvåren",
+    "category": "Kalla kriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-108.jpg",
+    "url": "https://app.begreppa.se/videos/historia/kalla-kriget/pragvaren",
+    "image_hash": "5ce6f4b5ca91ddf50585d9fe8c63fa6f8b1bd89057816a356e7857b167958bc5"
+  },
+  {
+    "number": 109,
+    "title": "Kalla kriget - bakgrund",
+    "category": "Kalla kriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-109.jpg",
+    "url": "https://app.begreppa.se/videos/historia/kalla-kriget/kalla-kriget-bakgrund",
+    "image_hash": "cb55df7496d04032faac510c302ca5819df25ec18ec3261597bfcb67e1e683dc"
+  },
+  {
+    "number": 110,
+    "title": "Kalla Kriget - avslutning",
+    "category": "Kalla kriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-110.jpg",
+    "url": "https://app.begreppa.se/videos/historia/kalla-kriget/kalla-kriget-avslutning",
+    "image_hash": "32f8668868d99cf7fb32becd2607787ac8a49724e68407a1afea9344afdeec5b"
+  },
+  {
+    "number": 111,
+    "title": "Kalla Kriget - händelser",
+    "category": "Kalla kriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-111.jpg",
+    "url": "https://app.begreppa.se/videos/historia/kalla-kriget/kalla-kriget-handelser",
+    "image_hash": "4e3e24742b26395a9b64f35dd6944495a1e0e0cac652633582302344487a7beb"
+  },
+  {
+    "number": 112,
+    "title": "Koreakriget",
+    "category": "Kalla kriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-112.jpg",
+    "url": "https://app.begreppa.se/videos/historia/kalla-kriget/koreakriget",
+    "image_hash": "44c13d50f4992dce879f54f3edc41e4c6365678f33c0ee9399c79853db98cb10"
+  },
+  {
+    "number": 113,
+    "title": "Rymdkapplöpningen",
+    "category": "Kalla kriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-113.jpg",
+    "url": "https://app.begreppa.se/videos/historia/kalla-kriget/rymdkapplopningen",
+    "image_hash": "06f34ab1b0a13b53f3e84b83de3a6756fa52e6e785993dc0c8106086a45b297e"
+  },
+  {
+    "number": 114,
+    "title": "Berlinmuren",
+    "category": "Kalla kriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-114.jpg",
+    "url": "https://app.begreppa.se/videos/historia/kalla-kriget/berlinmuren",
+    "image_hash": "73a1ac7f04b516b0ac2844d7bc9546fa287df6bfc3f0c9394f6c4c274369011f"
+  },
+  {
+    "number": 115,
+    "title": "Kubakrisen",
+    "category": "Kalla kriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-115.jpg",
+    "url": "https://app.begreppa.se/videos/historia/kalla-kriget/kubakrisen",
+    "image_hash": "1d792e640f0a7a2c62621c5cea809d9c018ac891da41e5252c3f511fb49bad3e"
+  },
+  {
+    "number": 116,
+    "title": "Vietnamkriget",
+    "category": "Kalla kriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-116.jpg",
+    "url": "https://app.begreppa.se/videos/historia/kalla-kriget/vietnamkriget",
+    "image_hash": "06a71ed582780b140998582396d56d85fa461e4a1ecfe3b9fbc04a9e4cfec1a7"
+  },
+  {
+    "number": 117,
+    "title": "Afghansk-sovjetiska kriget",
+    "category": "Kalla kriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-117.jpg",
+    "url": "https://app.begreppa.se/videos/historia/kalla-kriget/afghansk-sovjetiska-kriget",
+    "image_hash": "c0bbf6b3feece3db794e8e6fc2e7b24ffa6ecc150a1323f2e3273071a0baad82"
+  },
+  {
+    "number": 118,
+    "title": "Massakern på Himmelska fridens torg",
+    "category": "Kalla kriget",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-118.jpg",
+    "url": "https://app.begreppa.se/videos/historia/kalla-kriget/massakern-pa-himmelska-fridens-torg",
+    "image_hash": "85cb6705698a3a4f2ad27682a2a1118d71afde2c1ffd5860e552f88eeaafcfb9"
+  },
+  {
+    "number": 119,
+    "title": "Brexit",
+    "category": "Nutidshistoria",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-119.jpg",
+    "url": "https://app.begreppa.se/videos/historia/nutidshistoria/brexit",
+    "image_hash": "bdee53a05d39edd5eae06f0f0c0724f498bbc1d82e30072849dc2540cea73ae6"
+  },
+  {
+    "number": 120,
+    "title": "11 september-attackerna",
+    "category": "Nutidshistoria",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-120.jpg",
+    "url": "https://app.begreppa.se/videos/historia/nutidshistoria/11-september-attackerna",
+    "image_hash": "5ab5dc3afa637811128c48dc0b253623b1875287718ddfd67d91074c0c845fc9"
+  },
+  {
+    "number": 121,
+    "title": "Abraham Lincoln",
+    "category": "Personporträtt",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-121.jpg",
+    "url": "https://app.begreppa.se/videos/historia/personportr%C3%A4tt/a-lincoln",
+    "image_hash": "a71319f52f83c1a2b096edbadf77d9a0e83c65ad1a20095e7d4dac80ebe04857"
+  },
+  {
+    "number": 122,
+    "title": "Alfred Nobel",
+    "category": "Personporträtt",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-122.jpg",
+    "url": "https://app.begreppa.se/videos/historia/personportr%C3%A4tt/alfred-nobel",
+    "image_hash": "d2df2444521409899c428e597d56a4fc950f6b4686213d8dc459e0007d3d3369"
+  },
+  {
+    "number": 123,
+    "title": "Alice Guy-Blaché",
+    "category": "Personporträtt",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-123.jpg",
+    "url": "https://app.begreppa.se/videos/historia/personportr%C3%A4tt/alice-guy-blache",
+    "image_hash": "790be7e154b733fffc6d15e2280b69e41c786799ff5c1a7440459fe4e4da8898"
+  },
+  {
+    "number": 124,
+    "title": "August Strindberg",
+    "category": "Personporträtt",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-124.jpg",
+    "url": "https://app.begreppa.se/videos/historia/personportr%C3%A4tt/august-strindberg",
+    "image_hash": "7119c91e5c3e36240d1a48523c691fe432eddac5999d524b11d4d5091595e00e"
+  },
+  {
+    "number": 125,
+    "title": "Carl Michael Bellman",
+    "category": "Personporträtt",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-125.jpg",
+    "url": "https://app.begreppa.se/videos/historia/personportr%C3%A4tt/carl-michael-bellman",
+    "image_hash": "15e2f309ae1b1d540820b43c145cfcf5da06bdf73af41922084ad0a7fbaa1a55"
+  },
+  {
+    "number": 126,
+    "title": "Emmeline Pankhurst",
+    "category": "Personporträtt",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-126.jpg",
+    "url": "https://app.begreppa.se/videos/historia/personportr%C3%A4tt/emmeline-pankhurst",
+    "image_hash": "d00a4eabf6836fc47a1de62b0e339433f049fa8fc47c22cca80f340471b01130"
+  },
+  {
+    "number": 127,
+    "title": "George Washington",
+    "category": "Personporträtt",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-127.jpg",
+    "url": "https://app.begreppa.se/videos/historia/personportr%C3%A4tt/george-washington",
+    "image_hash": "216afcf27d784059f359cc5b0509ca4f3bee189828209aa739f0a779ae2a5c75"
+  },
+  {
+    "number": 128,
+    "title": "Harry Martinson",
+    "category": "Personporträtt",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-128.jpg",
+    "url": "https://app.begreppa.se/videos/historia/personportr%C3%A4tt/harry-martinson",
+    "image_hash": "76cd6ff7266fcf6a4cdc89ce78f37a75615fbb9e42d5ce8445253b415f70cefb"
+  },
+  {
+    "number": 129,
+    "title": "Hjalmar Söderberg",
+    "category": "Personporträtt",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-129.jpg",
+    "url": "https://app.begreppa.se/videos/historia/personportr%C3%A4tt/hjalmar-soderberg",
+    "image_hash": "cef564ff53684839450c1855548a9c56dc37742fba35c4eeda63cc716ea946e8"
+  },
+  {
+    "number": 130,
+    "title": "John Stuart Mill",
+    "category": "Personporträtt",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-130.jpg",
+    "url": "https://app.begreppa.se/videos/historia/personportr%C3%A4tt/john-stuart-mill",
+    "image_hash": "f99485f6e9030b8a78628ceb83a65e6e5327377999e3824c7c4155b925c04575"
+  },
+  {
+    "number": 131,
+    "title": "Louis De Geer",
+    "category": "Personporträtt",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-131.jpg",
+    "url": "https://app.begreppa.se/videos/historia/personportr%C3%A4tt/louis-de-geer",
+    "image_hash": "e6157eb1fb5019555975e8ece8732cfebab303eb0470224fe54eafefa44ab7ac"
+  },
+  {
+    "number": 132,
+    "title": "Louis Pasteur",
+    "category": "Personporträtt",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-132.jpg",
+    "url": "https://app.begreppa.se/videos/historia/personportr%C3%A4tt/louis-pasteur",
+    "image_hash": "1a032dd313f4cb427a2f71bcba9eda013e0e388700d5a8d4f52d2d7d054ea055"
+  },
+  {
+    "number": 133,
+    "title": "Ludwig van Beethoven",
+    "category": "Personporträtt",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-133.jpg",
+    "url": "https://app.begreppa.se/videos/historia/personportr%C3%A4tt/ludwig-van-beethoven",
+    "image_hash": "7639074dbd8374b90e91e9b320168a849e115205c6cf5cfa59e4e3d8ba29ef97"
+  },
+  {
+    "number": 134,
+    "title": "Marie Curie",
+    "category": "Personporträtt",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-134.jpg",
+    "url": "https://app.begreppa.se/videos/historia/personportr%C3%A4tt/marie-curie",
+    "image_hash": "2dcc1fd8e50385767580c61eda1ab33631d30bcb6aca4dd42a904255915ec0d0"
+  },
+  {
+    "number": 135,
+    "title": "Margaret Thatcher",
+    "category": "Personporträtt",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-135.jpg",
+    "url": "https://app.begreppa.se/videos/historia/personportr%C3%A4tt/margaret-thatcher",
+    "image_hash": "1190b5c5eb5e8c07ac6af798748553acfa309b9d3cd7ec283e0cd65125f811de"
+  },
+  {
+    "number": 136,
+    "title": "Moa Martinson",
+    "category": "Personporträtt",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-136.jpg",
+    "url": "https://app.begreppa.se/videos/historia/personportr%C3%A4tt/moa-martinson",
+    "image_hash": "9ec96abf29e23d0b5830239aa98bbdf60afecd4b43e46e378a1af8b2c3c8acc4"
+  },
+  {
+    "number": 137,
+    "title": "Rachel Carson",
+    "category": "Personporträtt",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-137.jpg",
+    "url": "https://app.begreppa.se/videos/historia/personportr%C3%A4tt/rachel-carson",
+    "image_hash": "8c8983496e6c04596dd4d6f9274df86cf78ea4fa3396da539127d4eb8d393bc1"
+  },
+  {
+    "number": 138,
+    "title": "Rosa Parks",
+    "category": "Personporträtt",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-138.jpg",
+    "url": "https://app.begreppa.se/videos/historia/personportr%C3%A4tt/rosa-parks",
+    "image_hash": "331f50e0cd3ee1bac2adafe2c0e19ed1c77005a0caed288a0601a67e1129ba52"
+  },
+  {
+    "number": 139,
+    "title": "Selma Lagerlöf",
+    "category": "Personporträtt",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-139.jpg",
+    "url": "https://app.begreppa.se/videos/historia/personportr%C3%A4tt/selma-lagerlof",
+    "image_hash": "93f589aa5cbf158305a1943f6d690eb26ce28f738755e3a2091a256ddce32337"
+  },
+  {
+    "number": 140,
+    "title": "Susan B. Anthony",
+    "category": "Personporträtt",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-140.jpg",
+    "url": "https://app.begreppa.se/videos/historia/personportr%C3%A4tt/susan-b-anthony",
+    "image_hash": "52d0588eb58914fcb82e1b38b4f8646603f957391b7c320154060f010c750caa"
+  },
+  {
+    "number": 141,
+    "title": "Vilhelm Moberg",
+    "category": "Personporträtt",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-141.jpg",
+    "url": "https://app.begreppa.se/videos/historia/personportr%C3%A4tt/vilhelm-moberg",
+    "image_hash": "271ddbaf0ad13f80ac5af9247945d3f5dacd5cd49da168b8dd0b636f1a2c25e4"
+  },
+  {
+    "number": 142,
+    "title": "Wangari Maathai",
+    "category": "Personporträtt",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-142.jpg",
+    "url": "https://app.begreppa.se/videos/historia/personportr%C3%A4tt/wangari-maathai",
+    "image_hash": "68d9857b3a01b264c96168183d9f4c7c9ea3c5d4393a74921938c958e9ea6f77"
+  },
+  {
+    "number": 143,
+    "title": "Wolfgang Amadeus Mozart",
+    "category": "Personporträtt",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-143.jpg",
+    "url": "https://app.begreppa.se/videos/historia/personportr%C3%A4tt/wolfgang-amadeus-mozart",
+    "image_hash": "fc6bb266dc866290efb13d0f812b27b40daf8c3af8620559d28f900851cba9db"
+  },
+  {
+    "number": 144,
+    "title": "Hur kan vi veta vad som hände förr i tiden?",
+    "category": "Historiska källor och begrepp",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-144.jpg",
+    "url": "https://app.begreppa.se/videos/historia/historiska-begrepp/hur-kan-vi-veta-vad-som-hande-forr-i-tiden",
+    "image_hash": "2b91b81ddf58cf16fadd1d691bd4574a03e9f8f068add9c93628efd85d170d73"
+  },
+  {
+    "number": 145,
+    "title": "Vad är historia?",
+    "category": "Historiska källor och begrepp",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-145.jpg",
+    "url": "https://app.begreppa.se/videos/historia/historiska-begrepp/vad-ar-historia",
+    "image_hash": "c2911e0fe90de76e23d11afc3cb3be4be118d6adfdaa9014361ad1768671a3b9"
+  },
+  {
+    "number": 146,
+    "title": "Vad är historiebruk?",
+    "category": "Historiska källor och begrepp",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/begreppa/cover-146.jpg",
+    "url": "https://app.begreppa.se/videos/historia/historiska-begrepp/vad-ar-historiebruk",
+    "image_hash": "d4620bae9907febbc2021401c430e7e168715fb0341a6880d990f363b496c43f"
+  }
+]

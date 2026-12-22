@@ -89,7 +89,7 @@
 .specimen {
   border: 1.5px solid var(--rule-blueprint);
   border-left: 5px solid var(--tube-pink);
-  background: rgba(210, 227, 234, 0.42);
+  background: var(--surface-soft);
   margin: 40px 0;
   color: var(--ink);
   padding: 20px 24px;
@@ -155,7 +155,7 @@
 }
 
 .indexTop h2 {
-  font: 700 0.82rem var(--font-mono);
+  font: 700 0.82rem var(--font-display);
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--ink);
@@ -271,3 +271,6 @@
     gap: 8px;
   }
 }
+.masthead {border-color:var(--hairline);padding:32px 0;}.masthead h1 {font-family:var(--font-display);font-weight:500;}.feature h2{font-family:var(--font-display);font-weight:500;}.specimen{background:var(--brand-dark);color:white;border:0;border-radius:8px;}.specimen>p,.specimenMeta{color:inherit;}.label,.read{color:var(--accent);}
+.specimen figcaption { color: #e0cacc; border-color: #ffffff30; }
+.specimen figcaption a { color: var(--tube-yellow); }

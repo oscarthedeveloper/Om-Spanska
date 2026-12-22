@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import LandscapeHero from '@/components/LandscapeHero';
 import type {Metadata} from 'next';
 import {getAllDocs, getRegistryCategories} from '@/lib/content';
 import {siteConfig} from '@/site.config';
@@ -75,6 +76,7 @@ export default function Home() {
 
   return (
     <main className={styles.page}>
+      <LandscapeHero />
       <section className={styles.portal} aria-labelledby="portal-title">
         <div className={styles.frontispiece}>
           <div className={styles.intro}>
@@ -82,12 +84,19 @@ export default function Home() {
               Allt<br />
               <em>om spanska</em>
             </h1>
+          </div>
+          <div className={styles.introCopy}>
             <p>
               Spanskans mönster, tidsformer och meningsbyggnad utritade på rak
               svenska — fritt och utan konto.
             </p>
+            <div className={styles.heroActions}>
+              <Link href="/grammatik">Utforska grammatiken <span aria-hidden="true">↗</span></Link>
+              <Link href="/larstig">Öppna lärstigen <span aria-hidden="true">→</span></Link>
+            </div>
           </div>
-
+        </div>
+        <div className={styles.plateWrap}>
           <figure
             className={styles.plate}
             aria-label="Syntaktisk koordinatplansch över spansk meningsbyggnad">
@@ -143,7 +152,7 @@ export default function Home() {
 
         <div className={styles.subjects}>
           {categories.map((c, i) => (
-            <Link href={`/grammatik#kat-${c.id}`} key={c.id}>
+            <Link href={c.id === 'X' ? '/grammatik#avancerad-fordjupning' : `/grammatik#kat-${c.id}`} key={c.id}>
               <span>{String(i + 1).padStart(2, '0')}</span>
               <span>{c.title}</span>
               <span aria-hidden="true">↗</span>

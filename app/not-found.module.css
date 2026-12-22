@@ -11,7 +11,7 @@
   line-height: 1.06;
   letter-spacing: -0.04em;
   margin: 18px 0;
-  color: #242620;
+  color: var(--ink);
 }
 
 .lead {
@@ -20,7 +20,7 @@
   line-height: 28px;
   max-width: 52ch;
   margin: 0 0 28px;
-  color: #3e4138;
+  color: var(--ink-soft);
 }
 
 .actions {

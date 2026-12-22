@@ -72,7 +72,7 @@
   font-size: 0.6875rem;
   letter-spacing: 0.09em;
   text-transform: uppercase;
-  color: #666;
+  color: var(--ink-soft);
   padding: 9px 0 0;
 }
 
@@ -132,7 +132,7 @@
 .emptyText {
   font-size: 1.0625rem;
   font-weight: 330;
-  color: #555;
+  color: var(--ink-soft);
   margin: 0;
 }
 
@@ -200,7 +200,7 @@
   font-size: 0.6875rem;
   letter-spacing: 0.07em;
   text-transform: uppercase;
-  color: rgba(0, 0, 0, 0.66);
+  color: var(--ink-soft);
   margin: 0;
 }
 
@@ -250,7 +250,7 @@
   gap: var(--s-lg);
   width: 100%;
   flex-wrap: wrap;
-  border-bottom: 1px solid rgba(0, 0, 0, 0.16);
+  border-bottom: 1px solid var(--line-strong);
   padding-bottom: var(--s-md);
 }
 
@@ -269,7 +269,7 @@
   text-transform: uppercase;
   vertical-align: middle;
   margin-left: var(--s-xs);
-  color: rgba(0, 0, 0, 0.62);
+  color: var(--ink-soft);
 }
 
 .verbSwe {
@@ -277,7 +277,7 @@
   font-weight: 330;
   letter-spacing: -0.011em;
   margin: var(--s-xxs) 0 0;
-  color: rgba(0, 0, 0, 0.72);
+  color: var(--ink-soft);
 }
 
 .verbRight {
@@ -292,7 +292,7 @@
   letter-spacing: 0.08em;
   text-transform: uppercase;
   font-variant-numeric: tabular-nums;
-  color: rgba(0, 0, 0, 0.66);
+  color: var(--ink-soft);
 }
 
 /* Böjningstabell */
@@ -323,7 +323,7 @@
   font-family: var(--font-mono);
   font-size: 0.8125rem;
   letter-spacing: 0.04em;
-  color: rgba(0, 0, 0, 0.72);
+  color: var(--ink-soft);
   cursor: pointer;
 }
 
@@ -363,7 +363,7 @@
 }
 
 .inputField:disabled {
-  background: rgba(255, 255, 255, 0.6);
+  background: var(--surface);
   color: var(--ink);
 }
 
@@ -396,13 +396,13 @@
 .errorHint {
   font-size: 0.8125rem;
   line-height: 1.35;
-  color: rgba(0, 0, 0, 0.72);
+  color: var(--ink-soft);
   max-width: 34ch;
 }
 
 .noForm {
   font-size: 1.0625rem;
-  color: rgba(0, 0, 0, 0.35);
+  color: var(--ink-soft);
   padding-left: 14px;
 }
 
@@ -420,7 +420,7 @@
   font-size: 0.6875rem;
   letter-spacing: 0.09em;
   text-transform: uppercase;
-  color: rgba(0, 0, 0, 0.62);
+  color: var(--ink-soft);
   margin-right: var(--s-xs);
 }
 
@@ -536,17 +536,17 @@
   column-gap: 50px;
   row-gap: 20px;
   padding: 0 0 32px;
-  border-bottom: 1.5px solid #292b25;
+  border-bottom: 1.5px solid var(--line-strong);
 }
 
 .eyebrow {
   grid-column: 1 / -1;
-  background: rgba(210, 227, 234, 0.78);
-  border-block: 1.5px solid #292b25;
+  background: var(--surface-soft);
+  border-block: 1.5px solid var(--line-strong);
   min-height: 28px;
   padding: 4px 12px;
   font: 700 0.75rem / 20px var(--font-mono);
-  color: #242620;
+  color: var(--ink);
 }
 
 .title {
@@ -555,7 +555,7 @@
   font-size: clamp(2.4rem, 5vw, 4.5rem);
   letter-spacing: -0.045em;
   align-self: end;
-  color: #242620;
+  color: var(--ink);
 }
 
 .desc {
@@ -564,7 +564,7 @@
   line-height: 28px;
   align-self: end;
   max-width: 48ch;
-  color: #3e4138;
+  color: var(--ink-soft);
 }
 
 .main {
@@ -575,9 +575,9 @@
 }
 
 .filters {
-  border: 1.5px solid #292b25;
-  border-top: 5px solid #ede63b;
-  background: rgba(241, 239, 225, 0.72);
+  border: 1.5px solid var(--line-strong);
+  border-top: 5px solid var(--tube-yellow);
+  background: var(--surface-soft);
   padding: 20px;
 }
 
@@ -588,7 +588,7 @@
 
 .filterLabel {
   font: 700 0.72rem var(--font-mono);
-  color: #b5485a;
+  color: var(--tube-pink-deep);
   padding-top: 0;
   border-bottom: 1px dotted rgba(41, 43, 37, 0.45);
   padding-bottom: 4px;
@@ -598,32 +598,32 @@
   font: 0.78rem var(--font-mono);
   padding: 8px 12px;
   border-radius: 0;
-  border: 1px solid #292b25;
-  background: rgba(241, 239, 225, 0.85);
+  border: 1px solid var(--line-strong);
+  background: var(--surface-soft);
 }
 
 .filterBtn:hover:not(:disabled) {
-  background: rgba(210, 227, 234, 0.75);
+  background: var(--surface-soft);
   transform: none;
 }
 
 .filterBtnActive,
 .filterBtnActive:hover:not(:disabled) {
-  background: #ede63b;
-  border: 1.5px solid #292b25;
-  border-left: 5px solid #d86b7c;
-  color: #242620;
+  background: var(--tube-yellow-soft);
+  border: 1.5px solid var(--line-strong);
+  border-left: 5px solid var(--tube-pink-core);
+  color: var(--ink);
   font-weight: 700;
 }
 
 .emptyState,
 .startBox,
 .drillWrap {
-  border: 1.5px solid #292b25;
-  border-left: 6px solid #d86b7c;
+  border: 1.5px solid var(--line-strong);
+  border-left: 6px solid var(--tube-pink-core);
   border-radius: 0;
   padding: 28px;
-  background-color: rgba(241, 239, 225, 0.76);
+  background-color: var(--surface-soft);
 }
 
 .emptyState {
@@ -637,9 +637,9 @@
   font-family: var(--font-mono);
   font-size: 1.15rem;
   max-width: 30ch;
-  color: #242620;
-  background: rgba(210, 227, 234, 0.75);
-  border: 1px solid #292b25;
+  color: var(--ink);
+  background: var(--surface-soft);
+  border: 1px solid var(--line-strong);
   padding: 14px 18px;
 }
 
@@ -647,40 +647,40 @@
 .verbInf {
   font-family: var(--font-mono);
   font-weight: 700;
-  color: #242620;
+  color: var(--ink);
 }
 
 .chip {
-  border: 1px solid #292b25;
+  border: 1px solid var(--line-strong);
   border-radius: 0;
-  background: rgba(210, 227, 234, 0.75);
+  background: var(--surface-soft);
   font-size: 0.68rem;
   padding: 4px 10px;
-  color: #242620;
+  color: var(--ink);
 }
 
 .verbHeader {
-  background: rgba(210, 227, 234, 0.72);
-  border: 1px solid #292b25;
+  background: var(--surface-soft);
+  border: 1px solid var(--line-strong);
   padding: 14px 18px;
 }
 
 .inputField {
   font-family: var(--font-mono);
-  border: 1px solid #292b25;
+  border: 1px solid var(--line-strong);
   border-radius: 0;
-  background: #faf8ef;
+  background: var(--surface);
 }
 
 .accentBtn {
-  border: 1px solid #292b25;
+  border: 1px solid var(--line-strong);
   border-radius: 0;
-  background: rgba(210, 227, 234, 0.75);
+  background: var(--surface-soft);
   font-family: var(--font-mono);
 }
 
 .accentBtn:hover {
-  background: #ede63b;
+  background: var(--tube-yellow-soft);
   transform: none;
 }
 
@@ -761,8 +761,14 @@
   min-height: 42px;
   padding: 8px 12px;
   border: 1.5px solid var(--line-strong);
-  background: rgba(247, 245, 234, 0.96);
+  background: var(--surface-soft);
   font-family: var(--font-mono);
   font-size: 0.88rem;
   color: var(--ink);
 }
+
+/* Contemporary learning workspace. */
+.page { max-width:1360px; margin:24px auto 64px; }
+.header { background:var(--surface); border:1px solid var(--hairline); border-radius:10px; box-shadow:none; padding:32px; }
+.header h1,.title { font-family:var(--font-display); font-weight:500; letter-spacing:-.05em; }
+.header p,.desc { font-family:var(--font-sans); }

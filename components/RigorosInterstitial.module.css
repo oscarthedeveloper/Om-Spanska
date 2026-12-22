@@ -1,9 +1,10 @@
 .interstitial {
   margin: var(--s-xl) 0;
   padding: 24px 28px;
-  background: rgba(210, 227, 234, 0.45);
-  border: 1.5px solid #292b25;
-  border-left: 6px solid #d86b7c;
+  background: var(--surface-soft);
+  border: 1px solid var(--hairline);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 8px 8px 0;
   display: flex;
   flex-direction: column;
   gap: var(--s-md);
@@ -21,18 +22,18 @@
   font-size: 0.72rem;
   font-weight: 700;
   padding: 4px 10px;
-  background: #ede63b;
-  border: 1px solid #292b25;
-  color: #242620;
+  background: var(--tube-yellow-soft);
+  border: 1px solid var(--line-strong);
+  color: var(--ink);
   text-transform: uppercase;
   letter-spacing: 0.05em;
 }
 
 .title {
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: 1.25rem;
   font-weight: 700;
-  color: #242620;
+  color: var(--ink);
   margin: 0;
 }
 
@@ -40,7 +41,7 @@
   font-family: var(--font-sans);
   font-size: 0.95rem;
   line-height: 1.6;
-  color: #2f312a;
+  color: var(--ink);
   margin: 0;
 }
 
@@ -53,10 +54,10 @@
 }
 
 .switchButton {
-  border: 1.5px solid #292b25;
-  border-left: 5px solid #ede63b;
-  background: #292b25;
-  color: #f1efe1;
+  border: 1.5px solid var(--line-strong);
+  border-left: 5px solid var(--tube-yellow);
+  background: var(--button-bg);
+  color: var(--on-brand);
   font-family: var(--font-mono);
   font-size: 0.85rem;
   font-weight: 700;
@@ -66,18 +67,25 @@
 }
 
 .switchButton:hover {
-  background: #ede63b;
-  color: #242620;
+  background: var(--tube-yellow-soft);
+  color: var(--ink);
 }
 
 .backLink {
   font-family: var(--font-mono);
   font-size: 0.82rem;
-  color: #55594e;
+  color: var(--ink-soft);
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 
 .backLink:hover {
-  color: #242620;
+  color: var(--ink);
 }
+
+:global(.readerTheme) .interstitial { padding: 16px; margin: 20px 0; background: var(--surface-soft); border-color: var(--hairline); border-left-color: var(--accent); gap: 12px; }
+:global(.readerTheme) .title { color: var(--ink); font-size: 14px; }
+:global(.readerTheme) .body { color: var(--ink-soft); font-size: 12px; }
+:global(.readerTheme) .badge { background: var(--mark-bg); color: var(--mark-text); border: 0; font-size: 9px; }
+:global(.readerTheme) .switchButton { background: var(--accent); border: 0; border-radius: 4px; color: var(--button-ink); font: 11px var(--font-sans); padding: 9px 12px; }
+:global(.readerTheme) .backLink { color: var(--ink-soft); font-size: 11px; }

@@ -1,10 +1,13 @@
 import type {Metadata} from 'next';
-import Script from 'next/script';
+import SiteScripts from '@/components/SiteScripts';
 
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import ThemeSync from '@/components/theme/ThemeSync';
 import {SITE_URL} from '@/lib/site';
 import './globals.css';
+import '@/components/study/reader.css';
+import '@/components/theme/theme.css';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -48,30 +51,27 @@ export default function RootLayout({children}: {children: React.ReactNode}) {
     <html
       lang="sv"
       data-grammar-mode="lattsam"
+      data-theme="light"
       suppressHydrationWarning>
       <head>
+        <link rel="preload" href="/fonts/ibm-plex-sans/roman.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{__html: JSON.stringify(websiteSchema)}}
         />
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){try{var m=localStorage.getItem('omspanska_grammar_mode');if(m==='rigoros'){document.documentElement.setAttribute('data-grammar-mode','rigoros');}}catch(e){}})();`,
+            __html: `(function(){try{var m=localStorage.getItem('omspanska_grammar_mode');if(m==='rigoros'){document.documentElement.setAttribute('data-grammar-mode','rigoros');}}catch(e){}try{document.documentElement.setAttribute('data-theme',localStorage.getItem('omspanska_theme')==='dark'?'dark':'light');}catch(e){}})();`,
           }}
         />
       </head>
       <body>
+        <ThemeSync />
         <a href="#innehall" className="skipLink">Hoppa till innehållet</a>
         <Navbar />
         <div id="innehall">{children}</div>
         <Footer />
-        <Script
-          id="adsense"
-          async
-          strategy="afterInteractive"
-          crossOrigin="anonymous"
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3972947789744940"
-        />
+        <SiteScripts />
       </body>
     </html>
   );

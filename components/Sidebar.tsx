@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import {usePathname} from 'next/navigation';
-import {useState} from 'react';
+import {useEffect, useState} from 'react';
 import type {SidebarNode} from '@/lib/types';
 import {useGrammarMode} from '@/lib/grammar-mode';
 import styles from './Sidebar.module.css';
@@ -32,13 +32,18 @@ function Nodes({
   mode: 'lattsam' | 'rigoros';
 }) {
   const pathname = usePathname();
+  function containsCurrent(items: SidebarNode[]): boolean {
+    return items.some(item => item.kind === 'link' ? item.href === pathname : containsCurrent(item.items));
+  }
   return (
     <ul className={depth === 0 ? styles.root : styles.nested}>
       {nodes.map(node =>
         node.kind === 'category' ? (
           <li key={`${node.label}-${node.position}`} className={styles.category}>
-            <p className={styles.categoryLabel}>{node.label}</p>
-            <Nodes nodes={node.items} depth={depth + 1} mode={mode} />
+            <details key={`${node.label}-${containsCurrent(node.items)}`} open={containsCurrent(node.items)}>
+              <summary className={styles.categoryLabel}>{node.label}</summary>
+              <Nodes nodes={node.items} depth={depth + 1} mode={mode} />
+            </details>
           </li>
         ) : (
           <li key={node.href}>
@@ -65,20 +70,24 @@ export default function Sidebar({
 }) {
   const [open, setOpen] = useState(false);
   const [mode] = useGrammarMode();
+  const pathname = usePathname();
+  useEffect(() => setOpen(false), [pathname]);
   const visibleNodes = filterNodes(nodes, mode);
   return (
     <>
       <button
         type="button"
         className={styles.mobileToggle}
+        aria-controls="grammar-sidebar"
         aria-expanded={open}
         onClick={() => setOpen(v => !v)}>
         {open ? 'Dölj innehållet' : 'Visa allt innehåll'}
       </button>
       <nav
+        id="grammar-sidebar"
         className={`${styles.sidebar} ${open ? styles.sidebarOpen : ''}`}
         aria-label={heading ?? 'Grammatikens innehåll'}>
-        {heading && <p className={styles.heading}>{heading}</p>}
+        <div className={styles.heading}><span>{heading ?? 'Innehåll'}</span><Link href="/grammatik" aria-label="Öppna hela grammatiken">↗</Link></div>
         <Nodes nodes={visibleNodes} depth={0} mode={mode} />
       </nav>
     </>

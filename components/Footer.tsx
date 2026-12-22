@@ -73,13 +73,16 @@ export default function Footer() {
           <div className={styles.colophonLines}>
             <div className={`${styles.colophonRow} ${styles.colophonBottomRow}`}>
               <span>Sverige</span>
-              <span>(ett fritt läromedel öppet för alla utan konto)</span>
-              <span>
-                omspanska.se ·{' '}
-                <a href="https://oscarohrn.com" className={styles.creditLink}>
-                  oscarohrn.com
-                </a>
-              </span>
+              <a
+                href="https://oscarx.se/"
+                className={styles.portfolioLink}
+                aria-label="Oscarx – hemsideportfölj"
+                title="Oscarx – hemsideportfölj"
+                target="_blank"
+                rel="noopener noreferrer">
+                oscarx<span className={styles.portfolioDot} aria-hidden="true">.</span>
+              </a>
+              <span>omspanska.se</span>
             </div>
           </div>
         </div>

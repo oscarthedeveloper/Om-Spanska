@@ -4,11 +4,17 @@ import rehypeSlug from 'rehype-slug';
 import rehypeWrapTables from '@/lib/rehype-wrap-tables.mjs';
 import remarkGfm from 'remark-gfm';
 import mdxComponents from './MdxComponents';
+import type {AnchorHTMLAttributes} from 'react';
 
-export default function Mdx({source, hideDrill = false}: {source: string; hideDrill?: boolean}) {
-  const components = hideDrill
+function ReaderAnchor({href = '', ...props}: AnchorHTMLAttributes<HTMLAnchorElement>) {
+  return <a href={href} {...props} {...(href.startsWith('/') ? {target: '_top'} : /^https?:/.test(href) ? {target: '_blank', rel: 'noopener noreferrer'} : {})} />;
+}
+
+export default function Mdx({source, hideDrill = false, embedded = false}: {source: string; hideDrill?: boolean; embedded?: boolean}) {
+  const baseComponents = hideDrill
     ? {...mdxComponents, Drill: () => null}
     : mdxComponents;
+  const components = embedded ? {...baseComponents, a: ReaderAnchor} : baseComponents;
 
   return (
     <MDXRemote

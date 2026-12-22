@@ -1,0 +1,122 @@
+[
+  {
+    "number": 1,
+    "title": "Sveriges historia",
+    "url": "https://urplay.se/program/206223-sveriges-historia",
+    "minutes": 8,
+    "image_url": "https://assets.ur.se/id/206223/images/1_l.jpg",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/nyfiken/cover-01.jpg",
+    "image_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "number": 2,
+    "title": "Den svenska demokratin",
+    "url": "https://urplay.se/program/206197-den-svenska-demokratin",
+    "minutes": 8,
+    "image_url": "https://assets.ur.se/id/206197/images/1_l.jpg",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/nyfiken/cover-02.jpg",
+    "image_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "number": 3,
+    "title": "Grundlagarna",
+    "url": "https://urplay.se/program/206204-grundlagarna",
+    "minutes": 8,
+    "image_url": "https://assets.ur.se/id/206204/images/1_l.jpg",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/nyfiken/cover-03.jpg",
+    "image_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "number": 4,
+    "title": "Brott och straff",
+    "url": "https://urplay.se/program/206206-brott-och-straff",
+    "minutes": 8,
+    "image_url": "https://assets.ur.se/id/206206/images/1_l.jpg",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/nyfiken/cover-04.jpg",
+    "image_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "number": 5,
+    "title": "Skolan",
+    "url": "https://urplay.se/program/206211-skolan",
+    "minutes": 8,
+    "image_url": "https://assets.ur.se/id/206211/images/1_l.jpg",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/nyfiken/cover-05.jpg",
+    "image_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "number": 6,
+    "title": "Skatten",
+    "url": "https://urplay.se/program/206201-skatten",
+    "minutes": 7,
+    "image_url": "https://assets.ur.se/id/206201/images/1_l.jpg",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/nyfiken/cover-06.jpg",
+    "image_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "number": 7,
+    "title": "Jämställdhet",
+    "url": "https://urplay.se/program/206228-jamstalldhet",
+    "minutes": 8,
+    "image_url": "https://assets.ur.se/id/206228/images/1_l.jpg",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/nyfiken/cover-07.jpg",
+    "image_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "number": 8,
+    "title": "Familjen",
+    "url": "https://urplay.se/program/206212-familjen",
+    "minutes": 8,
+    "image_url": "https://assets.ur.se/id/206212/images/1_l.jpg",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/nyfiken/cover-08.jpg",
+    "image_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "number": 9,
+    "title": "Naturen",
+    "url": "https://urplay.se/program/206200-naturen",
+    "minutes": 8,
+    "image_url": "https://assets.ur.se/id/206200/images/1_l.jpg",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/nyfiken/cover-09.jpg",
+    "image_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "number": 10,
+    "title": "Lagar och traditioner",
+    "url": "https://urplay.se/program/206230-lagar-och-traditioner",
+    "minutes": 8,
+    "image_url": "https://assets.ur.se/id/206230/images/1_l.jpg",
+    "image_path": "/Users/oscarpagerup/Desktop/Git Repo/Om-Spanska/tmp/pdfs/nyfiken/cover-10.jpg",
+    "image_size": [
+      640,
+      360
+    ]
+  }
+]
