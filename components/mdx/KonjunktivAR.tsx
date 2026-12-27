@@ -3,13 +3,13 @@
 import {useState} from 'react';
 
 export default function KonjunktivAR() {
-  const [isChecked, setIsChecked] = useState(false);
+  const [isChecked, setIsChecked] = useState(true);
 
   return (
     <div className="table-switch">
       <div className="switch-container">
         <label className="switch">
-          <input type="checkbox" checked={isChecked} onChange={() => setIsChecked(v => !v)} />
+          <input type="checkbox" role="switch" aria-label="Visa konjunktiv" checked={isChecked} onChange={() => setIsChecked(v => !v)} />
           <span className="slider"></span>
         </label>
         <span className="switch-label">{isChecked ? 'Konjunktiv' : 'Indikativ'}</span>
@@ -23,13 +23,13 @@ export default function KonjunktivAR() {
     <td> <b>1:a</b></td>
     <td> <i>yo</i></td>
     <th className="endingCell"> <span className="ending"> -e </span></th>
-    <td> <i>hable</i> </td>
+    <td className="verbForm"> <i>hable</i> </td>
 </tr>
 <tr>
 <td> <b>2:a</b></td>
     <td> <i>tú</i></td>
     <th className="endingCell"> <span className="ending"> -es </span></th>
-    <td> <i>hables</i> </td>
+    <td className="verbForm"> <i>hables</i> </td>
   </tr>
 <tr>
 <td> <b>3:e</b></td>
@@ -37,26 +37,26 @@ export default function KonjunktivAR() {
     <i>ella</i><br />
     <i>ello</i></td>
     <th className="endingCell"> <span className="ending"> -e </span></th>
-    <td> <i>hable</i> </td>
+    <td className="verbForm"> <i>hable</i> </td>
 </tr>
 <tr>
     <td rowSpan={3}> <b>Plural</b></td>
     <td> <b>1:a</b> </td>
     <td> <i>nosotros</i></td>
     <th className="endingCell"> <span className="ending"> -emos </span></th>
-    <td> <i>hablemos</i> </td>
+    <td className="verbForm"> <i>hablemos</i> </td>
 </tr>
 <tr>
 <td> <b>2:a</b> </td>
     <td> <i>vosotros</i></td>
     <th className="endingCell"> <span className="ending"> -éis </span></th>
-    <td> <i>habléis</i> </td>
+    <td className="verbForm"> <i>habléis</i> </td>
   </tr>
 <tr>
 <td> <b>3:e</b> </td>
     <td> <i>ellos</i></td>
     <th className="endingCell"> <span className="ending"> -en </span></th>
-    <td> <i>hablen</i> </td>
+    <td className="verbForm"> <i>hablen</i> </td>
 </tr>
 </tbody>
 </table>  
@@ -68,13 +68,13 @@ export default function KonjunktivAR() {
     <td> <b>1:a</b></td>
     <td> <i>yo</i></td>
     <th className="endingCell"> -<b>o</b> </th>
-    <td> <i>hablo</i> </td>
+    <td className="verbForm"> <i>hablo</i> </td>
 </tr>
 <tr>
 <td> <b>2:a</b></td>
     <td> <i>tú</i></td>
     <th className="endingCell"> -<b>as</b> </th>
-    <td> <i>hablas</i> </td>
+    <td className="verbForm"> <i>hablas</i> </td>
   </tr>
 <tr>
 <td> <b>3:e</b></td>
@@ -82,26 +82,26 @@ export default function KonjunktivAR() {
     <i>ella</i><br />
     <i>ello</i></td>
     <th className="endingCell"> -<b>a</b></th>
-    <td> <i>habla</i> </td>
+    <td className="verbForm"> <i>habla</i> </td>
 </tr>
 <tr>
     <td rowSpan={3}> <b>Plural</b></td>
     <td> <b>1:a</b> </td>
     <td> <i>nosotros</i></td>
     <th className="endingCell"> -<b>amos</b> </th>
-    <td> <i>hablamos</i> </td>
+    <td className="verbForm"> <i>hablamos</i> </td>
 </tr>
 <tr>
 <td> <b>2:a</b> </td>
     <td> <i>vosotros</i></td>
     <th className="endingCell"> -<b>áis</b> </th>
-    <td> <i>habláis</i> </td>
+    <td className="verbForm"> <i>habláis</i> </td>
   </tr>
 <tr>
 <td> <b>3:e</b> </td>
     <td> <i>ellos</i></td>
     <th className="endingCell"> -<b>an</b> </th>
-    <td> <i>hablan</i> </td>
+    <td className="verbForm"> <i>hablan</i> </td>
 </tr>
 </tbody>
 </table>  

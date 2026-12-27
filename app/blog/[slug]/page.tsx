@@ -37,6 +37,8 @@ export async function generateMetadata({
 }
 
 const SLUG_CONTRASTS: Record<string, [string, string]> = {
+  'engelska-lanord-i-flodet': ['to larp', 'larpear'],
+  'att-lata-mjukare-pa-spanska': ['no', 'no, gracias'],
   'me-gusta-me-gustan': ['me gusta', 'me gustan'],
   verbsomgustar: ['me encanta', 'me falta'],
   'ser-permanent': ['es listo', 'está listo'],

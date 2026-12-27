@@ -3,6 +3,8 @@ import rehypeSlug from 'rehype-slug';
 // @ts-expect-error — lokal plugin utan typer
 import rehypeWrapTables from '@/lib/rehype-wrap-tables.mjs';
 import remarkGfm from 'remark-gfm';
+// @ts-expect-error — lokal plugin utan typer
+import remarkAdmonitions from './remark-admonitions.mjs';
 import mdxComponents from './MdxComponents';
 import type {AnchorHTMLAttributes} from 'react';
 
@@ -22,7 +24,7 @@ export default function Mdx({source, hideDrill = false, embedded = false}: {sour
       components={components}
       options={{
         mdxOptions: {
-          remarkPlugins: [remarkGfm],
+          remarkPlugins: [remarkGfm, remarkAdmonitions],
           rehypePlugins: [rehypeSlug, rehypeWrapTables],
         },
       }}

@@ -3,13 +3,13 @@
 import {useState} from 'react';
 
 export default function KonjunktivIMPERIR() {
-  const [isChecked, setIsChecked] = useState(false);
+  const [isChecked, setIsChecked] = useState(true);
 
   return (
     <div className="table-switch">
       <div className="switch-container">
         <label className="switch">
-          <input type="checkbox" checked={isChecked} onChange={() => setIsChecked(v => !v)} />
+          <input type="checkbox" role="switch" aria-label="Visa konjunktiv" checked={isChecked} onChange={() => setIsChecked(v => !v)} />
           <span className="slider"></span>
         </label>
         <span className="switch-label">{isChecked ? 'Konjunktiv' : 'Indikativ'}</span>
@@ -24,20 +24,20 @@ export default function KonjunktivIMPERIR() {
     <td> <i>yo</i></td>
     <th className="endingCell"> <span className="ending"> -iera </span></th>
     <th className="endingCell"> <span className="ending"> -iese </span></th>
-    <td> <i>comiera</i> </td>
-    <td> <i>viviera</i> </td>
-    <td> <i>comiese</i> </td>
-    <td> <i>viviese</i> </td>
+    <td className="verbForm"> <i>comiera</i> </td>
+    <td className="verbForm"> <i>viviera</i> </td>
+    <td className="verbForm"> <i>comiese</i> </td>
+    <td className="verbForm"> <i>viviese</i> </td>
 </tr>
 <tr>
 <td> <b>2:a</b></td>
     <td> <i>tú</i></td>
     <th className="endingCell"> <span className="ending"> -ieras </span></th>
     <th className="endingCell"> <span className="ending"> -ieses </span></th>
-    <td> <i>comieras</i> </td>
-    <td> <i>vivieras</i> </td>
-    <td> <i>comieses</i> </td>
-    <td> <i>vivieses</i> </td>
+    <td className="verbForm"> <i>comieras</i> </td>
+    <td className="verbForm"> <i>vivieras</i> </td>
+    <td className="verbForm"> <i>comieses</i> </td>
+    <td className="verbForm"> <i>vivieses</i> </td>
   </tr>
 <tr>
 <td> <b>3:e</b></td>
@@ -46,10 +46,10 @@ export default function KonjunktivIMPERIR() {
     <i>ello</i></td>
     <th className="endingCell"> <span className="ending"> -iera </span></th>
     <th className="endingCell"> <span className="ending"> -iese </span></th>
-    <td> <i>comiera</i> </td>
-    <td> <i>viviera</i> </td>
-    <td> <i>comiese</i> </td>
-    <td> <i>viviese</i> </td>
+    <td className="verbForm"> <i>comiera</i> </td>
+    <td className="verbForm"> <i>viviera</i> </td>
+    <td className="verbForm"> <i>comiese</i> </td>
+    <td className="verbForm"> <i>viviese</i> </td>
 </tr>
 <tr>
     <td rowSpan={3}> <b>Plural</b></td>
@@ -57,30 +57,30 @@ export default function KonjunktivIMPERIR() {
     <td> <i>nosotros</i></td>
     <th className="endingCell"> <span className="ending"> -iéramos </span></th>
     <th className="endingCell"> <span className="ending"> -iésemos </span></th>
-    <td> <i>comiéramos</i> </td>
-    <td> <i>viviéramos</i> </td>
-    <td> <i>comiésemos</i> </td>
-    <td> <i>viviésemos</i> </td>
+    <td className="verbForm"> <i>comiéramos</i> </td>
+    <td className="verbForm"> <i>viviéramos</i> </td>
+    <td className="verbForm"> <i>comiésemos</i> </td>
+    <td className="verbForm"> <i>viviésemos</i> </td>
 </tr>
 <tr>
 <td> <b>2:a</b> </td>
     <td> <i>vosotros</i></td>
     <th className="endingCell"> <span className="ending"> -ierais </span></th>
     <th className="endingCell"> <span className="ending"> -ieseis </span></th>
-    <td> <i>comierais</i> </td>
-    <td> <i>vivierais</i> </td>
-    <td> <i>comieseis</i> </td>
-    <td> <i>vivieseis</i> </td>
+    <td className="verbForm"> <i>comierais</i> </td>
+    <td className="verbForm"> <i>vivierais</i> </td>
+    <td className="verbForm"> <i>comieseis</i> </td>
+    <td className="verbForm"> <i>vivieseis</i> </td>
   </tr>
 <tr>
 <td> <b>3:e</b> </td>
     <td> <i>ellos</i></td>
     <th className="endingCell"> <span className="ending"> -ieran </span></th>
     <th className="endingCell"> <span className="ending"> -iesen </span></th>
-    <td> <i>comieran</i> </td>
-    <td> <i>vivieran</i> </td>
-    <td> <i>comiesen</i> </td>
-    <td> <i>viviesen</i> </td>
+    <td className="verbForm"> <i>comieran</i> </td>
+    <td className="verbForm"> <i>vivieran</i> </td>
+    <td className="verbForm"> <i>comiesen</i> </td>
+    <td className="verbForm"> <i>viviesen</i> </td>
 </tr>
 </tbody>
 </table>  
@@ -92,15 +92,15 @@ export default function KonjunktivIMPERIR() {
     <td> <b>1:a</b></td>
     <td> <i>yo</i></td>
     <th className="endingCell"> <b>ía</b></th>
-    <td> <i>comía</i> </td>
-    <td> <i>vivía</i> </td>
+    <td className="verbForm"> <i>comía</i> </td>
+    <td className="verbForm"> <i>vivía</i> </td>
 </tr>
 <tr>
 <td> <b>2:a</b></td>
     <td> <i>tú</i></td>
     <th className="endingCell"> <b>ías</b></th>
-    <td> <i>comías</i> </td>
-    <td> <i>vivías</i> </td>
+    <td className="verbForm"> <i>comías</i> </td>
+    <td className="verbForm"> <i>vivías</i> </td>
   </tr>
 <tr>
 <td> <b>3:e</b></td>
@@ -108,30 +108,30 @@ export default function KonjunktivIMPERIR() {
     <i>ella</i><br />
     <i>ello</i></td>
     <th className="endingCell"> <b>ía</b></th>
-    <td> <i>comía</i> </td>
-    <td> <i>vivía</i> </td>
+    <td className="verbForm"> <i>comía</i> </td>
+    <td className="verbForm"> <i>vivía</i> </td>
 </tr>
 <tr>
     <td rowSpan={3}> <b>Plural</b></td>
     <td> <b>1:a</b> </td>
     <td> <i>nosotros</i></td>
     <th className="endingCell"> <b>íamos</b></th>
-    <td> <i>comíamos</i> </td>
-    <td> <i>vivíamos</i> </td>
+    <td className="verbForm"> <i>comíamos</i> </td>
+    <td className="verbForm"> <i>vivíamos</i> </td>
 </tr>
 <tr>
 <td> <b>2:a</b> </td>
     <td> <i>vosotros</i></td>
     <th className="endingCell"> <b>íais</b></th>
-    <td> <i>comíais</i> </td>
-    <td> <i>vivíais</i> </td>
+    <td className="verbForm"> <i>comíais</i> </td>
+    <td className="verbForm"> <i>vivíais</i> </td>
   </tr>
 <tr>
 <td> <b>3:e</b> </td>
     <td> <i>ellos</i></td>
     <th className="endingCell"> <b>ían</b></th>
-    <td> <i>comían</i> </td>
-    <td> <i>vivían</i> </td>
+    <td className="verbForm"> <i>comían</i> </td>
+    <td className="verbForm"> <i>vivían</i> </td>
 </tr>
 </tbody>
 </table>  

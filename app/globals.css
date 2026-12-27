@@ -610,7 +610,7 @@ th .regelruta {
   text-transform: uppercase;
 }
 
-.table-container { overflow-x: auto; }
+.table-container { overflow-x: auto; max-width: 100%; }
 
 .table-content {
   width: 100%;
@@ -637,10 +637,10 @@ th .regelruta {
 .endingCell { background: var(--surface-soft); }
 
 .ending {
-  font-family: var(--font-mono);
-  font-size: 0.875rem;
-  font-weight: 500;
-  letter-spacing: 0.02em;
+  font-family: var(--font-sans);
+  font-size: inherit;
+  font-weight: inherit;
+  letter-spacing: normal;
 }
 
 
@@ -650,11 +650,39 @@ th .regelruta {
   margin: var(--s-lg) 0;
 }
 
-/* Variantklasser på växlartabellen — bär ingen egen stil i dag,
-   men är kvar som krok för framtida skillnader. */
+/* Keep conjugated words intact; wide paradigms scroll inside their container. */
+.mdxContent table.conjugationTable,
+.mdxContent table.table-content {
+  width: max-content;
+  min-width: 100%;
+  font-family: var(--font-sans);
+  overflow-wrap: normal;
+}
 
-.table-content.indikativ,
-.table-content.konjunktiv { /* avsiktligt tom */ }
+.mdxContent .conjugationTable td,
+.mdxContent .conjugationTable th,
+.mdxContent .table-content td,
+.mdxContent .table-content th {
+  white-space: nowrap;
+}
+
+.mdxContent .table-content.konjunktiv .verbForm,
+.mdxContent .table-content.konjunktiv .endingCell {
+  font-weight: 700;
+}
+
+.mdxContent .table-content.indikativ .verbForm,
+.mdxContent .table-content.indikativ .endingCell {
+  font-weight: 400;
+}
+
+.mdxContent .table-content .verbForm i,
+.mdxContent .table-content .endingCell b,
+.mdxContent .table-content .ending {
+  font-family: var(--font-sans);
+  font-style: normal;
+  font-weight: inherit;
+}
 
 /* ─── 7. RESPEKTERA REDUCERAD RÖRELSE ───────────────────────────── */
 
